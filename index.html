@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kinoman</title>
+  <meta name="description" content="Kinoman: osobisty portal filmowy. Lista do obejrzenia, rekomendacje, polskie platformy VOD, program TV, rankingi twórców i quizy.">
+  <meta name="theme-color" content="#ffd23f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffd23f' stroke='%23121212' stroke-width='4'/%3E%3Ctext x='16' y='23' font-family='Arial Black' font-size='18' text-anchor='middle' fill='%23121212'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://images.justwatch.com">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <script>try{var s=JSON.parse(localStorage.getItem("kinoman.v1")||"{}").prefs||{};var d=s.theme==="dark"||((!s.theme||s.theme==="auto")&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=d?"dark":"light"}catch(e){}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Przejdź do treści</a>
+  <div class="ticker" id="ticker" aria-label="Ciekawostki dnia"></div>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="logo" href="#/" aria-label="Kinoman, strona główna"><b>KINO</b>MAN</a>
+      <nav class="tabs" aria-label="Główna nawigacja">
+        <a href="#/">Start</a>
+        <a href="#/filmy">Filmy</a>
+        <a href="#/rankingi">Rankingi</a>
+        <a href="#/tv">Program TV</a>
+        <a href="#/platformy">Platformy</a>
+        <a href="#/quiz">Quizy</a>
+        <a href="#/dane">Dane</a>
+      </nav>
+      <div class="top-actions">
+        <button class="iconbtn" id="randBtn" title="Losuj film" aria-label="Losuj film"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><rect x="3" y="3" width="18" height="18"/><circle cx="8" cy="8" r="1.4" fill="currentColor"/><circle cx="16" cy="16" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg></button>
+        <button class="iconbtn" id="themeBtn" title="Jasny / ciemny" aria-label="Przełącz motyw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="foot">
+    <div class="wrap row between">
+      <span class="mono xs">KINOMAN · statyczny portal, bez AI w czasie działania · dane: JustWatch PL, Wikidata, IMDb Datasets, Teleman</span>
+      <span class="mono xs">Skrót: <b>/</b> szukaj · plakat = karta filmu</span>
+    </div>
+  </footer>
+  <noscript><p class="wrap">Kinoman wymaga JavaScriptu.</p></noscript>
+  <script src="data/kinoman.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/quiz.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3008 @@
+{
+ "watchlist": [
+  {
+   "id": "tm362",
+   "how": "justwatch_path",
+   "path": "/pl/film/2001-odyseja-kosmiczna",
+   "seed": {
+    "title": "2001: A Space Odyssey",
+    "title_pl": "2001: Odyseja kosmiczna",
+    "year": "1968",
+    "jw_path": "/pl/film/2001-odyseja-kosmiczna",
+    "instagram": "https://www.instagram.com/p/DGLUpVcshJB/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1444647",
+   "how": "justwatch_path",
+   "path": "/pl/film/28-years-later",
+   "seed": {
+    "title": "28 Years Later",
+    "title_pl": "28 lat później",
+    "year": "2025",
+    "jw_path": "/pl/film/28-years-later",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Upflix zawiera wcześniejsze, datowane oferty; przyjęto nowszą aktualizację JustWatch."
+   }
+  },
+  {
+   "id": "tm38826",
+   "how": "justwatch_path",
+   "path": "/pl/film/400-batow",
+   "seed": {
+    "title": "400 batów",
+    "title_pl": "400 batów",
+    "year": "1959",
+    "jw_path": "/pl/film/400-batow",
+    "instagram": "https://www.instagram.com/reel/DVy34bAEy7o/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1268039",
+   "how": "justwatch_path",
+   "path": "/pl/film/aftersun",
+   "seed": {
+    "title": "Aftersun",
+    "title_pl": "Aftersun",
+    "year": "2022",
+    "jw_path": "/pl/film/aftersun",
+    "instagram": "https://www.instagram.com/reel/DVy34bAEy7o/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": null,
+   "how": "not_found",
+   "candidates": [
+    {
+     "id": "ts317435",
+     "type": "SHOW",
+     "title": "X-Men '97",
+     "original": "X-Men '97",
+     "year": 2024,
+     "path": "/pl/serial/x-men-97",
+     "exact": false
+    },
+    {
+     "id": "ts311960",
+     "type": "SHOW",
+     "title": "Drowning Sorrows in Raging Fire",
+     "original": "烈火浇愁",
+     "year": 2021,
+     "path": "/pl/serial/drowning-sorrows-in-raging-fire",
+     "exact": false
+    },
+    {
+     "id": "ts498360",
+     "type": "SHOW",
+     "title": "Dziewczyna z załogi",
+     "original": "Crew Girl",
+     "year": 2026,
+     "path": "/pl/serial/crew-girl",
+     "exact": false
+    },
+    {
+     "id": "ts415203",
+     "type": "SHOW",
+     "title": "Jeślibym nie zobaczył nigdy słońca",
+     "original": "如果我不曾見過太陽",
+     "year": 2025,
+     "path": "/pl/serial/had-i-not-seen-the-sun",
+     "exact": false
+    },
+    {
+     "id": "tm349873",
+     "type": "MOVIE",
+     "title": "Joker",
+     "original": "Joker",
+     "year": 2019,
+     "path": "/pl/film/joker-2019",
+     "exact": false
+    },
+    {
+     "id": "ts539350",
+     "type": "SHOW",
+     "title": "Super Psychic Policeman Chojo",
+     "original": "超巡！超条先輩",
+     "year": 2026,
+     "path": "/pl/serial/super-psychic-policeman-chojo",
+     "exact": false
+    }
+   ],
+   "seed": {
+    "title": "all about lily chou chou",
+    "title_pl": "All About Lily Chou-Chou",
+    "year": "2001",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/reel/DTJEbHuka1C/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Upflix informuje, że tytuł nie jest obecnie dostępny."
+   }
+  },
+  {
+   "id": "tm50138",
+   "how": "justwatch_path",
+   "path": "/pl/film/amelia-2001",
+   "seed": {
+    "title": "Amélie",
+    "title_pl": "Amelia",
+    "year": "2001",
+    "jw_path": "/pl/film/amelia-2001",
+    "instagram": "https://www.instagram.com/reel/DVy34bAEy7o/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Upflix zawiera również wpis subskrypcyjny z 3 listopada 2026, ale w pobranej treści nie ma nazwy przypisanego do niego serwisu."
+   }
+  },
+  {
+   "id": "tm819950",
+   "how": "justwatch_path",
+   "path": "/pl/film/anima-2019",
+   "seed": {
+    "title": "Anima",
+    "title_pl": "Anima",
+    "year": "2019",
+    "jw_path": "/pl/film/anima-2019",
+    "instagram": "https://www.instagram.com/reel/DUgLW5FD4lM/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm135853",
+   "how": "justwatch_path",
+   "path": "/pl/film/avatar",
+   "seed": {
+    "title": "Avatar",
+    "title_pl": "Avatar. Wersja specjalna",
+    "year": "2009",
+    "jw_path": "/pl/film/avatar",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm76553",
+   "how": "justwatch_path",
+   "path": "/pl/film/there-will-be-blood",
+   "seed": {
+    "title": "There Will Be Blood",
+    "title_pl": "Aż poleje się krew",
+    "year": "2007",
+    "jw_path": "/pl/film/there-will-be-blood",
+    "instagram": "https://www.instagram.com/p/DShzHHIEbCi/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1612703",
+   "how": "justwatch_path",
+   "path": "/pl/film/baltyk",
+   "seed": {
+    "title": "Bałtyk",
+    "title_pl": "Bałtyk",
+    "year": "2025",
+    "jw_path": "/pl/film/baltyk",
+    "instagram": "https://www.instagram.com/reel/DSKHoIMDc0C/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1656509",
+   "how": "justwatch_path",
+   "path": "/pl/film/bez-wyjscia-2025",
+   "seed": {
+    "title": "No Other Choice",
+    "title_pl": "Bez wyjścia",
+    "year": "2025",
+    "jw_path": "/pl/film/bez-wyjscia-2025",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Upflix podaje dodatkowe, datowane oferty, ale większości nie da się przypisać do konkretnych serwisów na podstawie dostępnej treści. Przyjęto nowszą aktualizację JustWatch."
+   }
+  },
+  {
+   "id": "tm1587335",
+   "how": "justwatch_path",
+   "path": "/pl/film/blue-moon-2025",
+   "seed": {
+    "title": "Blue Moon",
+    "title_pl": "Blue Moon",
+    "year": "2025",
+    "jw_path": "/pl/film/blue-moon-2025",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm97265",
+   "how": "justwatch_path",
+   "path": "/pl/film/blue-valentine",
+   "seed": {
+    "title": "Blue Valentine",
+    "title_pl": "Blue Valentine",
+    "year": "",
+    "jw_path": "/pl/film/blue-valentine",
+    "instagram": "https://www.instagram.com/reel/DG0mX2wtllo/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch nie znalazł opcji streamingu w Polsce; wzmianki o dostępności w innych krajach pominięto."
+   }
+  },
+  {
+   "id": "tm1367018",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-iron-claw",
+   "seed": {
+    "title": "The Iron Claw",
+    "title_pl": "Bracia ze stali",
+    "year": "2023",
+    "jw_path": "/pl/film/the-iron-claw",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1449628",
+   "how": "justwatch_path",
+   "path": "/pl/film/caddo-lake",
+   "seed": {
+    "title": "Caddo Lake",
+    "title_pl": "Caddo Lake",
+    "year": "2024",
+    "jw_path": "/pl/film/caddo-lake",
+    "instagram": "https://www.instagram.com/reel/DdPmG3uSAub/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm69429",
+   "how": "title+year",
+   "candidates": [
+    {
+     "id": "tm69429",
+     "type": "MOVIE",
+     "title": "Cały ten zgiełk",
+     "original": "All That Jazz",
+     "year": 1979,
+     "path": "/pl/film/caly-ten-zgielk",
+     "exact": true
+    },
+    {
+     "id": "tm1330230",
+     "type": "MOVIE",
+     "title": "Rock Hudson All That Heaven Allowed",
+     "original": "Rock Hudson: All That Heaven Allowed",
+     "year": 2023,
+     "path": "/pl/film/rock-hudson-all-that-heaven-allowed",
+     "exact": false
+    },
+    {
+     "id": "tm59549",
+     "type": "MOVIE",
+     "title": "Cała ona",
+     "original": "She's All That",
+     "year": 1999,
+     "path": "/pl/film/cala-ona",
+     "exact": false
+    },
+    {
+     "id": "tm1413006",
+     "type": "MOVIE",
+     "title": "Kulej. Dwie strony medalu",
+     "original": "Kulej. Dwie strony medalu",
+     "year": 2024,
+     "path": "/pl/film/kulej",
+     "exact": false
+    },
+    {
+     "id": "ts217586",
+     "type": "SHOW",
+     "title": "All Elite Wrestling: Dynamite",
+     "original": "AEW Dynamite",
+     "year": 2019,
+     "path": "/pl/serial/all-elite-wrestling-dynamite",
+     "exact": false
+    },
+    {
+     "id": "ts442750",
+     "type": "SHOW",
+     "title": "Cały ten rap",
+     "original": "Cały ten rap",
+     "year": 2024,
+     "path": "/pl/serial/caly-ten-rap",
+     "exact": false
+    }
+   ],
+   "seed": {
+    "title": "All That Jazz",
+    "title_pl": "Cały ten zgiełk",
+    "year": "1979",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona potwierdza film, ale dostarczona treść nie podaje ofert oglądania."
+   }
+  },
+  {
+   "id": "tm112614",
+   "how": "justwatch_path",
+   "path": "/pl/film/chungking-express",
+   "seed": {
+    "title": "Chungking Express",
+    "title_pl": "Chungking Express",
+    "year": "1994",
+    "jw_path": "/pl/film/chungking-express",
+    "instagram": "https://www.instagram.com/reel/DVy34bAEy7o/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm267401",
+   "how": "justwatch_path",
+   "path": "/pl/film/contratiempo",
+   "seed": {
+    "title": "Contratiempo",
+    "title_pl": "Contratiempo. Niewidzialny gość",
+    "year": "2017",
+    "jw_path": "/pl/film/contratiempo",
+    "instagram": "https://www.instagram.com/reel/DNs2o5gYjC5/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona informuje, że obecnie nie ma darmowych opcji oglądania."
+   }
+  },
+  {
+   "id": "tm137875",
+   "how": "justwatch_path",
+   "path": "/pl/film/czarownica-bajka-ludowa-z-nowej-anglii",
+   "seed": {
+    "title": "The Witch",
+    "title_pl": "Czarownica: Bajka ludowa z Nowej Anglii",
+    "year": "2015",
+    "jw_path": "/pl/film/czarownica-bajka-ludowa-z-nowej-anglii",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje, że obecnie nie ma darmowych opcji oglądania."
+   }
+  },
+  {
+   "id": "tm157088",
+   "how": "title+year",
+   "candidates": [
+    {
+     "id": "ts32878",
+     "type": "SHOW",
+     "title": "The one that is coming",
+     "original": "La que se avecina",
+     "year": 2007,
+     "path": "/pl/serial/la-que-se-avecina",
+     "exact": false
+    },
+    {
+     "id": "tm1407351",
+     "type": "MOVIE",
+     "title": "The One Note Man",
+     "original": "The One Note Man",
+     "year": 2023,
+     "path": "/pl/film/the-one-note-man",
+     "exact": false
+    },
+    {
+     "id": "ts21698",
+     "type": "SHOW",
+     "title": "Przyjaciele",
+     "original": "Friends",
+     "year": 1994,
+     "path": "/pl/serial/przyjaciele",
+     "exact": false
+    },
+    {
+     "id": "tm57190",
+     "type": "MOVIE",
+     "title": "Tylko jeden",
+     "original": "The One",
+     "year": 2001,
+     "path": "/pl/film/tylko-jeden",
+     "exact": false
+    },
+    {
+     "id": "tm1141062",
+     "type": "MOVIE",
+     "title": "The One",
+     "original": "Одна",
+     "year": 2022,
+     "path": "/pl/film/odna",
+     "exact": false
+    },
+    {
+     "id": "tm157088",
+     "type": "MOVIE",
+     "title": "Czworo do pary",
+     "original": "The One I Love",
+     "year": 2014,
+     "path": "/pl/film/czworo-do-pary",
+     "exact": true
+    }
+   ],
+   "seed": {
+    "title": "The One l Love",
+    "title_pl": "Czworo do pary",
+    "year": "2014",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/reel/DdPmG3uSAub/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1667566",
+   "how": "justwatch_path",
+   "path": "/pl/film/czy-mnie-slychac",
+   "seed": {
+    "title": "Is This Thing On?",
+    "title_pl": "Czy mnie słychać?",
+    "year": "2025",
+    "jw_path": "/pl/film/czy-mnie-slychac",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Upflix pokazuje datowane oferty, ale dostępna treść nie przypisuje większości z nich do konkretnych serwisów. Przyjęto nowszą aktualizację JustWatch."
+   }
+  },
+  {
+   "id": "tm305113",
+   "how": "justwatch_path",
+   "path": "/pl/film/diuna-2021",
+   "seed": {
+    "title": "Dune",
+    "title_pl": "Diuna",
+    "year": "2021",
+    "jw_path": "/pl/film/diuna-2021",
+    "instagram": "https://www.instagram.com/p/Dc5YFK8IOVf/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje brak darmowych opcji."
+   }
+  },
+  {
+   "id": "tm1854448",
+   "how": "justwatch_path",
+   "path": "/pl/film/dobry-chlopiec-2026",
+   "seed": {
+    "title": "Dobry chłopiec",
+    "title_pl": "Dobry chłopiec",
+    "year": "2026",
+    "jw_path": "/pl/film/dobry-chlopiec-2026",
+    "instagram": "https://www.instagram.com/reel/DbGo6vhol1f/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm51923",
+   "how": "justwatch_path",
+   "path": "/pl/film/donnie-darko",
+   "seed": {
+    "title": "Donnie Darko",
+    "title_pl": "Donnie Darko",
+    "year": "2001",
+    "jw_path": "/pl/film/donnie-darko",
+    "instagram": "https://www.instagram.com/reel/DcG0shMqUJU/; https://www.instagram.com/reel/DQEcTbyDwY6/",
+    "sources": "Instagram; Lekko Stronniczy #2724",
+    "youtube": "https://www.youtube.com/watch?v=mEcLMTVSklc",
+    "cinobo": "https://cinobo.com/pl/title/donnie-darko",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1591329",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-drama",
+   "seed": {
+    "title": "Drama",
+    "title_pl": "Drama",
+    "year": "2026",
+    "jw_path": "/pl/film/the-drama",
+    "instagram": "https://www.instagram.com/reel/DbGo6vhol1f/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm364165",
+   "how": "justwatch_path",
+   "path": "/pl/film/dziedzictwo-hereditary",
+   "seed": {
+    "title": "Hereditary",
+    "title_pl": "Dziedzictwo. Hereditary",
+    "year": "2018",
+    "jw_path": "/pl/film/dziedzictwo-hereditary",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1505392",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-assessment",
+   "seed": {
+    "title": "The Assessment",
+    "title_pl": "Ewaluacja",
+    "year": "",
+    "jw_path": "/pl/film/the-assessment",
+    "instagram": "https://www.instagram.com/reel/DdPmG3uSAub/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm139224",
+   "how": "justwatch_path",
+   "path": "/pl/film/ex-machina",
+   "seed": {
+    "title": "Ex Machina",
+    "title_pl": "Ex machina",
+    "year": "2015",
+    "jw_path": "/pl/film/ex-machina",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1358394",
+   "how": "justwatch_path",
+   "path": "/pl/film/f1",
+   "seed": {
+    "title": "F1",
+    "title_pl": "F1: Film",
+    "year": "2025",
+    "jw_path": "/pl/film/f1",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm498519",
+   "how": "justwatch_path",
+   "path": "/pl/film/waves",
+   "seed": {
+    "title": "Waves",
+    "title_pl": "Fale",
+    "year": "2019",
+    "jw_path": "/pl/film/waves",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1572399",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-phoenician-scheme",
+   "seed": {
+    "title": "The Phoenician Scheme",
+    "title_pl": "Fenicki układ",
+    "year": "2025",
+    "jw_path": "/pl/film/the-phoenician-scheme",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm47035",
+   "how": "title+year",
+   "candidates": [
+    {
+     "id": "ts11404",
+     "type": "SHOW",
+     "title": "The Following",
+     "original": "The Following",
+     "year": 2013,
+     "path": "/pl/serial/the-following",
+     "exact": true
+    },
+    {
+     "id": "tm47035",
+     "type": "MOVIE",
+     "title": "Śledząc",
+     "original": "Following",
+     "year": 1999,
+     "path": "/pl/film/sledzac",
+     "exact": true
+    },
+    {
+     "id": "tm1478899",
+     "type": "MOVIE",
+     "title": "Following",
+     "original": "Geunyeoga Jugeossda",
+     "year": 2024,
+     "path": "/pl/film/geunyeoga-jugeossda",
+     "exact": true
+    },
+    {
+     "id": "tm414170",
+     "type": "MOVIE",
+     "title": "Parasite",
+     "original": "기생충",
+     "year": 2019,
+     "path": "/pl/film/parasite-2019",
+     "exact": false
+    },
+    {
+     "id": "tm245777",
+     "type": "MOVIE",
+     "title": "Following Seas",
+     "original": "Following Seas",
+     "year": 2016,
+     "path": "/pl/film/following-seas",
+     "exact": false
+    },
+    {
+     "id": "ts256383",
+     "type": "SHOW",
+     "title": "Historia oparta na steku kłamstw",
+     "original": "The Following Events Are Based on a Pack of Lies",
+     "year": 2023,
+     "path": "/pl/serial/historia-oparta-na-steku-klamstw",
+     "exact": false
+    }
+   ],
+   "seed": {
+    "title": "Following",
+    "title_pl": "Following",
+    "year": "1998",
+    "jw_path": "",
+    "instagram": "",
+    "sources": "Lekko Stronniczy #2724",
+    "youtube": "https://www.youtube.com/watch?v=mEcLMTVSklc",
+    "cinobo": "https://cinobo.com/pl/title/following",
+    "note": "Źródło: YouTube, nie Instagram. Zachowano nazwę kolumny title_from_instagram dla zgodności ze starszą wersją CSV. Nie potwierdzono wypożyczenia, zakupu ani terminu TV; puste pola nie oznaczają niedostępności."
+   }
+  },
+  {
+   "id": "tm192933",
+   "how": "justwatch_path",
+   "path": "/pl/film/funny-games",
+   "seed": {
+    "title": "Funny Games",
+    "title_pl": "Funny Games",
+    "year": "1997",
+    "jw_path": "/pl/film/funny-games",
+    "instagram": "https://www.instagram.com/reel/DUmWoaECJfd/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona podaje, że film nie jest dostępny w streamingu w Polsce. Wzmianki o dostępności w innych krajach zostały pominięte."
+   }
+  },
+  {
+   "id": "tm58955",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-apartment",
+   "seed": {
+    "title": "the apartment",
+    "title_pl": "Garsoniera",
+    "year": "1960",
+    "jw_path": "/pl/film/the-apartment",
+    "instagram": "https://www.instagram.com/reel/DTJEbHuka1C/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch informuje, że obecnie nie ma bezpłatnych opcji oglądania."
+   }
+  },
+  {
+   "id": "tm317036",
+   "how": "justwatch_path",
+   "path": "/pl/film/good-time",
+   "seed": {
+    "title": "Good Time",
+    "title_pl": "Good Time",
+    "year": "2017",
+    "jw_path": "/pl/film/good-time",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm54176",
+   "how": "justwatch_path",
+   "path": "/pl/film/grobowiec-swietlikow",
+   "seed": {
+    "title": "Grobowiec świetlików",
+    "title_pl": "Grobowiec świetlików",
+    "year": "1988",
+    "jw_path": "/pl/film/grobowiec-swietlikow",
+    "instagram": "https://www.instagram.com/reel/DVy34bAEy7o/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": null,
+   "how": "not_found",
+   "candidates": [
+    {
+     "id": "tm183157",
+     "type": "MOVIE",
+     "title": "Trudno być Bogiem",
+     "original": "Трудно быть богом",
+     "year": 2014,
+     "path": "/pl/film/hard-to-be-a-god",
+     "exact": false
+    },
+    {
+     "id": "ts435524",
+     "type": "SHOW",
+     "title": "Sentenced to Be a Hero",
+     "original": "Yûsha-kei ni Shosu Chôbatsu Yûsha 9004-tai Keimu Kiroku",
+     "year": 2026,
+     "path": "/pl/serial/yusha-kei-ni-shosu-chobatsu-yusha-9004-tai-keimu-kiroku",
+     "exact": false
+    },
+    {
+     "id": "ts472536",
+     "type": "SHOW",
+     "title": "Tojima Wants to Be a Kamen Rider",
+     "original": "東島丹三郎は仮面ライダーになりたい",
+     "year": 2025,
+     "path": "/pl/serial/tojima-wants-to-be-a-kamen-rider",
+     "exact": false
+    },
+    {
+     "id": "ts383709",
+     "type": "SHOW",
+     "title": "Bukmacher",
+     "original": "Bookie",
+     "year": 2023,
+     "path": "/pl/serial/bookie-2023",
+     "exact": false
+    },
+    {
+     "id": "ts30933",
+     "type": "SHOW",
+     "title": "Milionerzy",
+     "original": "Milionerzy",
+     "year": 1999,
+     "path": "/pl/serial/milionerzy",
+     "exact": false
+    },
+    {
+     "id": "tm163249",
+     "type": "MOVIE",
+     "title": "Bucky Larson: Urodzony gwiazdor",
+     "original": "Bucky Larson: Born to Be a Star",
+     "year": 2011,
+     "path": "/pl/film/bucky-larson-urodzony-gwiazdor",
+     "exact": false
+    }
+   ],
+   "seed": {
+    "title": "Hard to Be a God",
+    "title_pl": "Hard to Be a God",
+    "year": "",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Nie dostarczono stron źródłowych pozwalających potwierdzić film ani jego dostępność."
+   }
+  },
+  {
+   "id": "tm403709",
+   "how": "justwatch_path",
+   "path": "/pl/film/historia-malzenska",
+   "seed": {
+    "title": "Marriage Story",
+    "title_pl": "Historia małżeńska",
+    "year": "2019",
+    "jw_path": "/pl/film/historia-malzenska",
+    "instagram": "https://www.instagram.com/reel/DG0mX2wtllo/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1659759",
+   "how": "justwatch_path",
+   "path": "/pl/film/i-swear",
+   "seed": {
+    "title": "I swear",
+    "title_pl": "I Swear",
+    "year": "2025",
+    "jw_path": "/pl/film/i-swear",
+    "instagram": "https://www.instagram.com/reel/DbGo6vhol1f/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm38439",
+   "how": "override:title+year",
+   "candidates": [
+    {
+     "id": "tm38439",
+     "type": "MOVIE",
+     "title": "Oni",
+     "original": "Ils",
+     "year": 2006,
+     "path": "/pl/film/oni-2006",
+     "exact": true
+    },
+    {
+     "id": "ts325752",
+     "type": "SHOW",
+     "title": "Władca Pierścieni: Pierścienie Władzy",
+     "original": "The Lord of the Rings: The Rings of Power",
+     "year": 2022,
+     "path": "/pl/serial/the-lord-of-the-rings-the-rings-of-power",
+     "exact": false
+    },
+    {
+     "id": "tm44313",
+     "type": "MOVIE",
+     "title": "Władca Pierścieni: Drużyna Pierścienia",
+     "original": "The Lord of the Rings: The Fellowship of the Ring",
+     "year": 2001,
+     "path": "/pl/film/the-lord-of-the-rings-the-fellowship-of-the-ring",
+     "exact": false
+    },
+    {
+     "id": "tm142381",
+     "type": "MOVIE",
+     "title": "Władca Pierścieni: Powrót króla",
+     "original": "The Lord of the Rings: The Return of the King",
+     "year": 2003,
+     "path": "/pl/film/the-lord-of-the-rings-the-return-of-the-king",
+     "exact": false
+    },
+    {
+     "id": "tm115982",
+     "type": "MOVIE",
+     "title": "Władca Pierścieni: Dwie wieże",
+     "original": "The Lord of the Rings: The Two Towers",
+     "year": 2002,
+     "path": "/pl/film/the-lord-of-the-rings-the-two-towers",
+     "exact": false
+    },
+    {
+     "id": "ts300406",
+     "type": "SHOW",
+     "title": "Sympatyk",
+     "original": "The Sympathizer",
+     "year": 2024,
+     "path": "/pl/serial/the-sympathizer",
+     "exact": false
+    }
+   ],
+   "override_reason": "Post DJUMfbaRPsG to lista thrillerów z mocnym finałem; francuski horror „Ils” (2006).",
+   "seed": {
+    "title": "Ils",
+    "title_pl": "Ils",
+    "year": "",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/reel/DJUMfbaRPsG/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Brak pobranych źródeł; tytuł i rok przyjęto wyłącznie z zapytania."
+   }
+  },
+  {
+   "id": "tm47890",
+   "how": "justwatch_path",
+   "path": "/pl/film/inni-2001",
+   "seed": {
+    "title": "The Others",
+    "title_pl": "Inni",
+    "year": "2001",
+    "jw_path": "/pl/film/inni-2001",
+    "instagram": "https://www.instagram.com/reel/DNs2o5gYjC5/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Upflix pokazuje dodatkowe oferty, ale w pobranej treści nie da się odczytać nazw usług; wykorzystano czytelne dane JustWatch."
+   }
+  },
+  {
+   "id": "tm157099",
+   "how": "justwatch_path",
+   "path": "/pl/film/interstellar",
+   "seed": {
+    "title": "Interstellar",
+    "title_pl": "Interstellar",
+    "year": "2014",
+    "jw_path": "/pl/film/interstellar",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1591865",
+   "how": "justwatch_path",
+   "path": "/pl/film/jay-kelly",
+   "seed": {
+    "title": "Jay Kelly",
+    "title_pl": "Jay Kelly",
+    "year": "",
+    "jw_path": "/pl/film/jay-kelly",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Rok filmu nie został podany w dostępnej treści strony."
+   }
+  },
+  {
+   "id": "tm103711",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-conformist",
+   "seed": {
+    "title": "Il Conformista",
+    "title_pl": "Konformista",
+    "year": "1971",
+    "jw_path": "/pl/film/the-conformist",
+    "instagram": "https://www.instagram.com/reel/DbAykLfof_2/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm244209",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-shape-of-water",
+   "seed": {
+    "title": "The Shape of Water",
+    "title_pl": "Kształt wody",
+    "year": "2017",
+    "jw_path": "/pl/film/the-shape-of-water",
+    "instagram": "https://www.instagram.com/reel/DO-sKJ2D7Pr/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm445971",
+   "how": "justwatch_path",
+   "path": "/pl/film/klamstewko",
+   "seed": {
+    "title": "The Farewell",
+    "title_pl": "Kłamstewko",
+    "year": "2019",
+    "jw_path": "/pl/film/klamstewko",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje, że obecnie nie ma darmowych opcji oglądania."
+   }
+  },
+  {
+   "id": "tm143617",
+   "how": "justwatch_path",
+   "path": "/pl/film/la-la-land",
+   "seed": {
+    "title": "La La Land",
+    "title_pl": "La La Land",
+    "year": "2016",
+    "jw_path": "/pl/film/la-la-land",
+    "instagram": "https://www.instagram.com/reel/DMqLmyjNsY_/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm166586",
+   "how": "justwatch_path",
+   "path": "/pl/film/labirynt",
+   "seed": {
+    "title": "Prisoners",
+    "title_pl": "Labirynt",
+    "year": "2013",
+    "jw_path": "/pl/film/labirynt",
+    "instagram": "https://www.instagram.com/p/Dc5YFK8IOVf/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Upflix wymienia również inne serwisy, m.in. Amazon Prime Video, Rakuten i MOJEeKINO, co nie zgadza się z JustWatch. Wybrano JustWatch jako źródło z nowszą datą aktualizacji. JustWatch podaje brak darmowych opcji."
+   }
+  },
+  {
+   "id": "tm344989",
+   "how": "justwatch_path",
+   "path": "/pl/film/lady-bird",
+   "seed": {
+    "title": "Lady Bird",
+    "title_pl": "Lady Bird",
+    "year": "2017",
+    "jw_path": "/pl/film/lady-bird",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1625414",
+   "how": "justwatch_path",
+   "path": "/pl/film/left-handed-girl",
+   "seed": {
+    "title": "left handed girl",
+    "title_pl": "Left-Handed Girl. To była ręka... diabła!",
+    "year": "2025",
+    "jw_path": "/pl/film/left-handed-girl",
+    "instagram": "https://www.instagram.com/reel/DTJEbHuka1C/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje, że film nie jest dostępny do streamingu w Polsce; pominięto oferty z innych krajów i okresy próbne."
+   }
+  },
+  {
+   "id": "tm1422047",
+   "how": "justwatch_path",
+   "path": "/pl/film/liczy-sie-wnetrze",
+   "seed": {
+    "title": "It's What's Inside",
+    "title_pl": "Liczy się wnętrze",
+    "year": "2024",
+    "jw_path": "/pl/film/liczy-sie-wnetrze",
+    "instagram": "https://www.instagram.com/reel/DdPmG3uSAub/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm373056",
+   "how": "justwatch_path",
+   "path": "/pl/film/lighthouse",
+   "seed": {
+    "title": "The Lighthouse",
+    "title_pl": "Lighthouse",
+    "year": "2019",
+    "jw_path": "/pl/film/lighthouse",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm143928",
+   "how": "justwatch_path",
+   "path": "/pl/film/homar",
+   "seed": {
+    "title": "The Lobster",
+    "title_pl": "Lobster",
+    "year": "2015",
+    "jw_path": "/pl/film/homar",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/; https://www.instagram.com/p/DGLUpVcshJB/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": null,
+   "how": "override:not_found",
+   "candidates": [
+    {
+     "id": "tm1123138",
+     "type": "MOVIE",
+     "title": "Pukając do drzwi",
+     "original": "Knock at the Cabin",
+     "year": 2023,
+     "path": "/pl/film/knock-at-the-cabin",
+     "exact": false
+    },
+    {
+     "id": "tm98756",
+     "type": "MOVIE",
+     "title": "Szwindel: Anatomia kryzysu",
+     "original": "Inside Job",
+     "year": 2010,
+     "path": "/pl/film/inside-job",
+     "exact": false
+    }
+   ],
+   "override_reason": "Opis posta DYFnAVDsWOq podaje twórców (Erik Pauser, Johan Söderberg) i rok 1998.",
+   "seed": {
+    "title": "Lucky People Center International",
+    "title_pl": "Lucky People Center International",
+    "year": "",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/reel/DYFnAVDsWOq/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Nie znaleziono pobranych stron potwierdzających film ani jego dostępność w Polsce."
+   }
+  },
+  {
+   "id": "tm97341",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-shining",
+   "seed": {
+    "title": "The Shining",
+    "title_pl": "Lśnienie",
+    "year": "1980",
+    "jw_path": "/pl/film/the-shining",
+    "instagram": "https://www.instagram.com/reel/DUqTSZXk178/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm39337",
+   "how": "title+year(±3)",
+   "candidates": [
+    {
+     "id": "ts6001",
+     "type": "SHOW",
+     "title": "Upadek",
+     "original": "The Fall",
+     "year": 2013,
+     "path": "/pl/serial/upadek",
+     "exact": true
+    },
+    {
+     "id": "tm39337",
+     "type": "MOVIE",
+     "title": "Magia uczuć",
+     "original": "The Fall",
+     "year": 2008,
+     "path": "/pl/film/magia-uczuc",
+     "exact": true
+    },
+    {
+     "id": "tm1248166",
+     "type": "MOVIE",
+     "title": "Kaskader",
+     "original": "The Fall Guy",
+     "year": 2024,
+     "path": "/pl/film/the-fall-guy",
+     "exact": false
+    },
+    {
+     "id": "tm1039759",
+     "type": "MOVIE",
+     "title": "The Fall",
+     "original": "The Fall",
+     "year": 2019,
+     "path": "/pl/film/the-fall",
+     "exact": true
+    },
+    {
+     "id": "tm1019345",
+     "type": "MOVIE",
+     "title": "Następstwa",
+     "original": "The Fallout",
+     "year": 2021,
+     "path": "/pl/film/the-fallout",
+     "exact": false
+    },
+    {
+     "id": "tm230378",
+     "type": "MOVIE",
+     "title": "Halo: The Fall of Reach",
+     "original": "Halo: The Fall of Reach",
+     "year": 2015,
+     "path": "/pl/film/halo-the-fall-of-reach",
+     "exact": false
+    }
+   ],
+   "seed": {
+    "title": "the fall",
+    "title_pl": "Magia uczuć",
+    "year": "2006",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/reel/DTJEbHuka1C/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Upflix podaje abonament MUBI oraz pakiet Amazon Mubi PL."
+   }
+  },
+  {
+   "id": "tm1589939",
+   "how": "justwatch_path",
+   "path": "/pl/film/materialists",
+   "seed": {
+    "title": "Materialists",
+    "title_pl": "Materialiści",
+    "year": "2025",
+    "jw_path": "/pl/film/materialists",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm19313",
+   "how": "justwatch_path",
+   "path": "/pl/film/memento",
+   "seed": {
+    "title": "Memento",
+    "title_pl": "Memento",
+    "year": "2000",
+    "jw_path": "/pl/film/memento",
+    "instagram": "https://www.instagram.com/reel/DcG0shMqUJU/; https://www.instagram.com/reel/DNs2o5gYjC5/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm439291",
+   "how": "justwatch_path",
+   "path": "/pl/film/midsommar-w-bialy-dzien",
+   "seed": {
+    "title": "Midsommar",
+    "title_pl": "Midsommar. W biały dzień",
+    "year": "2019",
+    "jw_path": "/pl/film/midsommar-w-bialy-dzien",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm36291",
+   "how": "justwatch_path",
+   "path": "/pl/film/mistrz-2012",
+   "seed": {
+    "title": "The Master",
+    "title_pl": "Mistrz",
+    "year": "2012",
+    "jw_path": "/pl/film/mistrz-2012",
+    "instagram": "https://www.instagram.com/reel/DUgLW5FD4lM/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch nie znalazł ofert w Polsce; wymienione dostępności dotyczą innych krajów."
+   }
+  },
+  {
+   "id": "tm134211",
+   "how": "justwatch_path",
+   "path": "/pl/film/miedzy-slowami",
+   "seed": {
+    "title": "Lost in Translation",
+    "title_pl": "Między Słowami",
+    "year": "2003",
+    "jw_path": "/pl/film/miedzy-slowami",
+    "instagram": "https://www.instagram.com/reel/DG0mX2wtllo/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm245132",
+   "how": "justwatch_path",
+   "path": "/pl/film/moonlight",
+   "seed": {
+    "title": "Moonlight",
+    "title_pl": "Moonlight",
+    "year": "2016",
+    "jw_path": "/pl/film/moonlight",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/; https://www.instagram.com/p/DShzHHIEbCi/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona informuje, że film nie jest dostępny w Polsce; oferty z innych krajów pominięto."
+   }
+  },
+  {
+   "id": "tm147127",
+   "how": "justwatch_path",
+   "path": "/pl/film/mr-nobody",
+   "seed": {
+    "title": "Mr. Nobody",
+    "title_pl": "Mr. Nobody",
+    "year": "",
+    "jw_path": "/pl/film/mr-nobody",
+    "instagram": "https://www.instagram.com/p/DGLUpVcshJB/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch informuje, że nie znalazł opcji streamingu w Polsce."
+   }
+  },
+  {
+   "id": "tm56184",
+   "how": "justwatch_path",
+   "path": "/pl/film/mroczny-rycerz",
+   "seed": {
+    "title": "The Dark Knight",
+    "title_pl": "Mroczny Rycerz",
+    "year": "2008",
+    "jw_path": "/pl/film/mroczny-rycerz",
+    "instagram": "https://www.instagram.com/p/DT0IJS2jFZg/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1859266",
+   "how": "justwatch_path",
+   "path": "/pl/film/mulholland-drive",
+   "seed": {
+    "title": "Mulholland Drive",
+    "title_pl": "Mulholland Drive",
+    "year": "2001",
+    "jw_path": "/pl/film/mulholland-drive",
+    "instagram": "https://www.instagram.com/p/DShzHHIEbCi/; https://www.instagram.com/reel/DQEcTbyDwY6/; https://www.instagram.com/reel/DDMgn0cvGfE/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje rok 1999, natomiast query i strona Filmwebu wskazują film z 2001 roku; dopasowanie dotyczy tego samego filmu."
+   }
+  },
+  {
+   "id": "tm1254721",
+   "how": "justwatch_path",
+   "path": "/pl/film/talk-to-me-2022",
+   "seed": {
+    "title": "Talk to Me",
+    "title_pl": "Mów do mnie!",
+    "year": "2023",
+    "jw_path": "/pl/film/talk-to-me-2022",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje, że obecnie nie ma darmowych opcji oglądania."
+   }
+  },
+  {
+   "id": "tm7867",
+   "how": "justwatch_path",
+   "path": "/pl/film/nienawisc",
+   "seed": {
+    "title": "La Haine",
+    "title_pl": "Nienawiść",
+    "year": "1995",
+    "jw_path": "/pl/film/nienawisc",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm366227",
+   "how": "justwatch_path",
+   "path": "/pl/film/uncut-gems",
+   "seed": {
+    "title": "Uncut Gems",
+    "title_pl": "Nieoszlifowane diamenty",
+    "year": "2019",
+    "jw_path": "/pl/film/uncut-gems",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm53600",
+   "how": "justwatch_path",
+   "path": "/pl/film/niewinni-czarodzieje",
+   "seed": {
+    "title": "Niewinni czarodzieje",
+    "title_pl": "Niewinni czarodzieje",
+    "year": "1960",
+    "jw_path": "/pl/film/niewinni-czarodzieje",
+    "instagram": "https://www.instagram.com/reel/DRXPnW4jTiy/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1941661",
+   "how": "justwatch_path",
+   "path": "/pl/film/remarkably-bright-creatures",
+   "seed": {
+    "title": "Niezwykle szlachetne stworzenia",
+    "title_pl": "Niezwykle szlachetne stworzenia",
+    "year": "2026",
+    "jw_path": "/pl/film/remarkably-bright-creatures",
+    "instagram": "https://www.instagram.com/reel/DbGo6vhol1f/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm205861",
+   "how": "justwatch_path",
+   "path": "/pl/film/nowy-poczatek",
+   "seed": {
+    "title": "Arrival",
+    "title_pl": "Nowy początek",
+    "year": "2016",
+    "jw_path": "/pl/film/nowy-poczatek",
+    "instagram": "https://www.instagram.com/p/Dc5YFK8IOVf/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje, że brak obecnie darmowych opcji."
+   }
+  },
+  {
+   "id": "tm1674759",
+   "how": "justwatch_path",
+   "path": "/pl/film/obsession-2026",
+   "seed": {
+    "title": "Obsesja",
+    "title_pl": "Obsesja",
+    "year": "2026",
+    "jw_path": "/pl/film/obsession-2026",
+    "instagram": "https://www.instagram.com/reel/DbGo6vhol1f/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Dopasowanie do filmu z 2026 r. na podstawie kontekstu listy polskich premier 2026 w zapisanym opisie."
+   }
+  },
+  {
+   "id": "tm136559",
+   "how": "justwatch_path",
+   "path": "/pl/film/oldboy",
+   "seed": {
+    "title": "Oldboy",
+    "title_pl": "Oldboy",
+    "year": "2003",
+    "jw_path": "/pl/film/oldboy",
+    "instagram": "https://www.instagram.com/reel/DJUMfbaRPsG/; https://www.instagram.com/p/DGLUpVcshJB/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm414170",
+   "how": "justwatch_path",
+   "path": "/pl/film/parasite-2019",
+   "seed": {
+    "title": "Parasite",
+    "title_pl": "Parasite",
+    "year": "2019",
+    "jw_path": "/pl/film/parasite-2019",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/; https://www.instagram.com/reel/DThL0x6k9KX/; https://www.instagram.com/p/DShzHHIEbCi/; https://www.instagram.com/reel/DNs2o5gYjC5/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm174079",
+   "how": "justwatch_path",
+   "path": "/pl/film/paryz-teksas",
+   "seed": {
+    "title": "Paris, Texas",
+    "title_pl": "Paryż, Teksas",
+    "year": "1984",
+    "jw_path": "/pl/film/paryz-teksas",
+    "instagram": "https://www.instagram.com/reel/DVy34bAEy7o/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1327369",
+   "how": "justwatch_path",
+   "path": "/pl/film/perfect-days",
+   "seed": {
+    "title": "perfect days",
+    "title_pl": "Perfect Days",
+    "year": "2023",
+    "jw_path": "/pl/film/perfect-days",
+    "instagram": "https://www.instagram.com/reel/DTJEbHuka1C/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm142472",
+   "how": "justwatch_path",
+   "path": "/pl/film/piaty-wymiar",
+   "seed": {
+    "title": "Triangle",
+    "title_pl": "Piąty wymiar",
+    "year": "2009",
+    "jw_path": "/pl/film/piaty-wymiar",
+    "instagram": "https://www.instagram.com/reel/DcG0shMqUJU/; https://www.instagram.com/reel/DQEcTbyDwY6/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Upflix podaje brak dostępności, ale nowsza, datowana strona JustWatch wskazuje bezpłatne oglądanie z reklamami."
+   }
+  },
+  {
+   "id": "tm50492",
+   "how": "justwatch_path",
+   "path": "/pl/film/pociag",
+   "seed": {
+    "title": "Pociąg",
+    "title_pl": "Pociąg",
+    "year": "1959",
+    "jw_path": "/pl/film/pociag",
+    "instagram": "https://www.instagram.com/reel/DRXPnW4jTiy/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm7320",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-usual-suspects",
+   "seed": {
+    "title": "The Usual Suspects",
+    "title_pl": "Podejrzani",
+    "year": "1995",
+    "jw_path": "/pl/film/the-usual-suspects",
+    "instagram": "https://www.instagram.com/reel/DNs2o5gYjC5/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona informuje, że obecnie nie ma darmowych opcji oglądania."
+   }
+  },
+  {
+   "id": "tm42409",
+   "how": "justwatch_path",
+   "path": "/pl/film/podziemny-krag",
+   "seed": {
+    "title": "Fight Club",
+    "title_pl": "Podziemny krąg",
+    "year": "1999",
+    "jw_path": "/pl/film/podziemny-krag",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Rakuten TV udostępnia film bezpłatnie z reklamami."
+   }
+  },
+  {
+   "id": "tm93739",
+   "how": "justwatch_path",
+   "path": "/pl/film/pogorzelisko",
+   "seed": {
+    "title": "Incendies",
+    "title_pl": "Pogorzelisko",
+    "year": "2010",
+    "jw_path": "/pl/film/pogorzelisko",
+    "instagram": "https://www.instagram.com/p/Dc5YFK8IOVf/; https://www.instagram.com/reel/DJUMfbaRPsG/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm75465",
+   "how": "justwatch_path",
+   "path": "/pl/film/atonement",
+   "seed": {
+    "title": "Atonement",
+    "title_pl": "Pokuta",
+    "year": "2007",
+    "jw_path": "/pl/film/atonement",
+    "instagram": "https://www.instagram.com/reel/DG0mX2wtllo/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1294945",
+   "how": "justwatch_path",
+   "path": "/pl/film/past-lives",
+   "seed": {
+    "title": "Past Lives",
+    "title_pl": "Poprzednie życie",
+    "year": "2023",
+    "jw_path": "/pl/film/past-lives",
+    "instagram": "https://www.instagram.com/reel/DVy34bAEy7o/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm22747",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-prestige",
+   "seed": {
+    "title": "The Prestige",
+    "title_pl": "Prestiż",
+    "year": "2006",
+    "jw_path": "/pl/film/the-prestige",
+    "instagram": "https://www.instagram.com/p/DZCxSysCi4Q/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm2887285",
+   "how": "justwatch_path",
+   "path": "/pl/film/primetime",
+   "seed": {
+    "title": "Primetime",
+    "title_pl": "Primetime",
+    "year": "2026",
+    "jw_path": "/pl/film/primetime",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Film jest wskazany jako niedostępny w streamingu; informacja o kinach i biletach została pominięta."
+   }
+  },
+  {
+   "id": "tm266676",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-florida-project",
+   "seed": {
+    "title": "The Florida Project",
+    "title_pl": "Projekt Floryda",
+    "year": "2017",
+    "jw_path": "/pl/film/the-florida-project",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm146588",
+   "how": "justwatch_path",
+   "path": "/pl/film/predestination",
+   "seed": {
+    "title": "Predestination",
+    "title_pl": "Przeznaczenie",
+    "year": "2014",
+    "jw_path": "/pl/film/predestination",
+    "instagram": "https://www.instagram.com/reel/DcG0shMqUJU/; https://www.instagram.com/reel/DQEcTbyDwY6/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1522006",
+   "how": "justwatch_path",
+   "path": "/pl/film/friendship-2024",
+   "seed": {
+    "title": "Friendship",
+    "title_pl": "Przyjaźń",
+    "year": "2025",
+    "jw_path": "/pl/film/friendship-2024",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Adres URL zawiera rok 2024, ale strona podaje rok filmu jako 2025."
+   }
+  },
+  {
+   "id": "tm28017",
+   "how": "justwatch_path",
+   "path": "/pl/film/eden-lake",
+   "seed": {
+    "title": "Eden Lake",
+    "title_pl": "Rajskie Jezioro",
+    "year": "2008",
+    "jw_path": "/pl/film/eden-lake",
+    "instagram": "https://www.instagram.com/reel/DJUMfbaRPsG/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": null,
+   "how": "ambiguous",
+   "candidates": [
+    {
+     "id": "ts20052",
+     "type": "SHOW",
+     "title": "Resurrection",
+     "original": "Resurrection",
+     "year": 2014,
+     "path": "/pl/serial/resurrection",
+     "exact": true
+    },
+    {
+     "id": "tm1605610",
+     "type": "MOVIE",
+     "title": "Zmartwychwstanie",
+     "original": "狂野时代",
+     "year": 2025,
+     "path": "/pl/film/zmartwychwstanie",
+     "exact": false
+    },
+    {
+     "id": "tm1138023",
+     "type": "MOVIE",
+     "title": "Wskrzeszenie",
+     "original": "Resurrection",
+     "year": 2022,
+     "path": "/pl/film/resurrection-2022",
+     "exact": true
+    },
+    {
+     "id": "tm60431",
+     "type": "MOVIE",
+     "title": "Odkupienie",
+     "original": "Resurrection",
+     "year": 1999,
+     "path": "/pl/film/odkupienie",
+     "exact": true
+    },
+    {
+     "id": "tm206701",
+     "type": "MOVIE",
+     "title": "Zmartwychwstały",
+     "original": "Risen",
+     "year": 2016,
+     "path": "/pl/film/zmartwychwstaly",
+     "exact": false
+    },
+    {
+     "id": "tm1236787",
+     "type": "MOVIE",
+     "title": "Wskrzeszenie",
+     "original": "Wskrzeszenie",
+     "year": 2022,
+     "path": "/pl/film/wskrzeszenie",
+     "exact": false
+    }
+   ],
+   "seed": {
+    "title": "Resurrection",
+    "title_pl": "Resurrection",
+    "year": "",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/reel/DYXKn8tjBh3/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Tytuł „Resurrection” jest niejednoznaczny; pobrana strona dotyczy filmu z 2021 roku „Zmartwychwstanie: Uczniowie Jezusa”, ale nie da się potwierdzić, że chodzi o ten film."
+   }
+  },
+  {
+   "id": "tm39147",
+   "how": "justwatch_path",
+   "path": "/pl/film/rozgrywka",
+   "seed": {
+    "title": "The Score",
+    "title_pl": "Rozgrywka",
+    "year": "2001",
+    "jw_path": "/pl/film/rozgrywka",
+    "instagram": "https://www.instagram.com/reel/DR4-YLqgDDy/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona dotyczy właściwego filmu, ale podaje, że nie znaleziono go obecnie w ofercie online."
+   }
+  },
+  {
+   "id": "tm139536",
+   "how": "justwatch_path",
+   "path": "/pl/film/mystic-river",
+   "seed": {
+    "title": "Mystic River",
+    "title_pl": "Rzeka tajemnic",
+    "year": "2003",
+    "jw_path": "/pl/film/mystic-river",
+    "instagram": "https://www.instagram.com/reel/DJUMfbaRPsG/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm165603",
+   "how": "justwatch_path",
+   "path": "/pl/film/rownolegla-rzeczywistosc",
+   "seed": {
+    "title": "Coherence",
+    "title_pl": "Równoległa rzeczywistość",
+    "year": "2014",
+    "jw_path": "/pl/film/rownolegla-rzeczywistosc",
+    "instagram": "https://www.instagram.com/reel/DcG0shMqUJU/; https://www.instagram.com/reel/DQEcTbyDwY6/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm142162",
+   "how": "justwatch_path",
+   "path": "/pl/film/green-room",
+   "seed": {
+    "title": "Green Room",
+    "title_pl": "Sala Strachu",
+    "year": "2016",
+    "jw_path": "/pl/film/green-room",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm80237",
+   "how": "justwatch_path",
+   "path": "/pl/film/salto",
+   "seed": {
+    "title": "Salto",
+    "title_pl": "Salto",
+    "year": "1965",
+    "jw_path": "/pl/film/salto",
+    "instagram": "https://www.instagram.com/reel/DRXPnW4jTiy/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje brak darmowych opcji. Rok 1965 potwierdza strona Filmweb wskazana w wynikach."
+   }
+  },
+  {
+   "id": "tm141107",
+   "how": "justwatch_path",
+   "path": "/pl/film/sicario",
+   "seed": {
+    "title": "Sicario",
+    "title_pl": "Sicario",
+    "year": "2015",
+    "jw_path": "/pl/film/sicario",
+    "instagram": "https://www.instagram.com/p/Dc5YFK8IOVf/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1483991",
+   "how": "justwatch_path",
+   "path": "/pl/film/sirat",
+   "seed": {
+    "title": "Sirat",
+    "title_pl": "Sirât",
+    "year": "2025",
+    "jw_path": "/pl/film/sirat",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm166118",
+   "how": "justwatch_path",
+   "path": "/pl/film/snowpiercer-arka-przyszlosci",
+   "seed": {
+    "title": "Snowpiercer",
+    "title_pl": "Snowpiercer: Arka przyszłości",
+    "year": "2013",
+    "jw_path": "/pl/film/snowpiercer-arka-przyszlosci",
+    "instagram": "https://www.instagram.com/reel/DThL0x6k9KX/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm155267",
+   "how": "justwatch_path",
+   "path": "/pl/film/solaris-1972",
+   "seed": {
+    "title": "Solaris",
+    "title_pl": "Solaris",
+    "year": "1972",
+    "jw_path": "/pl/film/solaris-1972",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje, że film nie ma obecnie darmowej opcji oglądania."
+   }
+  },
+  {
+   "id": "tm1613945",
+   "how": "override:title+year",
+   "candidates": [
+    {
+     "id": "tm1613945",
+     "type": "MOVIE",
+     "title": "Wpatrując się w słońce",
+     "original": "In die Sonne schauen",
+     "year": 2025,
+     "path": "/pl/film/sound-of-falling",
+     "exact": true
+    },
+    {
+     "id": "ts1994",
+     "type": "SHOW",
+     "title": "Powstać z popiołów",
+     "original": "Ashes to Ashes",
+     "year": 2008,
+     "path": "/pl/serial/powstac-z-popiolow",
+     "exact": false
+    },
+    {
+     "id": "tm462046",
+     "type": "MOVIE",
+     "title": "Ekstaza",
+     "original": "Bliss",
+     "year": 2019,
+     "path": "/pl/film/ekstaza",
+     "exact": false
+    },
+    {
+     "id": "tm1490851",
+     "type": "MOVIE",
+     "title": "Ucieczka",
+     "original": "Talju",
+     "year": 2024,
+     "path": "/pl/film/escape-2024-1",
+     "exact": false
+    },
+    {
+     "id": "tm129449",
+     "type": "MOVIE",
+     "title": "Powrót do przyszłości",
+     "original": "Back to the Future",
+     "year": 1985,
+     "path": "/pl/film/powrot-do-przyszlosci",
+     "exact": false
+    },
+    {
+     "id": "tm173051",
+     "type": "MOVIE",
+     "title": "Last Summer",
+     "original": "Last Summer",
+     "year": 2013,
+     "path": "/pl/film/last-summer-2013",
+     "exact": false
+    }
+   ],
+   "override_reason": "„Sound of Falling” to międzynarodowy tytuł filmu Maschy Schilinski „In die Sonne schauen” (Cannes 2025).",
+   "seed": {
+    "title": "Sound of Falling",
+    "title_pl": "Sound of Falling",
+    "year": "",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Brak pobranych stron źródłowych; nie można potwierdzić dopasowania ani dostępności."
+   }
+  },
+  {
+   "id": "tm18499",
+   "how": "justwatch_path",
+   "path": "/pl/film/spragnieni-milosci",
+   "seed": {
+    "title": "In the Mood for Love",
+    "title_pl": "Spragnieni miłości",
+    "year": "2000",
+    "jw_path": "/pl/film/spragnieni-milosci",
+    "instagram": "https://www.instagram.com/p/DShzHHIEbCi/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje, że film nie jest dostępny do streamingu w Polsce."
+   }
+  },
+  {
+   "id": "tm68970",
+   "how": "justwatch_path",
+   "path": "/pl/film/spring-breakers",
+   "seed": {
+    "title": "Spring Breakers",
+    "title_pl": "Spring Breakers",
+    "year": "2013",
+    "jw_path": "/pl/film/spring-breakers",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona podaje brak opcji streamingu w Polsce; oferty z innych krajów pominięto."
+   }
+  },
+  {
+   "id": "tm1392723",
+   "how": "justwatch_path",
+   "path": "/pl/film/marmalade",
+   "seed": {
+    "title": "Marmalade",
+    "title_pl": "Słodki przekręt",
+    "year": "",
+    "jw_path": "/pl/film/marmalade",
+    "instagram": "https://www.instagram.com/reel/DdPmG3uSAub/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm29409",
+   "how": "title+year",
+   "candidates": [
+    {
+     "id": "tm29409",
+     "type": "MOVIE",
+     "title": "Służący",
+     "original": "The Servant",
+     "year": 1963,
+     "path": "/pl/film/sluzacy",
+     "exact": true
+    },
+    {
+     "id": "tm885567",
+     "type": "MOVIE",
+     "title": "Stracone złudzenia",
+     "original": "Illusions perdues",
+     "year": 2021,
+     "path": "/pl/film/lost-illusions",
+     "exact": false
+    },
+    {
+     "id": "ts89568",
+     "type": "SHOW",
+     "title": "Servant",
+     "original": "Servant",
+     "year": 2019,
+     "path": "/pl/serial/servant",
+     "exact": true
+    },
+    {
+     "id": "ts38304",
+     "type": "SHOW",
+     "title": "Sługa narodu",
+     "original": "Слуга народу",
+     "year": 2015,
+     "path": "/pl/serial/sluga-narodu",
+     "exact": false
+    },
+    {
+     "id": "tm172748",
+     "type": "MOVIE",
+     "title": "Garden of Hedon",
+     "original": "Garden of Hedon",
+     "year": 2013,
+     "path": "/pl/film/garden-of-hedon",
+     "exact": false
+    },
+    {
+     "id": "ts53559",
+     "type": "SHOW",
+     "title": "Opowieść podręcznej",
+     "original": "The Handmaid's Tale",
+     "year": 2017,
+     "path": "/pl/serial/opowiesc-podrecznej",
+     "exact": false
+    }
+   ],
+   "seed": {
+    "title": "The Servant",
+    "title_pl": "Służący",
+    "year": "1963",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm45399",
+   "how": "justwatch_path",
+   "path": "/pl/film/tajne-przez-poufne",
+   "seed": {
+    "title": "Burn After Reading",
+    "title_pl": "Tajne przez poufne",
+    "year": "2008",
+    "jw_path": "/pl/film/tajne-przez-poufne",
+    "instagram": "",
+    "sources": "Lekko Stronniczy #2724",
+    "youtube": "https://www.youtube.com/watch?v=mEcLMTVSklc",
+    "cinobo": "https://cinobo.com/pl/title/burn-after-reading",
+    "note": "Źródło: YouTube, nie Instagram. Zachowano nazwę kolumny title_from_instagram dla zgodności ze starszą wersją CSV."
+   }
+  },
+  {
+   "id": "tm1492505",
+   "how": "justwatch_path",
+   "path": "/pl/film/tajny-agent-2025",
+   "seed": {
+    "title": "The Secret Agent",
+    "title_pl": "Tajny agent",
+    "year": "2025",
+    "jw_path": "/pl/film/tajny-agent-2025",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1663871",
+   "how": "justwatch_path",
+   "path": "/pl/film/testament-ann-lee",
+   "seed": {
+    "title": "The Testament of Ann Lee",
+    "title_pl": "Testament Ann Lee",
+    "year": "2025",
+    "jw_path": "/pl/film/testament-ann-lee",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm28886",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-host-potwor",
+   "seed": {
+    "title": "The Host",
+    "title_pl": "The Host: Potwór",
+    "year": "2006",
+    "jw_path": "/pl/film/the-host-potwor",
+    "instagram": "https://www.instagram.com/reel/DThL0x6k9KX/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje, że film nie jest obecnie dostępny w streamingu."
+   }
+  },
+  {
+   "id": null,
+   "how": "ambiguous",
+   "candidates": [
+    {
+     "id": "tm54023",
+     "type": "MOVIE",
+     "title": "Polowanie",
+     "original": "Jagten",
+     "year": 2012,
+     "path": "/pl/film/polowanie",
+     "exact": false
+    },
+    {
+     "id": "tm414221",
+     "type": "MOVIE",
+     "title": "Polowanie",
+     "original": "The Hunt",
+     "year": 2020,
+     "path": "/pl/film/polowanie-2020",
+     "exact": true
+    },
+    {
+     "id": "ts81219",
+     "type": "SHOW",
+     "title": "Łowcy",
+     "original": "Hunters",
+     "year": 2020,
+     "path": "/pl/serial/hunters",
+     "exact": false
+    },
+    {
+     "id": "ts449822",
+     "type": "SHOW",
+     "title": "Polowanie",
+     "original": "Traqués",
+     "year": 2026,
+     "path": "/pl/serial/polowanie-2025",
+     "exact": false
+    },
+    {
+     "id": "tm1598137",
+     "type": "MOVIE",
+     "title": "Po polowaniu",
+     "original": "After the Hunt",
+     "year": 2025,
+     "path": "/pl/film/po-polowaniu",
+     "exact": false
+    },
+    {
+     "id": "ts89432",
+     "type": "SHOW",
+     "title": "La caza. Monteperdido",
+     "original": "La caza",
+     "year": 2019,
+     "path": "/pl/serial/la-caza",
+     "exact": false
+    }
+   ],
+   "seed": {
+    "title": "The Hunt",
+    "title_pl": "The Hunt",
+    "year": "",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/reel/Dcy7yGENrXO/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Brak roku i danych identyfikujących film; opis dotyczy polowania wilków na jelenia, więc nie można potwierdzić, że chodzi o zamówiony tytuł."
+   }
+  },
+  {
+   "id": "tm39518",
+   "how": "override:title+year",
+   "candidates": [
+    {
+     "id": "tm39518",
+     "type": "MOVIE",
+     "title": "Resolution",
+     "original": "Resolution",
+     "year": 2013,
+     "path": "/pl/film/resolution",
+     "exact": true
+    },
+    {
+     "id": "ts452159",
+     "type": "SHOW",
+     "title": "AARO: Biuro ds. zjawisk paranormalnych",
+     "original": "Zen-ryoiki ijo kaiketsu shitsu",
+     "year": 2024,
+     "path": "/pl/serial/zen-ryoiki-ijo-kaiketsu-shitsu",
+     "exact": false
+    },
+    {
+     "id": "ts247434",
+     "type": "SHOW",
+     "title": "The Chosen. Wybrani",
+     "original": "The Chosen",
+     "year": 2019,
+     "path": "/pl/serial/the-chosen-wybrani",
+     "exact": false
+    },
+    {
+     "id": "ts475917",
+     "type": "SHOW",
+     "title": "THE GHOST IN THE SHELL",
+     "original": "Kôkaku Kidôtai",
+     "year": 2026,
+     "path": "/pl/serial/the-ghost-in-the-shell",
+     "exact": false
+    },
+    {
+     "id": "tm9668",
+     "type": "MOVIE",
+     "title": "Ghost in the Shell",
+     "original": "GHOST IN THE SHELL / 攻殻機動隊",
+     "year": 1995,
+     "path": "/pl/film/duch-w-pancerzu",
+     "exact": false
+    },
+    {
+     "id": "ts299999",
+     "type": "SHOW",
+     "title": "The Office PL",
+     "original": "The Office PL",
+     "year": 2021,
+     "path": "/pl/serial/the-office-pl",
+     "exact": false
+    }
+   ],
+   "override_reason": "Post DcG0shMqUJU wymienia tytuł obok Triangle, Primer, Coherence i Predestination (mind-bendery); pasuje film Bensona i Moorheada z 2012 r.",
+   "seed": {
+    "title": "The Resolution",
+    "title_pl": "The Resolution",
+    "year": "",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/reel/DcG0shMqUJU/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Brak pobranych stron, więc nie można potwierdzić filmu ani jego dostępności."
+   }
+  },
+  {
+   "id": "tm136808",
+   "how": "justwatch_path",
+   "path": "/pl/film/tozsamosc",
+   "seed": {
+    "title": "Identity",
+    "title_pl": "Tożsamość",
+    "year": "2003",
+    "jw_path": "/pl/film/tozsamosc",
+    "instagram": "https://www.instagram.com/reel/DQEcTbyDwY6/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm13251",
+   "how": "justwatch_path",
+   "path": "/pl/film/upadle-anioly",
+   "seed": {
+    "title": "Fallen Angels",
+    "title_pl": "Upadłe anioły",
+    "year": "1995",
+    "jw_path": "/pl/film/upadle-anioly",
+    "instagram": "https://www.instagram.com/reel/Dd5SSEfPRUT/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje Cinobo jako serwis streamingowy i informuje o braku darmowych opcji. Upflix pokazuje dodatkowe płatne oferty, ale w dostarczonym opisie nie można przypisać ich do konkretnych serwisów."
+   }
+  },
+  {
+   "id": "tm211352",
+   "how": "justwatch_path",
+   "path": "/pl/film/w-objeciach-weza",
+   "seed": {
+    "title": "Embrace of the Serpent",
+    "title_pl": "W objęciach węża",
+    "year": "2015",
+    "jw_path": "/pl/film/w-objeciach-weza",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1586260",
+   "how": "justwatch_path",
+   "path": "/pl/film/sentimental-value",
+   "seed": {
+    "title": "Sentimental Value",
+    "title_pl": "Wartość sentymentalna",
+    "year": "2025",
+    "jw_path": "/pl/film/sentimental-value",
+    "instagram": "https://www.instagram.com/reel/DX1Fx6xBhpx/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm158646",
+   "how": "justwatch_path",
+   "path": "/pl/film/whiplash",
+   "seed": {
+    "title": "Whiplash",
+    "title_pl": "Whiplash",
+    "year": "2014",
+    "jw_path": "/pl/film/whiplash",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1576989",
+   "how": "justwatch_path",
+   "path": "/pl/film/marty-supreme",
+   "seed": {
+    "title": "Marty Supreme",
+    "title_pl": "Wielki Marty",
+    "year": "2025",
+    "jw_path": "/pl/film/marty-supreme",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm175820",
+   "how": "justwatch_path",
+   "path": "/pl/film/wrog",
+   "seed": {
+    "title": "Enemy",
+    "title_pl": "Wróg",
+    "year": "2013",
+    "jw_path": "/pl/film/wrog",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/; https://www.instagram.com/reel/DQEcTbyDwY6/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona JustWatch oznacza film rokiem 2014, choć zapytanie wskazuje 2013; tytuł oryginalny Enemy pasuje. JustWatch podaje, że obecnie nie ma darmowych opcji oglądania."
+   }
+  },
+  {
+   "id": "tm1137671",
+   "how": "justwatch_path",
+   "path": "/pl/film/everything-everywhere-all-at-once",
+   "seed": {
+    "title": "Everything Everywhere All at Once",
+    "title_pl": "Wszystko wszędzie naraz",
+    "year": "2022",
+    "jw_path": "/pl/film/everything-everywhere-all-at-once",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm128662",
+   "how": "justwatch_path",
+   "path": "/pl/film/wybuch",
+   "seed": {
+    "title": "Blowout",
+    "title_pl": "Wybuch",
+    "year": "1981",
+    "jw_path": "/pl/film/wybuch",
+    "instagram": "https://www.instagram.com/reel/Dd5SSEfPRUT/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona podaje oryginalny tytuł „Blow Out” (z odstępem)."
+   }
+  },
+  {
+   "id": "tm88290",
+   "how": "justwatch_path",
+   "path": "/pl/film/wynalazek",
+   "seed": {
+    "title": "Primer",
+    "title_pl": "Wynalazek",
+    "year": "2004",
+    "jw_path": "/pl/film/wynalazek",
+    "instagram": "https://www.instagram.com/reel/DcG0shMqUJU/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje, że film nie jest dostępny w streamingu."
+   }
+  },
+  {
+   "id": "tm99575",
+   "how": "justwatch_path",
+   "path": "/pl/film/shutter-island",
+   "seed": {
+    "title": "Shutter Island",
+    "title_pl": "Wyspa tajemnic",
+    "year": "2010",
+    "jw_path": "/pl/film/shutter-island",
+    "instagram": "https://www.instagram.com/p/DGLUpVcshJB/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm44313",
+   "how": "justwatch_path",
+   "path": "/pl/film/the-lord-of-the-rings-the-fellowship-of-the-ring",
+   "seed": {
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "title_pl": "Władca Pierścieni: Drużyna Pierścienia",
+    "year": "2001",
+    "jw_path": "/pl/film/the-lord-of-the-rings-the-fellowship-of-the-ring",
+    "instagram": "https://www.instagram.com/p/DX38GUTlEcz/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm136288",
+   "how": "title+year",
+   "candidates": [
+    {
+     "id": "tm136288",
+     "type": "MOVIE",
+     "title": "Zagadka Zbrodni",
+     "original": "살인의 추억",
+     "year": 2003,
+     "path": "/pl/film/zagadka-zbrodni",
+     "exact": true
+    },
+    {
+     "id": "ts85170",
+     "type": "SHOW",
+     "title": "Memories of the Alhambra",
+     "original": "알함브라 궁전의 추억",
+     "year": 2018,
+     "path": "/pl/serial/memories-of-the-alhambra",
+     "exact": false
+    },
+    {
+     "id": "tm31510",
+     "type": "MOVIE",
+     "title": "Bleach: Memories Of Nobody",
+     "original": "劇場版 BLEACH MEMORIES OF NOBODY",
+     "year": 2006,
+     "path": "/pl/film/bleach-memories-of-nobody",
+     "exact": false
+    },
+    {
+     "id": "tm1858357",
+     "type": "MOVIE",
+     "title": "Zapiski śmiertelnika",
+     "original": "Zapiski śmiertelnika",
+     "year": 2026,
+     "path": "/pl/film/zapiski-smiertelnika-2026",
+     "exact": false
+    },
+    {
+     "id": "ts35373",
+     "type": "SHOW",
+     "title": "Plastic Memories",
+     "original": "プラスティック・メモリーズ",
+     "year": 2015,
+     "path": "/pl/serial/plastic-memories",
+     "exact": false
+    },
+    {
+     "id": "tm1279141",
+     "type": "MOVIE",
+     "title": "Wspomnienia zła",
+     "original": "Recuerdos del mal",
+     "year": 2023,
+     "path": "/pl/film/recuerdos-del-mal",
+     "exact": false
+    }
+   ],
+   "seed": {
+    "title": "Memories of Murder",
+    "title_pl": "Zagadka zbrodni",
+    "year": "2003",
+    "jw_path": "",
+    "instagram": "https://www.instagram.com/reel/DThL0x6k9KX/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Upflix informuje, że tytuł jest obecnie niedostępny; JustWatch również nie wykazuje opcji streamingu w Polsce."
+   }
+  },
+  {
+   "id": "tm192346",
+   "how": "justwatch_path",
+   "path": "/pl/film/zagubiona-autostrada",
+   "seed": {
+    "title": "Lost Highway",
+    "title_pl": "Zagubiona autostrada",
+    "year": "1997",
+    "jw_path": "/pl/film/zagubiona-autostrada",
+    "instagram": "https://www.instagram.com/reel/DQEcTbyDwY6/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona informuje, że obecnie nie ma darmowych opcji oglądania."
+   }
+  },
+  {
+   "id": "tm94058",
+   "how": "justwatch_path",
+   "path": "/pl/film/zakochany-bez-pamieci",
+   "seed": {
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "title_pl": "Zakochany bez pamięci",
+    "year": "2004",
+    "jw_path": "/pl/film/zakochany-bez-pamieci",
+    "instagram": "https://www.instagram.com/reel/DQEcTbyDwY6/; https://www.instagram.com/reel/DG0mX2wtllo/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona informuje, że obecnie nie ma darmowych opcji oglądania."
+   }
+  },
+  {
+   "id": "tm1928868",
+   "how": "justwatch_path",
+   "path": "/pl/film/zaproszenie-2026",
+   "seed": {
+    "title": "The Invite",
+    "title_pl": "Zaproszenie",
+    "year": "2026",
+    "jw_path": "/pl/film/zaproszenie-2026",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/; https://www.instagram.com/reel/DbGo6vhol1f/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm44723",
+   "how": "justwatch_path",
+   "path": "/pl/film/zbrodnie-czasu",
+   "seed": {
+    "title": "Timecrimes",
+    "title_pl": "Zbrodnie Czasu",
+    "year": "2007",
+    "jw_path": "/pl/film/zbrodnie-czasu",
+    "instagram": "https://www.instagram.com/reel/DQEcTbyDwY6/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1486839",
+   "how": "justwatch_path",
+   "path": "/pl/film/weapons-2025",
+   "seed": {
+    "title": "Zniknięcia",
+    "title_pl": "Zniknięcia",
+    "year": "2025",
+    "jw_path": "/pl/film/weapons-2025",
+    "instagram": "https://www.instagram.com/reel/DSKHoIMDc0C/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch informuje, że obecnie nie ma bezpłatnych opcji oglądania."
+   }
+  },
+  {
+   "id": "tm52500",
+   "how": "justwatch_path",
+   "path": "/pl/film/znikniecie-1988",
+   "seed": {
+    "title": "The Vanishing",
+    "title_pl": "Zniknięcie",
+    "year": "1988",
+    "jw_path": "/pl/film/znikniecie-1988",
+    "instagram": "https://www.instagram.com/reel/DUqTSZXk178/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm2982496",
+   "how": "justwatch_path",
+   "path": "/pl/film/you-can-see-everything",
+   "seed": {
+    "title": "You Can See Everything",
+    "title_pl": "Zobaczysz wszystko",
+    "year": "2026",
+    "jw_path": "/pl/film/you-can-see-everything",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "Strona podaje, że film jest obecnie w kinach, ale nie jest dostępny online; biletów kinowych nie uwzględniono."
+   }
+  },
+  {
+   "id": "tm160314",
+   "how": "justwatch_path",
+   "path": "/pl/film/stay",
+   "seed": {
+    "title": "Stay",
+    "title_pl": "Zostań",
+    "year": "2005",
+    "jw_path": "/pl/film/stay",
+    "instagram": "https://www.instagram.com/reel/DRSw0nUji2h/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm122482",
+   "how": "justwatch_path",
+   "path": "/pl/film/zwierciadlo",
+   "seed": {
+    "title": "Zwierciadło",
+    "title_pl": "Zwierciadło",
+    "year": "1975",
+    "jw_path": "/pl/film/zwierciadlo",
+    "instagram": "https://www.instagram.com/reel/DVy34bAEy7o/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm1591246",
+   "how": "justwatch_path",
+   "path": "/pl/film/caught-stealing",
+   "seed": {
+    "title": "Caught Stealing",
+    "title_pl": "Złodziej z przypadku",
+    "year": "2025",
+    "jw_path": "/pl/film/caught-stealing",
+    "instagram": "https://www.instagram.com/p/DS0G7U9jk44/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "tm361039",
+   "how": "justwatch_path",
+   "path": "/pl/film/osma-klasa",
+   "seed": {
+    "title": "Eighth Grade",
+    "title_pl": "Ósma klasa",
+    "year": "2018",
+    "jw_path": "/pl/film/osma-klasa",
+    "instagram": "https://www.instagram.com/p/DfXIE1kgBDh/",
+    "sources": "Instagram",
+    "youtube": "",
+    "cinobo": "",
+    "note": "JustWatch podaje, że obecnie nie ma darmowych opcji oglądania."
+   }
+  }
+ ],
+ "watched": [
+  {
+   "id": "ts525697",
+   "how": "unique_title",
+   "candidates": [
+    {
+     "id": "ts525697",
+     "type": "SHOW",
+     "title": "Między mrokiem a geniuszem",
+     "original": "The Dark Wizard",
+     "year": 2026,
+     "path": "/pl/serial/the-dark-wizard",
+     "exact": true
+    },
+    {
+     "id": "ts21767",
+     "type": "SHOW",
+     "title": "Lexx",
+     "original": "Lexx",
+     "year": 1997,
+     "path": "/pl/serial/lexx",
+     "exact": false
+    },
+    {
+     "id": "ts87248",
+     "type": "SHOW",
+     "title": "In the Dark",
+     "original": "In the Dark",
+     "year": 2019,
+     "path": "/pl/serial/in-the-dark",
+     "exact": false
+    },
+    {
+     "id": "ts281899",
+     "type": "SHOW",
+     "title": "Into the Dark",
+     "original": "Into the Dark",
+     "year": 2018,
+     "path": "/pl/serial/into-the-dark",
+     "exact": false
+    }
+   ],
+   "seed": {
+    "title": "The Dark Wizard",
+    "year": "",
+    "kind": "SHOW",
+    "liked": "1",
+    "rating": "",
+    "note": "Podobał mi się (wypowiedź w rozmowie z asystentem, 2026)",
+    "source": "rozmowa"
+   }
+  },
+  {
+   "id": "tm2982496",
+   "how": "title+year",
+   "candidates": [
+    {
+     "id": "tm2982496",
+     "type": "MOVIE",
+     "title": "Zobaczysz wszystko",
+     "original": "You Can See Everything",
+     "year": 2026,
+     "path": "/pl/film/you-can-see-everything",
+     "exact": true
+    },
+    {
+     "id": "tm147221",
+     "type": "MOVIE",
+     "title": "Evangelion: 2.22 (Nie) możesz iść naprzód.",
+     "original": "ヱヴァンゲリヲン新劇場版：破",
+     "year": 2009,
+     "path": "/pl/film/wevuangeriwonxin-ju-chang-ban-po",
+     "exact": false
+    },
+    {
+     "id": "tm184546",
+     "type": "MOVIE",
+     "title": "Iluzja",
+     "original": "Now You See Me",
+     "year": 2013,
+     "path": "/pl/film/iluzja",
+     "exact": false
+    },
+    {
+     "id": "tm111828",
+     "type": "MOVIE",
+     "title": "Złap mnie, jeśli potrafisz",
+     "original": "Catch Me If You Can",
+     "year": 2002,
+     "path": "/pl/film/catch-me-if-you-can",
+     "exact": false
+    },
+    {
+     "id": "tm44524",
+     "type": "MOVIE",
+     "title": "Evangelion: 3.33 (Nie) możesz powtórzyć.",
+     "original": "ヱヴァンゲリヲン新劇場版:Q",
+     "year": 2012,
+     "path": "/pl/film/wevuangeriwonxin-ju-chang-ban-q",
+     "exact": false
+    },
+    {
+     "id": "tm863319",
+     "type": "MOVIE",
+     "title": "Iluzja 3",
+     "original": "Now You See Me: Now You Don't",
+     "year": 2025,
+     "path": "/pl/film/iluzja-3",
+     "exact": false
+    }
+   ],
+   "seed": {
+    "title": "You Can See Everything",
+    "year": "2026",
+    "kind": "MOVIE",
+    "liked": "1",
+    "rating": "",
+    "note": "Podobał mi się (wypowiedź w rozmowie z asystentem, 2026)",
+    "source": "rozmowa"
+   }
+  }
+ ]
+}

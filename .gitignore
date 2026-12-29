@@ -1,0 +1,7 @@
+cache/jw/
+cache/imdb/
+cache/palette/
+cache/tv_raw.json
+cache/select.log
+__pycache__/
+src/
