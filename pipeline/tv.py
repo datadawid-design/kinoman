@@ -59,10 +59,17 @@ def parse_day(slug, day):
     return name, items
 
 
-def collect(days=15, delay=0.35):
+def collect(days=15, delay=0.2, workers=4):
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(workers) as ex:
+        parts = list(ex.map(lambda s: collect_channel(s, days, delay), CHANNELS))
+    return [it for p in parts for it in p]
+
+
+def collect_channel(slug, days, delay):
     today = dt.date.today()
     allitems = []
-    for slug in CHANNELS:
+    if True:
         name = slug
         for i in range(days):
             day = today + dt.timedelta(days=i)

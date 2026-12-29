@@ -23,7 +23,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -52,7 +52,12 @@ jobs:
         run: |
           git config user.name "kinoman-bot"
           git config user.email "kinoman-bot@users.noreply.github.com"
-          git add data cache/nodes.json cache/wikidata.json cache/people.json seed
+          git add -A
           if git diff --cached --quiet; then echo "Bez zmian"; exit 0; fi
           git commit -m "Dane: aktualizacja $(date -u +%Y-%m-%d)" -m "Co-authored-by: Perplexity <noreply@perplexity.ai>"
-          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs origin main && git push; then ok=1; break; fi
+            sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "Nie udało się wysłać danych"; exit 1; }
