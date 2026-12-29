@@ -89,7 +89,7 @@
       let wrong;
       if (params(L).similar) { const g = new Set(f.g || []); wrong = K.shuffle(K.list.filter((x) => x.dir && !x.dir.some((d) => f.dir.includes(d)) && (x.g || []).some((y) => g.has(y))).map((x) => x.dir[0])); wrong = [...new Set(wrong)].slice(0, 3); }
       if (!wrong || wrong.length < 3) wrong = K.shuffle(others).slice(0, 3);
-      return { f, q: `Kto wyreżyserował „${title(f, L)}” (${f.y})?`, media: L <= 5 && f.p ? `<div class="qmedia" style="aspect-ratio:auto;max-width:200px"><img src="${K.poster(f)}" alt=""></div>` : "",
+      return { f, q: `Kto wyreżyserował „${title(f, L)}” (${f.y})?`, media: L <= 5 && f.bd && f.bd.length ? `<div class="qmedia"><img src="${K.backdrop(f, 1, "s1440")}" alt=""></div>` : "",
         options: opts({ label: f.dir.join(", ") }, wrong.map((d) => ({ label: d }))) };
     },
     postac(L, P) {
