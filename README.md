@@ -7,7 +7,7 @@ Osobisty portal filmowy w stylu nowoczesnego brutalizmu. Działa jako statyczna 
 - **Obejrzane**: statusy, oceny 1–10, „podobał się / nie podobał się”, notatki i daty. Zapisywane w przeglądarce, z opcjonalną synchronizacją do `user/state.json`.
 - **Rankingi** reżyserów i aktorów liczone na żywo z Twoich ocen, statusów i listy „chcę obejrzeć”, z opisaną metodą.
 - **Gdzie obejrzeć**: wszystkie polskie serwisy z JustWatch PL (abonament, za darmo, wypożyczenie, zakup, ceny, daty wygaśnięcia) i ponad 20 linków do portali filmowych (Filmweb, IMDb, Letterboxd, Rotten Tomatoes, Metacritic, MUBI, TMDB, Upflix, Teleman, Wikipedia itd.).
-- **Program TV**: ramówki 65 stacji z Telemana (około 14 dni naprzód, odświeżane codziennie). Emisje można eksportować do Kalendarza Apple lub Google w formacie `.ics`.
+- **Program TV**: ramówki 70 stacji z Telemana (około 14 dni naprzód, odświeżane codziennie). Emisje można eksportować do Kalendarza Apple lub Google w formacie `.ics`.
 - **Quizy**: 12 trybów (kadr, pikselowy plakat, zmierzona paleta, dominujący kolor, reżyser, postać, rok, opis bez tytułu, oś czasu, wyżej/niżej, czas trwania, kraj) oraz maraton i test dnia. Poziom trudności 1–10 można zmieniać w trakcie testu.
 - **Codzienne ciekawostki i polecajki** są generowane deterministycznie z daty, więc działają też offline. Każda ciekawostka ma podane źródło.
 

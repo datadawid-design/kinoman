@@ -351,7 +351,7 @@
       if (t.dataset.like) { const v = +t.dataset.like; K.setU(f.id, { liked: K.liked(f) === v ? 0 : v }); return openFilm(f.id); }
       if (t.dataset.still) { lightbox(f, +t.dataset.still); return; }
       if (t.dataset.yt) { t.outerHTML = `<iframe class="yt" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(t.dataset.yt)}?autoplay=1" title="Zwiastun" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; return; }
-      if (t.dataset.person) { dlg.close(); location.hash = "#/rankingi?q=" + encodeURIComponent(t.dataset.person); return; }
+      if (t.dataset.person) { dlg.close(); setTimeout(() => (location.hash = "#/osoba?n=" + encodeURIComponent(t.dataset.person)), 0); return; }
       if (t.dataset.film && t.dataset.film !== f.id) { location.hash = "#/film/" + t.dataset.film; return; }
       if (t.dataset.ics) icsOne(t.dataset.ics);
     };
@@ -378,7 +378,7 @@
       const max = Math.max(1, ...arr.map((e) => e.score));
       return `<div class="card"><div class="pad" style="border-bottom:var(--bw) solid var(--ink);background:${kind === "dir" ? "var(--pink)" : "var(--cyan)"};color:#121212"><h2>${title}</h2></div>
       ${arr.slice(0, 25).map((e, i) => `<div class="rank" ${K.norm(e.n) === K.norm(q) ? 'style="outline:4px solid var(--blue);outline-offset:-4px"' : ""}><div class="pos">${i + 1}</div><div class="ph" style="background:${["var(--yellow)", "var(--lilac)", "var(--green)", "var(--orange)", "var(--cyan)"][i % 5]};color:#121212">${esc(e.n.split(" ").map((x) => x[0]).join("").slice(0, 2))}</div>
-        <div><b>${esc(e.n)}</b><div class="xs mono muted">${e.films.length} tyt. · ${e.films.map((x) => x.why).filter((v, j, a) => a.indexOf(v) === j).join(", ")}</div><div class="bar"><i style="width:${Math.max(4, (e.score / max) * 100)}%"></i></div>
+        <div><a href="#/osoba?n=${encodeURIComponent(e.n)}" style="font-weight:700">${esc(e.n)}</a><div class="xs mono muted">${e.films.length} tyt. · ${e.films.map((x) => x.why).filter((v, j, a) => a.indexOf(v) === j).join(", ")}</div><div class="bar"><i style="width:${Math.max(4, (e.score / max) * 100)}%"></i></div>
         <div class="mini">${e.films.map((x) => K.films[x.id]).filter((f) => f.p).slice(0, 8).map((f) => `<img loading="lazy" src="${K.poster(f, "s166")}" alt="${esc(f.t)}" title="${esc(f.t)}" data-film="${f.id}">`).join("")}</div></div>
         <div class="mono" style="font-weight:800;font-size:1.2rem">${e.score > 0 ? "+" : ""}${e.score}</div></div>`).join("") || `<div class="pad empty">Za mało danych.</div>`}</div>`;
     };
@@ -398,6 +398,25 @@
     </section></div>`;
     $("[data-cw]").onclick = () => { K.state.prefs.countWatchlist = !(K.state.prefs.countWatchlist !== false); K.save(); viewRank(params); };
     if (q) setTimeout(() => { const el = $$(".rank").find((r) => r.style.outline); el && el.scrollIntoView({ block: "center" }); }, 50);
+  }
+
+  /* ---------- OSOBA ---------- */
+  function viewPerson(params) {
+    const n = params.get("n") || "";
+    const dir = K.list.filter((f) => (f.dir || []).includes(n)), act = K.list.filter((f) => (f.cast || []).some((c) => c.n === n));
+    const rd = K.rankPeople("dir").findIndex((e) => e.n === n), ra = K.rankPeople("act").findIndex((e) => e.n === n);
+    const p = Object.values(D.people || {}).find((x) => x.name === n || x.pl === n);
+    const q = encodeURIComponent(n);
+    const role = (f) => ((f.cast || []).find((c) => c.n === n) || {}).c;
+    main().innerHTML = `<div class="wrap"><section>
+      <div class="sec-head"><div><p class="mono xs">${dir.length ? "reżyseria" : ""}${dir.length && act.length ? " · " : ""}${act.length ? "obsada" : ""}</p><h1>${esc(n)}</h1></div>
+        <div class="row" style="gap:6px">${rd >= 0 ? `<span class="tag p">#${rd + 1} wśród reżyserów</span>` : ""}${ra >= 0 ? `<span class="tag b">#${ra + 1} wśród aktorów</span>` : ""}</div></div>
+      ${p ? `<p class="mono small">${p.birth ? "ur. " + esc(p.birth.slice(0, 10)) : ""}${p.death ? " · zm. " + esc(p.death.slice(0, 10)) : ""} · <a href="https://www.wikidata.org/wiki/${esc(p.qid)}" target="_blank" rel="noopener">Wikidata ↗</a></p>` : ""}
+      <div class="links" style="margin-bottom:22px">${p && p.fw ? `<a class="tag y" href="https://www.filmweb.pl/person/x-${esc(p.fw)}" target="_blank" rel="noopener">Filmweb ↗</a>` : `<a class="tag y" href="https://www.filmweb.pl/search#/?query=${q}" target="_blank" rel="noopener">Filmweb ↗</a>`}<a class="tag" href="https://www.imdb.com/find/?q=${q}&s=nm" target="_blank" rel="noopener">IMDb ↗</a><a class="tag g" href="https://letterboxd.com/search/cast-crew/${q}/" target="_blank" rel="noopener">Letterboxd ↗</a><a class="tag" href="https://pl.wikipedia.org/w/index.php?search=${q}" target="_blank" rel="noopener">Wikipedia ↗</a></div>
+      ${dir.length ? `<h2 style="margin-bottom:14px">Reżyseria (${dir.length})</h2><div class="grid g-posters">${dir.sort((a, b) => (a.y || 0) - (b.y || 0)).map((f) => card(f)).join("")}</div>` : ""}
+      ${act.length ? `<h2 style="margin:28px 0 14px">Role (${act.length})</h2><div class="grid g-posters">${act.sort((a, b) => (a.y || 0) - (b.y || 0)).map((f) => card(f) + "").map((h, i) => h.replace('<div class="pc-m">', `<div class="pc-m">${role(act[i]) ? "jako " + esc(role(act[i])) + " · " : ""}`)).join("")}</div>` : ""}
+      ${!dir.length && !act.length ? `<div class="empty">Brak tytułów tej osoby w portalu.</div>` : ""}
+    </section></div>`;
   }
 
   /* ---------- TV ---------- */
@@ -500,7 +519,7 @@
   function confirmInline(btn, msg) { if (btn.dataset.armed) return true; btn.dataset.armed = 1; btn.textContent = msg; setTimeout(() => { delete btn.dataset.armed; btn.textContent = "Wyczyść dane"; }, 3000); return false; }
 
   /* ---------- router ---------- */
-  const ROUTES = { "": viewStart, start: viewStart, filmy: viewFilms, rankingi: viewRank, tv: viewTV, platformy: viewPlat, quiz: () => window.Quiz && Quiz.view(main()), dane: viewData };
+  const ROUTES = { "": viewStart, start: viewStart, filmy: viewFilms, rankingi: viewRank, osoba: viewPerson, tv: viewTV, platformy: viewPlat, quiz: () => window.Quiz && Quiz.view(main()), dane: viewData };
   let lastRoute = null;
   function route() {
     const h = location.hash.replace(/^#\/?/, "");
@@ -530,6 +549,12 @@
     if (f && !e.target.closest("#sheet")) { e.preventDefault(); location.hash = "#/film/" + f.dataset.film; return; }
     const i = e.target.closest("[data-ics]"); if (i && !e.target.closest("#sheet")) icsOne(i.dataset.ics);
   });
+  /* resilient images: one delayed retry, then a typographic placeholder */
+  document.addEventListener("error", (e) => {
+    const im = e.target; if (!(im instanceof HTMLImageElement) || !im.src.includes("justwatch")) return;
+    if (!im.dataset.retry) { im.dataset.retry = 1; const src = im.src; setTimeout(() => { im.src = src.replace(/\/s(166|276)\//, "/s332/") + (src.includes("?") ? "" : "?r=1"); }, 1200 + Math.random() * 1500); return; }
+    im.style.visibility = "hidden"; const box = im.parentElement; if (box) box.style.background = "repeating-linear-gradient(45deg, var(--yellow) 0 10px, var(--paper-2) 10px 20px)";
+  }, true);
   document.addEventListener("kinoman:state", () => { const dlg = $("#sheet"); if (!dlg || !dlg.open) return; });
   window.addEventListener("hashchange", () => { route(); const dlg = $("#sheet"); if (dlg && !dlg.open) K.rerender(); });
 
