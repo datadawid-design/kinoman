@@ -462,7 +462,7 @@
     const c = K.sync.cfg();
     const n = Object.keys(K.state.films).length;
     main().innerHTML = `<div class="wrap"><section>
-      <div class="sec-head"><h1>Dane i ustawienia</h1><p class="small">Twoje oceny i statusy są zapisywane w tej przeglądarce (localStorage), więc nie potrzebujesz konta ani AI. Opcjonalnie możesz zapisywać je w swoim repozytorium GitHub.</p></div>
+      <div class="sec-head"><h1>Dane i ustawienia</h1><p class="small">Twoje oceny i statusy są zapisywane w pamięci tej przeglądarki, więc nie potrzebujesz konta ani AI. Opcjonalnie możesz zapisywać je w swoim repozytorium GitHub.</p></div>
       <div class="grid g-2">
         <div class="card pad stack"><h3>Kopia zapasowa</h3><p class="small">${n} tytułów z Twoimi danymi. Ostatnia zmiana: ${esc(K.state.updated || "—")}</p>
           <div class="row"><button class="btn y" data-exp>Eksportuj JSON</button><label class="btn">Importuj JSON<input type="file" accept="application/json" data-imp hidden></label><button class="btn p" data-reset>Wyczyść dane</button></div>
@@ -494,7 +494,7 @@
         K.download(`kinoman-letterboxd-${K.todayISO()}.csv`, "Title,Year,imdbID,Rating10,WatchedDate,Review\n" + rows.join("\n"), "text/csv");
       }
       if (t.hasAttribute("data-exp")) K.download(`kinoman-${K.todayISO()}.json`, JSON.stringify(K.state, null, 1));
-      if (t.hasAttribute("data-reset") && confirmInline(t, "Na pewno? Kliknij ponownie")) { localStorage.removeItem("kinoman.v1"); location.reload(); }
+      if (t.hasAttribute("data-reset") && confirmInline(t, "Na pewno? Kliknij ponownie")) { KStore.del("kinoman.v1"); location.reload(); }
       if (t.dataset.theme) { K.state.prefs.theme = t.dataset.theme; K.save(); applyTheme(); viewData(); }
       if (t.hasAttribute("data-ghsave")) { K.sync.setCfg({ repo: $("#ghrepo").value.trim(), token: $("#ghtok").value.trim(), auto: $("#ghauto").checked }); K.toast("Zapisano konfigurację"); }
       if (t.hasAttribute("data-ghpush")) { try { await K.sync.push(); K.toast("Wysłano do GitHuba"); } catch (err) { K.toast("Błąd: " + err.message); } }
@@ -566,6 +566,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     applyTheme(); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyTheme);
     ticker(); route();
+    if (!KStore.persistent) { const b = document.createElement("div"); b.className = "note warn wrap"; b.style.cssText = "margin-top:12px"; b.innerHTML = "To podgląd: oceny i statusy działają do zamknięcia karty. Trwały zapis jest w wersji z GitHuba. Możesz też użyć eksportu JSON w zakładce Dane."; document.querySelector("header.top").after(b); }
     if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(() => {});
     $("#themeBtn").onclick = () => { K.state.prefs.theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; K.save(); applyTheme(); };
     $("#randBtn").onclick = () => { const L = K.list.filter((f) => ["want", "rec"].includes(K.status(f))); location.hash = "#/film/" + K.pick(L).id; };

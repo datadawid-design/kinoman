@@ -34,8 +34,8 @@
 
   /* ---------- user state ---------- */
   const blank = () => ({ v: 1, films: {}, platforms: [], quiz: { history: [], best: {} }, confirm: {}, additions: [], prefs: { theme: "auto", view: "grid", countWatchlist: true }, updated: null });
-  K.state = (() => { try { return Object.assign(blank(), JSON.parse(localStorage.getItem(LS_KEY) || "{}")); } catch (e) { return blank(); } })();
-  K.save = () => { K.state.updated = new Date().toISOString(); try { localStorage.setItem(LS_KEY, JSON.stringify(K.state)); } catch (e) { /* private mode */ } document.dispatchEvent(new CustomEvent("kinoman:state")); if (K.sync && K.sync.auto) K.sync.schedule(); };
+  K.state = (() => { try { return Object.assign(blank(), JSON.parse(KStore.get(LS_KEY) || "{}")); } catch (e) { return blank(); } })();
+  K.save = () => { K.state.updated = new Date().toISOString(); try { KStore.set(LS_KEY, JSON.stringify(K.state)); } catch (e) { /* private mode */ } document.dispatchEvent(new CustomEvent("kinoman:state")); if (K.sync && K.sync.auto) K.sync.schedule(); };
   K.u = (id) => K.state.films[id] || {};
   K.setU = (id, patch) => { const cur = Object.assign({}, K.state.films[id] || {}, patch); Object.keys(cur).forEach((k) => (cur[k] === null || cur[k] === undefined) && delete cur[k]); if (Object.keys(cur).length) K.state.films[id] = cur; else delete K.state.films[id]; K.save(); };
 
@@ -169,8 +169,8 @@
 
   /* ---------- optional GitHub sync (state.json in your repo) ---------- */
   K.sync = {
-    cfg: () => { try { return JSON.parse(localStorage.getItem("kinoman.gh") || "{}"); } catch (e) { return {}; } },
-    setCfg: (c) => localStorage.setItem("kinoman.gh", JSON.stringify(c)),
+    cfg: () => { try { return JSON.parse(KStore.get("kinoman.gh") || "{}"); } catch (e) { return {}; } },
+    setCfg: (c) => KStore.set("kinoman.gh", JSON.stringify(c)),
     get auto() { return !!this.cfg().auto; },
     _t: null,
     schedule() { clearTimeout(this._t); this._t = setTimeout(() => this.push().catch(() => {}), 4000); },
