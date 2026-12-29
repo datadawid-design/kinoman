@@ -39,7 +39,7 @@ def compact_offers(offers):
             best[key] = {"k": kind, "p": o["package"]["clearName"], "t": o["package"]["technicalName"],
                          "i": o["package"]["icon"].replace("{profile}", "s100").replace("{format}", "webp"),
                          "u": o.get("standardWebURL"), "pr": o.get("retailPrice"), "v": price,
-                         "to": o.get("availableTo"), "q": (o.get("presentationType") or "").replace("_4K", "4K"), "_q": q}
+                         "to": o.get("availableTo"), "from": (o.get("availableFromTime") or "")[:10] or None, "q": (o.get("presentationType") or "").replace("_4K", "4K"), "_q": q}
     out = []
     for v in best.values():
         v.pop("_q")

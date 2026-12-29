@@ -162,10 +162,13 @@
   function view(root) {
     stopTimer(); run = null;
     const hist = (K.state.quiz.history || []).slice(-8).reverse();
+    const days = new Set((K.state.quiz.history || []).filter((h) => h.mode === "dzienny").map((h) => h.date));
+    let streak = 0; for (let d = K.todayISO(); days.has(d); d = K.addDays(d, -1)) streak++;
+    if (!streak && days.has(K.addDays(K.todayISO(), -1))) { for (let d = K.addDays(K.todayISO(), -1); days.has(d); d = K.addDays(d, -1)) streak++; }
     root.innerHTML = `<div class="wrap"><section>
       <div class="sec-head"><h1>Quizy i testy</h1><p class="small">Wszystkie pytania powstają z danych portalu: kadrów, zmierzonych palet, obsady i ocen. Poziom trudności 1–10 możesz zmienić także w trakcie testu.</p></div>
       <div class="card pad" style="background:var(--ink);color:var(--paper);margin-bottom:24px;box-shadow:var(--sh) var(--sh) 0 var(--pink)">
-        <div class="row between"><div><span class="tag y">Test dnia</span><h2 style="margin-top:8px;color:var(--paper)">5 pytań, ten sam zestaw przez cały dzień</h2><p class="small" style="margin:6px 0 0;opacity:.8">Poziom 5, losowe tryby, pula: Twoja lista i polecane.</p></div><button class="btn y" data-daily>Start →</button></div></div>
+        <div class="row between"><div><span class="tag y">Test dnia</span><h2 style="margin-top:8px;color:var(--paper)">5 pytań, ten sam zestaw przez cały dzień</h2><p class="small" style="margin:6px 0 0;opacity:.8">Poziom 5, losowe tryby, pula: Twoja lista i polecane.${streak ? ` · Twoja seria: <b>${streak} ${streak === 1 ? "dzień" : "dni"}</b>` : ""}${days.has(K.todayISO()) ? " · dzisiejszy test zaliczony ✓" : ""}</p></div><button class="btn y" data-daily>Start →</button></div></div>
       <div class="qmodes">${MODES.map((m) => `<button class="card qmode" data-mode="${m.id}" aria-pressed="${cfg.mode === m.id}" style="background:${m.bg};${m.fg ? "color:" + m.fg : ""}"><span class="ico">${m.ico}</span><h3>${m.name}</h3><span class="small">${m.desc}</span></button>`).join("")}</div>
       <div class="card pad" style="margin-top:24px"><div class="fgrid">
         <div><label class="f" for="qlvl">Poziom trudności: <b id="qlvlv">${cfg.level}</b>/10</label><input id="qlvl" type="range" min="1" max="10" value="${cfg.level}" style="width:100%;accent-color:var(--pink)"><p class="xs muted" id="qlvld">${lvlDesc(cfg.level)}</p></div>

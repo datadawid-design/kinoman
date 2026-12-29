@@ -95,6 +95,8 @@
       ${d.leaving.length ? `<section><div class="sec-head"><h2>Ostatnia szansa</h2><p class="small muted">Tytuły z Twoich list, które według JustWatch znikną z abonamentu w ciągu 21 dni.</p></div>
         <div class="rail">${dedupe(d.leaving.map((t) => t.id)).map((id) => card(K.films[id])).join("")}</div></section>` : ""}
 
+      ${(() => { const since = K.addDays(K.todayISO(), -21); const L = all.filter((f) => ["want", "rec"].includes(K.status(f)) && (f.of || []).some((o) => (o.k === "sub" || o.k === "free") && o.from && o.from >= since && o.from <= K.todayISO())).sort((a, b) => Math.max(...b.of.map((o) => (o.from ? Date.parse(o.from) : 0))) - Math.max(...a.of.map((o) => (o.from ? Date.parse(o.from) : 0)))); return L.length ? `<section><div class="sec-head"><h2>Nowe na platformach</h2><p class="small muted">Tytuły z Twoich list, które w ciągu ostatnich 21 dni weszły do abonamentu lub darmowej oferty (według JustWatch).</p></div><div class="rail">${L.slice(0, 20).map((f) => card(f)).join("")}</div></section>` : ""; })()}
+
       <section>
         <div class="sec-head"><h2>Najbliżej w TV</h2><a class="btn sm" href="#/tv">Cały program →</a></div>
         ${upcoming.length ? upcoming.map(tvRow).join("") : `<div class="empty">W najbliższych dniach żaden film z Twoich list nie jest w ramówkach ${D.tv.channels || ""} sprawdzanych stacji.</div>`}
