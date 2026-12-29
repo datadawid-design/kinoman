@@ -1,5 +1,5 @@
 /* Kinoman service worker: app shell + data offline, posters cached on the fly */
-const V = "kinoman-v1";
+const V = "kinoman-v2";
 const SHELL = ["./", "index.html", "assets/css/app.css", "assets/fonts/fonts.css", "assets/js/core.js", "assets/js/quiz.js", "assets/js/app.js", "data/kinoman.js", "manifest.webmanifest", "assets/icon.svg"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V && k !== "kinoman-img").map((k) => caches.delete(k)))).then(() => self.clients.claim())));
@@ -12,6 +12,6 @@ self.addEventListener("fetch", (e) => {
   }
   if (u.origin === location.origin) {
     // network first for data & code (fresh daily), cache fallback offline
-    e.respondWith(fetch(e.request).then((r) => { const cp = r.clone(); caches.open(V).then((c) => c.put(e.request, cp)); return r; }).catch(() => caches.match(e.request, { ignoreSearch: true })));
+    e.respondWith(fetch(new Request(e.request, { cache: "no-cache" })).then((r) => { const cp = r.clone(); caches.open(V).then((c) => c.put(e.request, cp)); return r; }).catch(() => caches.match(e.request, { ignoreSearch: true })));
   }
 });
