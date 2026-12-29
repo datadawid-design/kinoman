@@ -28,9 +28,9 @@
    "Harris",
    "Shepperton Studios",
    "Monument Valley",
+   "Namibia",
    "Utah",
-   "Arizona",
-   "Namibia"
+   "Arizona"
   ]
  },
  "tt0090605": {
@@ -86,15 +86,44 @@
   "oscars": 0,
   "oscar_noms": 2,
   "locations": [
-   "Arktyka",
-   "Grenlandia",
-   "Terytoria Północno-Zachodnie",
    "Shepperton Studios",
-   "Hrabstwo Okaloosa",
-   "Park Narodowy Banff"
+   "Grenlandia",
+   "Park Narodowy Banff",
+   "Góry Skaliste",
+   "Terytoria Północno-Zachodnie",
+   "Hrabstwo Okaloosa"
   ],
   "based_on": [
    "Doktor Strangelove, albo jak nauczyłem się nie bać i pokochałem bombę"
+  ]
+ },
+ "tt0094226": {
+  "qid": "Q108525",
+  "filmweb": "1036",
+  "letterboxd": "the-untouchables",
+  "rt": "m/untouchables",
+  "metacritic": "movie/the-untouchables",
+  "mubi": "3090",
+  "filmaffinity": "520318",
+  "allocine": "2770",
+  "kinopoisk": "533",
+  "douban": "1292532",
+  "trakt": "movies/the-untouchables-1987",
+  "tmdb": "117",
+  "boxofficemojo": "untouchables",
+  "allmovie": "v51947",
+  "ofdb": "2316",
+  "plwiki": "https://pl.wikipedia.org/wiki/Nietykalni_(film_1987)",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Untouchables_(film)",
+  "budget": "25000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 1,
+  "oscar_noms": 4,
+  "oscar_list": [
+   "Oscar dla najlepszego aktora drugoplanowego"
+  ],
+  "locations": [
+   "Chicago"
   ]
  },
  "tt0087884": {
@@ -177,8 +206,8 @@
   "oscars": 3,
   "oscar_noms": 7,
   "oscar_list": [
-   "Oscar dla najlepszego aktora pierwszoplanowego",
    "Oscar za najlepszy scenariusz adaptowany",
+   "Oscar dla najlepszego aktora pierwszoplanowego",
    "Oscar dla najlepszej aktorki pierwszoplanowej"
   ],
   "locations": [
@@ -211,39 +240,16 @@
   "oscars": 0,
   "oscar_noms": 2,
   "locations": [
-   "Pinewood Studios",
-   "Wandsworth",
-   "Borehamwood",
    "Chelsea Embankment",
    "Shipton-under-Wychwood",
-   "Brunel University London"
+   "Brunel University London",
+   "Pinewood Studios",
+   "Wandsworth",
+   "Bricket Wood"
   ],
   "based_on": [
    "Mechaniczna pomarańcza"
   ]
- },
- "tt0095031": {
-  "qid": "Q185248",
-  "filmweb": "5083",
-  "letterboxd": "dirty-rotten-scoundrels",
-  "rt": "m/dirty_rotten_scoundrels",
-  "metacritic": "movie/dirty-rotten-scoundrels",
-  "mubi": "4304",
-  "filmaffinity": "512576",
-  "allocine": "4897",
-  "kinopoisk": "9208",
-  "douban": "1292649",
-  "trakt": "movies/dirty-rotten-scoundrels-1988",
-  "tmdb": "10141",
-  "boxofficemojo": "dirtyrottenscoundrels",
-  "allmovie": "v13891",
-  "ofdb": "7916",
-  "plwiki": "https://pl.wikipedia.org/wiki/Parszywe_dranie",
-  "enwiki": "https://en.wikipedia.org/wiki/Dirty_Rotten_Scoundrels_(film)",
-  "budget": "6500000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0
  },
  "tt0081505": {
   "qid": "Q186341",
@@ -354,37 +360,6 @@
    "Kalifornia"
   ]
  },
- "tt0087843": {
-  "qid": "Q206388",
-  "filmweb": "1038",
-  "letterboxd": "once-upon-a-time-in-america",
-  "rt": "m/once_upon_a_time_in_america",
-  "metacritic": "movie/once-upon-a-time-in-america",
-  "mubi": "1541",
-  "filmaffinity": "421564",
-  "allocine": "1941",
-  "kinopoisk": "469",
-  "douban": "1292262",
-  "trakt": "movies/once-upon-a-time-in-america-1984",
-  "tmdb": "311",
-  "boxofficemojo": "onceuponatimeinamerica",
-  "allmovie": "v36329",
-  "ofdb": "1657",
-  "plwiki": "https://pl.wikipedia.org/wiki/Dawno_temu_w_Ameryce",
-  "enwiki": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_America",
-  "budget": "30000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Grandate",
-   "Lierna",
-   "Bellagio",
-   "Lago di Como",
-   "New Jersey",
-   "Paryż"
-  ]
- },
  "tt0093389": {
   "qid": "Q212775",
   "filmweb": "1276",
@@ -409,12 +384,12 @@
   "oscar_noms": 7,
   "oscar_list": [
    "Oscar za najlepszy montaż",
-   "Oscar za najlepszą scenografię",
    "Oscar za najlepsze kostiumy",
+   "Oscar za najlepszą scenografię",
    "Oscar za najlepsze zdjęcia",
    "Oscar za najlepszy scenariusz adaptowany",
-   "Oscar za najlepszą muzykę filmową",
-   "Oscar za najlepszy dźwięk"
+   "Oscar za najlepszy dźwięk",
+   "Oscar za najlepszą muzykę filmową"
   ],
   "locations": [
    "Pekin"
@@ -560,13 +535,13 @@
   "oscars": 2,
   "oscar_noms": 7,
   "oscar_list": [
-   "Oscar za najlepsze zdjęcia",
-   "Nagroda Akademii za osiągnięcie specjalne"
+   "Nagroda Akademii za osiągnięcie specjalne",
+   "Oscar za najlepsze zdjęcia"
   ],
   "locations": [
    "Mobile",
-   "Kalifornia",
-   "Alabama"
+   "Alabama",
+   "Kalifornia"
   ]
  },
  "tt0095765": {
@@ -673,12 +648,12 @@
   "oscars": 6,
   "oscar_noms": 8,
   "oscar_list": [
-   "Oscar za najlepszy dźwięk",
    "Oscar za najlepszy montaż",
-   "Oscar za najlepsze zdjęcia",
+   "Oscar za najlepszy dźwięk",
+   "Oscar za najlepszą scenografię",
    "Oscar dla najlepszego aktora drugoplanowego",
-   "Oscar dla najlepszej aktorki pierwszoplanowej",
-   "Oscar za najlepszą scenografię"
+   "Oscar za najlepsze zdjęcia",
+   "Oscar dla najlepszej aktorki pierwszoplanowej"
   ]
  },
  "tt0080661": {
@@ -780,8 +755,8 @@
   "oscars": 3,
   "oscar_noms": 7,
   "oscar_list": [
-   "Oscar za najlepszy montaż",
    "Oscar za najlepszą scenografię",
+   "Oscar za najlepszy montaż",
    "Oscar za najlepsze kostiumy"
   ],
   "locations": [
@@ -865,6 +840,40 @@
    "Nowy Jork"
   ]
  },
+ "tt0086250": {
+  "qid": "Q47075",
+  "filmweb": "4833",
+  "letterboxd": "scarface-1983",
+  "rt": "m/scarface",
+  "metacritic": "movie/scarface",
+  "mubi": "487",
+  "filmaffinity": "188896",
+  "allocine": "900",
+  "kinopoisk": "4695",
+  "douban": "1292065",
+  "trakt": "movies/scarface-1983",
+  "tmdb": "111",
+  "boxofficemojo": "scarface",
+  "allmovie": "v43082",
+  "ofdb": "109",
+  "plwiki": "https://pl.wikipedia.org/wiki/Cz%C5%82owiek_z_blizn%C4%85_(film_1983)",
+  "enwiki": "https://en.wikipedia.org/wiki/Scarface_(1983_film)",
+  "bw": "true",
+  "budget": "25000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Miami",
+   "Santa Barbara",
+   "Floryda",
+   "Los Angeles",
+   "Nowy Jork"
+  ],
+  "based_on": [
+   "Człowiek z blizną"
+  ]
+ },
  "tt0068646": {
   "qid": "Q47703",
   "filmweb": "1089",
@@ -893,39 +902,12 @@
   ],
   "locations": [
    "Long Island",
-   "New Jersey",
    "Sycylia",
+   "New Jersey",
    "Nowy Jork"
   ],
   "based_on": [
    "Ojciec chrzestny"
-  ]
- },
- "tt0047478": {
-  "qid": "Q189540",
-  "filmweb": "31369",
-  "letterboxd": "seven-samurai",
-  "rt": "m/seven_samurai_1956",
-  "metacritic": "movie/seven-samurai-1954",
-  "mubi": "165",
-  "filmaffinity": "168398",
-  "allocine": "297",
-  "kinopoisk": "332",
-  "douban": "1295399",
-  "trakt": "movies/seven-samurai-1954",
-  "tmdb": "346",
-  "boxofficemojo": "sevensamurai",
-  "allmovie": "v43855",
-  "ofdb": "2549",
-  "plwiki": "https://pl.wikipedia.org/wiki/Siedmiu_samuraj%C3%B3w",
-  "enwiki": "https://en.wikipedia.org/wiki/Seven_Samurai",
-  "bw": "true",
-  "budget": "210000000",
-  "budgetUnit": "jen",
-  "oscars": 0,
-  "oscar_noms": 2,
-  "locations": [
-   "Japonia"
   ]
  },
  "tt0093191": {
@@ -974,6 +956,131 @@
   "bw": "true",
   "budget": "500000",
   "budgetUnit": "Marka niemiecka",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt0047478": {
+  "qid": "Q189540",
+  "filmweb": "31369",
+  "letterboxd": "seven-samurai",
+  "rt": "m/seven_samurai_1956",
+  "metacritic": "movie/seven-samurai-1954",
+  "mubi": "165",
+  "filmaffinity": "168398",
+  "allocine": "297",
+  "kinopoisk": "332",
+  "douban": "1295399",
+  "trakt": "movies/seven-samurai-1954",
+  "tmdb": "346",
+  "boxofficemojo": "sevensamurai",
+  "allmovie": "v43855",
+  "ofdb": "2549",
+  "plwiki": "https://pl.wikipedia.org/wiki/Siedmiu_samuraj%C3%B3w",
+  "enwiki": "https://en.wikipedia.org/wiki/Seven_Samurai",
+  "bw": "true",
+  "budget": "210000000",
+  "budgetUnit": "jen",
+  "oscars": 0,
+  "oscar_noms": 2,
+  "locations": [
+   "Japonia"
+  ]
+ },
+ "tt0086022": {
+  "qid": "Q1138968",
+  "filmweb": "30807",
+  "letterboxd": "nostalgia-1983",
+  "rt": "m/nostalghia",
+  "mubi": "12580",
+  "filmaffinity": "334429",
+  "allocine": "255",
+  "kinopoisk": "46464",
+  "douban": "1291556",
+  "trakt": "movies/nostalgia-1983",
+  "tmdb": "1394",
+  "allmovie": "am6961",
+  "ofdb": "20426",
+  "plwiki": "https://pl.wikipedia.org/wiki/Nostalgia_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Nostalghia",
+  "budget": "500000",
+  "budgetUnit": "funt szterling",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt0057490": {
+  "qid": "Q2264443",
+  "filmweb": "32557",
+  "letterboxd": "the-servant",
+  "rt": "m/servant",
+  "metacritic": "movie/the-servant",
+  "mubi": "4342",
+  "filmaffinity": "386832",
+  "allocine": "619",
+  "kinopoisk": "36330",
+  "douban": "1303553",
+  "trakt": "movies/the-servant-1963",
+  "tmdb": "42987",
+  "allmovie": "v43773",
+  "ofdb": "30790",
+  "plwiki": "https://pl.wikipedia.org/wiki/S%C5%82u%C5%BC%C4%85cy_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Servant_(1963_film)",
+  "bw": "true",
+  "budget": "138005",
+  "budgetUnit": "funt szterling",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt0069293": {
+  "qid": "Q125772",
+  "filmweb": "32140",
+  "letterboxd": "solaris",
+  "rt": "m/solaris_1976",
+  "metacritic": "movie/solaris-re-release",
+  "mubi": "553",
+  "filmaffinity": "780690",
+  "allocine": "1414",
+  "kinopoisk": "43911",
+  "douban": "1300977",
+  "trakt": "movies/solaris-1972",
+  "tmdb": "593",
+  "allmovie": "v45502",
+  "ofdb": "4058",
+  "plwiki": "https://pl.wikipedia.org/wiki/Solaris_(film_1972)",
+  "enwiki": "https://en.wikipedia.org/wiki/Solaris_(1972_film)",
+  "bw": "true",
+  "budget": "1000000",
+  "budgetUnit": "rubel radziecki",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Moskwa",
+   "Rosja",
+   "Japonia"
+  ],
+  "based_on": [
+   "Solaris"
+  ]
+ },
+ "tt0072443": {
+  "qid": "Q838149",
+  "filmweb": "32141",
+  "letterboxd": "mirror",
+  "rt": "m/the_mirror_1975",
+  "metacritic": "movie/mirror-1975",
+  "mubi": "397",
+  "filmaffinity": "871444",
+  "allocine": "1822",
+  "kinopoisk": "45275",
+  "douban": "1299248",
+  "trakt": "movies/mirror-1975",
+  "tmdb": "1396",
+  "allmovie": "v32841",
+  "ofdb": "3881",
+  "plwiki": "https://pl.wikipedia.org/wiki/Zwierciad%C5%82o_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Mirror_(1975_film)",
+  "bw": "true",
+  "budget": "622000",
+  "budgetUnit": "rubel radziecki",
   "oscars": 0,
   "oscar_noms": 0
  },
@@ -1027,104 +1134,6 @@
   "based_on": [
    "Popiół i diament"
   ]
- },
- "tt0069293": {
-  "qid": "Q125772",
-  "filmweb": "32140",
-  "letterboxd": "solaris",
-  "rt": "m/solaris_1976",
-  "metacritic": "movie/solaris-re-release",
-  "mubi": "553",
-  "filmaffinity": "780690",
-  "allocine": "1414",
-  "kinopoisk": "43911",
-  "douban": "1300977",
-  "trakt": "movies/solaris-1972",
-  "tmdb": "593",
-  "allmovie": "v45502",
-  "ofdb": "4058",
-  "plwiki": "https://pl.wikipedia.org/wiki/Solaris_(film_1972)",
-  "enwiki": "https://en.wikipedia.org/wiki/Solaris_(1972_film)",
-  "bw": "true",
-  "budget": "1000000",
-  "budgetUnit": "rubel radziecki",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Rosja",
-   "Moskwa",
-   "Japonia"
-  ],
-  "based_on": [
-   "Solaris"
-  ]
- },
- "tt0072443": {
-  "qid": "Q838149",
-  "filmweb": "32141",
-  "letterboxd": "mirror",
-  "rt": "m/the_mirror_1975",
-  "metacritic": "movie/mirror-1975",
-  "mubi": "397",
-  "filmaffinity": "871444",
-  "allocine": "1822",
-  "kinopoisk": "45275",
-  "douban": "1299248",
-  "trakt": "movies/mirror-1975",
-  "tmdb": "1396",
-  "allmovie": "v32841",
-  "ofdb": "3881",
-  "plwiki": "https://pl.wikipedia.org/wiki/Zwierciad%C5%82o_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Mirror_(1975_film)",
-  "bw": "true",
-  "budget": "622000",
-  "budgetUnit": "rubel radziecki",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt0086022": {
-  "qid": "Q1138968",
-  "filmweb": "30807",
-  "letterboxd": "nostalgia-1983",
-  "rt": "m/nostalghia",
-  "mubi": "12580",
-  "filmaffinity": "334429",
-  "allocine": "255",
-  "kinopoisk": "46464",
-  "douban": "1291556",
-  "trakt": "movies/nostalgia-1983",
-  "tmdb": "1394",
-  "allmovie": "am6961",
-  "ofdb": "20426",
-  "plwiki": "https://pl.wikipedia.org/wiki/Nostalgia_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Nostalghia",
-  "budget": "500000",
-  "budgetUnit": "funt szterling",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt0057490": {
-  "qid": "Q2264443",
-  "filmweb": "32557",
-  "letterboxd": "the-servant",
-  "rt": "m/servant",
-  "metacritic": "movie/the-servant",
-  "mubi": "4342",
-  "filmaffinity": "386832",
-  "allocine": "619",
-  "kinopoisk": "36330",
-  "douban": "1303553",
-  "trakt": "movies/the-servant-1963",
-  "tmdb": "42987",
-  "allmovie": "v43773",
-  "ofdb": "30790",
-  "plwiki": "https://pl.wikipedia.org/wiki/S%C5%82u%C5%BC%C4%85cy_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Servant_(1963_film)",
-  "bw": "true",
-  "budget": "138005",
-  "budgetUnit": "funt szterling",
-  "oscars": 0,
-  "oscar_noms": 0
  },
  "tt0050585": {
   "qid": "Q94792",
@@ -1260,25 +1269,27 @@
    "Piknik na skraju drogi"
   ]
  },
- "tt0086979": {
-  "qid": "Q237222",
-  "filmweb": "1071",
-  "letterboxd": "blood-simple",
-  "rt": "m/blood_simple",
-  "metacritic": "movie/blood-simple",
-  "filmaffinity": "377631",
-  "allocine": "25453",
-  "kinopoisk": "2803",
-  "douban": "1302542",
-  "trakt": "movies/blood-simple-1984",
-  "tmdb": "11368",
-  "boxofficemojo": "bloodsimple",
-  "allmovie": "v6128",
-  "ofdb": "3703",
-  "plwiki": "https://pl.wikipedia.org/wiki/%C5%9Amiertelnie_proste",
-  "enwiki": "https://en.wikipedia.org/wiki/Blood_Simple",
+ "tt0078771": {
+  "qid": "Q277281",
+  "filmweb": "34263",
+  "letterboxd": "love-on-the-run-1979",
+  "rt": "m/1012839-love_on_the_run",
+  "mubi": "734",
+  "filmaffinity": "377380",
+  "allocine": "1371",
+  "kinopoisk": "18491",
+  "douban": "1300067",
+  "trakt": "movies/love-on-the-run-1979",
+  "tmdb": "259",
+  "allmovie": "v30356",
+  "ofdb": "7962",
+  "plwiki": "https://pl.wikipedia.org/wiki/Uciekaj%C4%85ca_mi%C5%82o%C5%9B%C4%87",
+  "enwiki": "https://en.wikipedia.org/wiki/Love_on_the_Run_(1979_film)",
   "oscars": 0,
-  "oscar_noms": 0
+  "oscar_noms": 0,
+  "locations": [
+   "Paryż"
+  ]
  },
  "tt0054119": {
   "qid": "Q502655",
@@ -1333,27 +1344,6 @@
   "ofdb": "23079",
   "plwiki": "https://pl.wikipedia.org/wiki/Si%C3%B3dmy_kontynent",
   "enwiki": "https://en.wikipedia.org/wiki/The_Seventh_Continent_(1989_film)",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt0101700": {
-  "qid": "Q827105",
-  "filmweb": "30859",
-  "letterboxd": "delicatessen",
-  "rt": "m/delicatessen",
-  "metacritic": "movie/delicatessen",
-  "mubi": "326",
-  "filmaffinity": "200350",
-  "allocine": "6649",
-  "kinopoisk": "8365",
-  "douban": "1306666",
-  "trakt": "movies/delicatessen-1991",
-  "tmdb": "892",
-  "boxofficemojo": "delicatessen",
-  "allmovie": "v13135",
-  "ofdb": "3460",
-  "plwiki": "https://pl.wikipedia.org/wiki/Delicatessen",
-  "enwiki": "https://en.wikipedia.org/wiki/Delicatessen_(1991_film)",
   "oscars": 0,
   "oscar_noms": 0
  },
@@ -1521,6 +1511,34 @@
   "oscars": 0,
   "oscar_noms": 0
  },
+ "tt0056801": {
+  "qid": "Q12018",
+  "filmweb": "30830",
+  "letterboxd": "8-half",
+  "rt": "m/8-12",
+  "metacritic": "movie/-1963",
+  "mubi": "150",
+  "filmaffinity": "919282",
+  "allocine": "337",
+  "kinopoisk": "535",
+  "douban": "1361276",
+  "trakt": "movies/8-1963",
+  "tmdb": "422",
+  "boxofficemojo": "8half",
+  "allmovie": "v318",
+  "ofdb": "19331",
+  "plwiki": "https://pl.wikipedia.org/wiki/8%C2%BD",
+  "enwiki": "https://en.wikipedia.org/wiki/8%C2%BD",
+  "bw": "true",
+  "oscars": 1,
+  "oscar_noms": 4,
+  "oscar_list": [
+   "Oscar dla najlepszego filmu międzynarodowego"
+  ],
+  "locations": [
+   "Włochy"
+  ]
+ },
  "tt0050783": {
   "qid": "Q18405",
   "filmweb": "30934",
@@ -1548,38 +1566,37 @@
    "Cinecittà"
   ]
  },
- "tt0241527": {
-  "qid": "Q102438",
-  "filmweb": "30571",
-  "letterboxd": "harry-potter-and-the-philosophers-stone",
-  "rt": "m/harry_potter_and_the_sorcerers_stone",
-  "metacritic": "movie/harry-potter-and-the-sorcerers-stone",
-  "mubi": "15693",
-  "filmaffinity": "423821",
-  "allocine": "29276",
-  "kinopoisk": "689",
-  "douban": "1295038",
-  "trakt": "movies/harry-potter-and-the-philosopher-s-stone-2001",
-  "tmdb": "671",
-  "boxofficemojo": "harrypotter",
-  "allmovie": "v255538",
-  "ofdb": "13766",
-  "plwiki": "https://pl.wikipedia.org/wiki/Harry_Potter_i_Kamie%C5%84_Filozoficzny_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)",
-  "budget": "125000000",
+ "tt0133093": {
+  "qid": "Q83495",
+  "filmweb": "628",
+  "letterboxd": "the-matrix",
+  "rt": "m/matrix",
+  "metacritic": "movie/the-matrix",
+  "mubi": "3394",
+  "filmaffinity": "932476",
+  "allocine": "19776",
+  "kinopoisk": "301",
+  "douban": "1291843",
+  "trakt": "movies/the-matrix-1999",
+  "tmdb": "603",
+  "boxofficemojo": "matrix",
+  "allmovie": "v177524",
+  "ofdb": "154",
+  "plwiki": "https://pl.wikipedia.org/wiki/Matrix",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Matrix",
+  "budget": "63000000",
   "budgetUnit": "dolar amerykański",
-  "oscars": 0,
+  "oscars": 3,
   "oscar_noms": 3,
-  "locations": [
-   "Zamek Alnwick",
-   "Harrow School",
-   "Katedra w Durham",
-   "Christ Church w Oksfordzie",
-   "Glen Nevis",
-   "London Zoo"
+  "oscar_list": [
+   "Oscar za najlepsze efekty specjalne",
+   "Oscar za najlepszy montaż",
+   "Oscar za najlepszy dźwięk"
   ],
-  "based_on": [
-   "Harry Potter i Kamień Filozoficzny"
+  "locations": [
+   "Sydney",
+   "Australia",
+   "San Francisco"
   ]
  },
  "tt0110912": {
@@ -1635,19 +1652,128 @@
   "oscars": 4,
   "oscar_noms": 11,
   "oscar_list": [
-   "Oscar za najlepsze efekty specjalne",
-   "Oscar za najlepsze zdjęcia",
    "Oscar za najlepszą charakteryzację",
-   "Oscar za najlepszą muzykę filmową"
+   "Oscar za najlepsze efekty specjalne",
+   "Oscar za najlepszą muzykę filmową",
+   "Oscar za najlepsze zdjęcia"
   ],
   "locations": [
-   "Mount Owen",
    "Glenorchy",
+   "Mount Owen",
    "Park Narodowy Fiordland",
    "Nowa Zelandia"
   ],
   "based_on": [
    "Drużyna Pierścienia"
+  ]
+ },
+ "tt0167260": {
+  "qid": "Q131074",
+  "filmweb": "11841",
+  "letterboxd": "the-lord-of-the-rings-the-return-of-the-king",
+  "rt": "m/the_lord_of_the_rings_the_return_of_the_king",
+  "metacritic": "movie/the-lord-of-the-rings-the-return-of-the-king",
+  "mubi": "2112",
+  "filmaffinity": "226427",
+  "allocine": "39187",
+  "kinopoisk": "3498",
+  "douban": "1291552",
+  "trakt": "movies/the-lord-of-the-rings-the-return-of-the-king-2003",
+  "tmdb": "122",
+  "boxofficemojo": "returnoftheking",
+  "allmovie": "am2541",
+  "ofdb": "43365",
+  "plwiki": "https://pl.wikipedia.org/wiki/W%C5%82adca_Pier%C5%9Bcieni:_Powr%C3%B3t_kr%C3%B3la",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King",
+  "budget": "94000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 9,
+  "oscar_noms": 8,
+  "oscar_list": [
+   "Oscar za najlepszą charakteryzację",
+   "Oscar za najlepsze efekty specjalne",
+   "Oscar za najlepszy dźwięk",
+   "Oscar za najlepszą scenografię",
+   "Oscar za najlepszą oryginalną piosenkę filmową",
+   "Oscar za najlepszą muzykę filmową",
+   "Oscar za najlepszy montaż",
+   "Oscar za najlepszy scenariusz adaptowany",
+   "Oscar za najlepsze kostiumy"
+  ],
+  "locations": [
+   "Nowa Zelandia"
+  ],
+  "based_on": [
+   "Powrót Króla"
+  ]
+ },
+ "tt0102926": {
+  "qid": "Q133654",
+  "filmweb": "1047",
+  "letterboxd": "the-silence-of-the-lambs",
+  "rt": "m/silence_of_the_lambs",
+  "metacritic": "movie/the-silence-of-the-lambs",
+  "mubi": "528",
+  "filmaffinity": "768790",
+  "allocine": "6641",
+  "kinopoisk": "345",
+  "douban": "1293544",
+  "trakt": "movies/the-silence-of-the-lambs-1991",
+  "tmdb": "274",
+  "boxofficemojo": "silenceofthelambs",
+  "allmovie": "v44663",
+  "ofdb": "2064",
+  "plwiki": "https://pl.wikipedia.org/wiki/Milczenie_owiec_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)",
+  "budget": "19000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 3,
+  "oscar_noms": 5,
+  "oscar_list": [
+   "Oscar za najlepszy scenariusz adaptowany",
+   "Oscar dla najlepszej aktorki pierwszoplanowej",
+   "Oscar dla najlepszego aktora pierwszoplanowego"
+  ],
+  "locations": [
+   "Port lotniczy Południowe Bimini",
+   "Port lotniczy Pittsburgh",
+   "Bimini",
+   "Pittsburgh"
+  ],
+  "based_on": [
+   "Milczenie owiec"
+  ]
+ },
+ "tt0167261": {
+  "qid": "Q164963",
+  "filmweb": "31451",
+  "letterboxd": "the-lord-of-the-rings-the-two-towers",
+  "rt": "m/the_lord_of_the_rings_the_two_towers",
+  "metacritic": "movie/the-lord-of-the-rings-the-two-towers",
+  "mubi": "2110",
+  "filmaffinity": "944222",
+  "allocine": "39186",
+  "kinopoisk": "312",
+  "douban": "1291572",
+  "trakt": "movies/the-lord-of-the-rings-the-two-towers-2002",
+  "tmdb": "121",
+  "boxofficemojo": "twotowers",
+  "allmovie": "am2542",
+  "ofdb": "28980",
+  "plwiki": "https://pl.wikipedia.org/wiki/W%C5%82adca_Pier%C5%9Bcieni:_Dwie_wie%C5%BCe",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers",
+  "budget": "94000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 1,
+  "oscar_noms": 4,
+  "oscar_list": [
+   "Oscar za najlepsze efekty specjalne"
+  ],
+  "locations": [
+   "Nowa Zelandia"
+  ],
+  "based_on": [
+   "Dwie Wieże"
   ]
  },
  "tt0120815": {
@@ -1708,8 +1834,8 @@
   "oscars": 3,
   "oscar_noms": 5,
   "oscar_list": [
-   "Oscar za najlepsze efekty specjalne",
    "Oscar za najlepszy dźwięk",
+   "Oscar za najlepsze efekty specjalne",
    "Oscar za najlepszą charakteryzację"
   ],
   "locations": [
@@ -1742,9 +1868,9 @@
   "oscars": 0,
   "oscar_noms": 6,
   "locations": [
-   "Ashland",
    "Lucas",
    "Mansfield",
+   "Ashland",
    "Saint Croix"
   ],
   "based_on": [
@@ -1775,6 +1901,35 @@
   "oscar_noms": 4,
   "locations": [
    "Filadelfia"
+  ]
+ },
+ "tt0137523": {
+  "qid": "Q190050",
+  "filmweb": "837",
+  "letterboxd": "fight-club",
+  "rt": "m/fight_club",
+  "metacritic": "movie/fight-club",
+  "mubi": "918",
+  "filmaffinity": "536945",
+  "allocine": "21189",
+  "kinopoisk": "361",
+  "douban": "1292000",
+  "trakt": "movies/fight-club-1999",
+  "tmdb": "550",
+  "boxofficemojo": "fightclub",
+  "allmovie": "v180767",
+  "ofdb": "167",
+  "plwiki": "https://pl.wikipedia.org/wiki/Podziemny_kr%C4%85g_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Fight_Club",
+  "budget": "63000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Los Angeles"
+  ],
+  "based_on": [
+   "Podziemny krąg"
   ]
  },
  "tt0209144": {
@@ -1857,563 +2012,6 @@
   ],
   "locations": [
    "Toronto"
-  ]
- },
- "tt0112641": {
-  "qid": "Q220910",
-  "filmweb": "1029",
-  "letterboxd": "casino",
-  "rt": "m/1067987-casino",
-  "metacritic": "movie/casino",
-  "mubi": "871",
-  "filmaffinity": "765048",
-  "allocine": "14178",
-  "kinopoisk": "2494",
-  "douban": "1299799",
-  "trakt": "movies/casino-1995",
-  "tmdb": "524",
-  "boxofficemojo": "casino",
-  "allmovie": "v135453",
-  "ofdb": "1123",
-  "plwiki": "https://pl.wikipedia.org/wiki/Kasyno_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Casino_(1995_film)",
-  "budget": "50000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 1,
-  "locations": [
-   "Riviera",
-   "San Diego"
-  ]
- },
- "tt0166924": {
-  "qid": "Q272608",
-  "filmweb": "30630",
-  "letterboxd": "mulholland-drive",
-  "rt": "m/mulholland_dr",
-  "metacritic": "movie/mulholland-dr",
-  "mubi": "187",
-  "filmaffinity": "178603",
-  "allocine": "28682",
-  "kinopoisk": "466",
-  "douban": "1292217",
-  "trakt": "movies/mulholland-drive-2001",
-  "tmdb": "1018",
-  "boxofficemojo": "mulhollanddrive",
-  "allmovie": "v246240",
-  "ofdb": "13771",
-  "plwiki": "https://pl.wikipedia.org/wiki/Mulholland_Drive_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Mulholland_Drive_(film)",
-  "budget": "15000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt0113247": {
-  "qid": "Q466101",
-  "filmweb": "8106",
-  "letterboxd": "la-haine",
-  "rt": "m/la_haine",
-  "mubi": "216",
-  "filmaffinity": "927274",
-  "allocine": "12551",
-  "kinopoisk": "9448",
-  "douban": "1306449",
-  "trakt": "movies/la-haine-1995",
-  "tmdb": "406",
-  "allmovie": "v134793",
-  "ofdb": "1478",
-  "plwiki": "https://pl.wikipedia.org/wiki/Nienawi%C5%9B%C4%87_(film_1995)",
-  "enwiki": "https://en.wikipedia.org/wiki/La_Haine",
-  "bw": "true",
-  "budget": "2600000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt0108052": {
-  "qid": "Q483941",
-  "filmweb": "1211",
-  "letterboxd": "schindlers-list",
-  "rt": "m/schindlers_list",
-  "metacritic": "movie/schindlers-list",
-  "mubi": "3401",
-  "filmaffinity": "656153",
-  "allocine": "9393",
-  "kinopoisk": "329",
-  "douban": "1295124",
-  "trakt": "movies/schindler-s-list-1993",
-  "tmdb": "424",
-  "boxofficemojo": "schindlerslist",
-  "allmovie": "v119912",
-  "ofdb": "1457",
-  "plwiki": "https://pl.wikipedia.org/wiki/Lista_Schindlera",
-  "enwiki": "https://en.wikipedia.org/wiki/Schindler%27s_List",
-  "bw": "true",
-  "budget": "25000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 5,
-  "oscar_noms": 10,
-  "oscar_list": [
-   "Oscar za najlepszą scenografię",
-   "Oscar za najlepszy montaż",
-   "Oscar za najlepsze zdjęcia",
-   "Oscar za najlepszy scenariusz adaptowany",
-   "Oscar za najlepszą muzykę filmową"
-  ],
-  "locations": [
-   "Kraków"
-  ],
-  "based_on": [
-   "Lista Schindlera"
-  ]
- },
- "tt0211915": {
-  "qid": "Q484048",
-  "filmweb": "31416",
-  "letterboxd": "amelie",
-  "rt": "m/amelie",
-  "metacritic": "movie/amelie",
-  "mubi": "205",
-  "filmaffinity": "151039",
-  "allocine": "27063",
-  "kinopoisk": "341",
-  "douban": "1292215",
-  "trakt": "movies/amelie-2001",
-  "tmdb": "194",
-  "boxofficemojo": "amelie",
-  "allmovie": "am1047",
-  "ofdb": "10346",
-  "plwiki": "https://pl.wikipedia.org/wiki/Amelia_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Am%C3%A9lie",
-  "budget": "10000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 5,
-  "locations": [
-   "Montmartre",
-   "Ermont - Eaubonne",
-   "Kolonia",
-   "Paryż"
-  ]
- },
- "tt0112471": {
-  "qid": "Q659609",
-  "filmweb": "4095",
-  "letterboxd": "before-sunrise",
-  "rt": "m/before_sunrise",
-  "metacritic": "movie/before-sunrise",
-  "mubi": "194",
-  "filmaffinity": "122813",
-  "allocine": "38493",
-  "kinopoisk": "18368",
-  "douban": "1296339",
-  "trakt": "movies/before-sunrise-1995",
-  "tmdb": "76",
-  "boxofficemojo": "beforesunrise",
-  "allmovie": "v133986",
-  "ofdb": "9586",
-  "plwiki": "https://pl.wikipedia.org/wiki/Przed_wschodem_s%C5%82o%C5%84ca",
-  "enwiki": "https://en.wikipedia.org/wiki/Before_Sunrise",
-  "budget": "2500000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Wiedeń"
-  ]
- },
- "tt0119643": {
-  "qid": "Q676513",
-  "filmweb": "74",
-  "letterboxd": "meet-joe-black",
-  "rt": "m/meet_joe_black",
-  "metacritic": "movie/meet-joe-black",
-  "mubi": "23492",
-  "filmaffinity": "665055",
-  "allocine": "16774",
-  "kinopoisk": "5059",
-  "douban": "1299769",
-  "trakt": "movies/meet-joe-black-1998",
-  "tmdb": "297",
-  "boxofficemojo": "meetjoeblack",
-  "allmovie": "v158858",
-  "ofdb": "3008",
-  "plwiki": "https://pl.wikipedia.org/wiki/Joe_Black",
-  "enwiki": "https://en.wikipedia.org/wiki/Meet_Joe_Black",
-  "budget": "90000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "New Jersey"
-  ]
- },
- "tt0154506": {
-  "qid": "Q685817",
-  "filmweb": "93473",
-  "letterboxd": "following",
-  "rt": "m/following",
-  "metacritic": "movie/following",
-  "filmaffinity": "642855",
-  "allocine": "21632",
-  "kinopoisk": "8350",
-  "douban": "1397546",
-  "trakt": "movies/following-1999",
-  "tmdb": "11660",
-  "boxofficemojo": "following",
-  "allmovie": "am17591",
-  "ofdb": "16453",
-  "plwiki": "https://pl.wikipedia.org/wiki/%C5%9Aledz%C4%85c",
-  "enwiki": "https://en.wikipedia.org/wiki/Following",
-  "bw": "true",
-  "budget": "6000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Londyn"
-  ]
- },
- "tt0112682": {
-  "qid": "Q749988",
-  "filmweb": "674",
-  "letterboxd": "the-city-of-lost-children",
-  "rt": "m/city_of_lost_children",
-  "metacritic": "movie/the-city-of-lost-children",
-  "mubi": "482",
-  "filmaffinity": "183523",
-  "allocine": "9683",
-  "kinopoisk": "6494",
-  "douban": "1306450",
-  "trakt": "movies/the-city-of-lost-children-1995",
-  "tmdb": "902",
-  "boxofficemojo": "cityoflostchildren",
-  "allmovie": "v134729",
-  "ofdb": "4336",
-  "plwiki": "https://pl.wikipedia.org/wiki/Miasto_zaginionych_dzieci",
-  "enwiki": "https://en.wikipedia.org/wiki/The_City_of_Lost_Children",
-  "budget": "18000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Saint-Germain-lès-Arpajon"
-  ]
- },
- "tt0118929": {
-  "qid": "Q1127281",
-  "filmweb": "4885",
-  "letterboxd": "dark-city-1998",
-  "rt": "m/dark_city",
-  "metacritic": "movie/dark-city",
-  "mubi": "3375",
-  "filmaffinity": "144063",
-  "allocine": "7165",
-  "kinopoisk": "4739",
-  "douban": "1292332",
-  "trakt": "movie/1797",
-  "tmdb": "2666",
-  "boxofficemojo": "darkcity",
-  "allmovie": "v158819",
-  "ofdb": "1304",
-  "plwiki": "https://pl.wikipedia.org/wiki/Mroczne_miasto",
-  "enwiki": "https://en.wikipedia.org/wiki/Dark_City_(1998_film)",
-  "budget": "27000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Sydney"
-  ]
- },
- "tt0166896": {
-  "qid": "Q1139454",
-  "filmweb": "821",
-  "letterboxd": "the-straight-story",
-  "rt": "m/straight_story",
-  "metacritic": "movie/the-straight-story",
-  "mubi": "1408",
-  "filmaffinity": "378700",
-  "allocine": "19642",
-  "kinopoisk": "442",
-  "douban": "1298506",
-  "trakt": "movies/the-straight-story-1999",
-  "tmdb": "404",
-  "boxofficemojo": "straightstory",
-  "allmovie": "v180138",
-  "ofdb": "4036",
-  "plwiki": "https://pl.wikipedia.org/wiki/Prosta_historia",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Straight_Story",
-  "budget": "10000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 1
- },
- "tt0105665": {
-  "qid": "Q1140578",
-  "filmweb": "1070",
-  "letterboxd": "twin-peaks-fire-walk-with-me",
-  "rt": "m/twin-peaks-fire-walk-with-me",
-  "metacritic": "movie/twin-peaks-fire-walk-with-me",
-  "mubi": "2270",
-  "filmaffinity": "252628",
-  "allocine": "7401",
-  "kinopoisk": "4392",
-  "douban": "1303472",
-  "trakt": "movies/twin-peaks-fire-walk-with-me-1992",
-  "tmdb": "1923",
-  "boxofficemojo": "twinpeaksfirewalkwithme",
-  "allmovie": "v51348",
-  "ofdb": "1807",
-  "plwiki": "https://pl.wikipedia.org/wiki/Twin_Peaks:_Ogniu_krocz_ze_mn%C4%85",
-  "enwiki": "https://en.wikipedia.org/wiki/Twin_Peaks:_Fire_Walk_with_Me",
-  "budget": "10000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Waszyngton"
-  ],
-  "based_on": [
-   "Miasteczko Twin Peaks"
-  ]
- },
- "tt0117571": {
-  "qid": "Q27411",
-  "filmweb": "91",
-  "letterboxd": "scream",
-  "rt": "m/1074316-scream",
-  "metacritic": "movie/scream",
-  "mubi": "12800",
-  "filmaffinity": "677939",
-  "allocine": "11091",
-  "kinopoisk": "1807",
-  "douban": "1301630",
-  "trakt": "movies/scream-1996",
-  "tmdb": "4232",
-  "boxofficemojo": "scream",
-  "allmovie": "v136657",
-  "ofdb": "112",
-  "plwiki": "https://pl.wikipedia.org/wiki/Krzyk_(film_1996)",
-  "enwiki": "https://en.wikipedia.org/wiki/Scream_(1996_film)",
-  "budget": "14000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Santa Rosa",
-   "Kalifornia"
-  ]
- },
- "tt0120338": {
-  "qid": "Q44578",
-  "filmweb": "187",
-  "letterboxd": "titanic-1997",
-  "rt": "m/titanic",
-  "metacritic": "movie/titanic",
-  "mubi": "3431",
-  "filmaffinity": "814379",
-  "allocine": "5818",
-  "kinopoisk": "2213",
-  "douban": "1292722",
-  "trakt": "movies/titanic-1997",
-  "tmdb": "597",
-  "boxofficemojo": "titanic",
-  "allmovie": "v158894",
-  "ofdb": "227",
-  "plwiki": "https://pl.wikipedia.org/wiki/Titanic_(film_1997)",
-  "enwiki": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
-  "budget": "200000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 7,
-  "oscar_noms": 11,
-  "oscar_list": [
-   "Oscar za najlepszą scenografię",
-   "Oscar za najlepsze kostiumy",
-   "Oscar za najlepszą oryginalną piosenkę filmową",
-   "Oscar za najlepsze zdjęcia",
-   "Oscar za najlepszy dźwięk",
-   "Oscar za najlepsze efekty specjalne",
-   "Oscar za najlepszy montaż"
-  ],
-  "locations": [
-   "Vancouver",
-   "Nowa Szkocja",
-   "Long Beach",
-   "Meksyk",
-   "San Francisco"
-  ]
- },
- "tt0133093": {
-  "qid": "Q83495",
-  "filmweb": "628",
-  "letterboxd": "the-matrix",
-  "rt": "m/matrix",
-  "metacritic": "movie/the-matrix",
-  "mubi": "3394",
-  "filmaffinity": "932476",
-  "allocine": "19776",
-  "kinopoisk": "301",
-  "douban": "1291843",
-  "trakt": "movies/the-matrix-1999",
-  "tmdb": "603",
-  "boxofficemojo": "matrix",
-  "allmovie": "v177524",
-  "ofdb": "154",
-  "plwiki": "https://pl.wikipedia.org/wiki/Matrix",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Matrix",
-  "budget": "63000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 3,
-  "oscar_noms": 3,
-  "oscar_list": [
-   "Oscar za najlepszy dźwięk",
-   "Oscar za najlepsze efekty specjalne",
-   "Oscar za najlepszy montaż"
-  ],
-  "locations": [
-   "Sydney",
-   "Australia",
-   "San Francisco"
-  ]
- },
- "tt0167260": {
-  "qid": "Q131074",
-  "filmweb": "11841",
-  "letterboxd": "the-lord-of-the-rings-the-return-of-the-king",
-  "rt": "m/the_lord_of_the_rings_the_return_of_the_king",
-  "metacritic": "movie/the-lord-of-the-rings-the-return-of-the-king",
-  "mubi": "2112",
-  "filmaffinity": "226427",
-  "allocine": "39187",
-  "kinopoisk": "3498",
-  "douban": "1291552",
-  "trakt": "movies/the-lord-of-the-rings-the-return-of-the-king-2003",
-  "tmdb": "122",
-  "boxofficemojo": "returnoftheking",
-  "allmovie": "am2541",
-  "ofdb": "43365",
-  "plwiki": "https://pl.wikipedia.org/wiki/W%C5%82adca_Pier%C5%9Bcieni:_Powr%C3%B3t_kr%C3%B3la",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King",
-  "budget": "94000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 9,
-  "oscar_noms": 8,
-  "oscar_list": [
-   "Oscar za najlepszą oryginalną piosenkę filmową",
-   "Oscar za najlepsze efekty specjalne",
-   "Oscar za najlepszy montaż",
-   "Oscar za najlepszy scenariusz adaptowany",
-   "Oscar za najlepszy dźwięk",
-   "Oscar za najlepszą charakteryzację",
-   "Oscar za najlepszą muzykę filmową",
-   "Oscar za najlepsze kostiumy",
-   "Oscar za najlepszą scenografię"
-  ],
-  "locations": [
-   "Nowa Zelandia"
-  ],
-  "based_on": [
-   "Powrót Króla"
-  ]
- },
- "tt0102926": {
-  "qid": "Q133654",
-  "filmweb": "1047",
-  "letterboxd": "the-silence-of-the-lambs",
-  "rt": "m/silence_of_the_lambs",
-  "metacritic": "movie/the-silence-of-the-lambs",
-  "mubi": "528",
-  "filmaffinity": "768790",
-  "allocine": "6641",
-  "kinopoisk": "345",
-  "douban": "1293544",
-  "trakt": "movies/the-silence-of-the-lambs-1991",
-  "tmdb": "274",
-  "boxofficemojo": "silenceofthelambs",
-  "allmovie": "v44663",
-  "ofdb": "2064",
-  "plwiki": "https://pl.wikipedia.org/wiki/Milczenie_owiec_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)",
-  "budget": "19000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 3,
-  "oscar_noms": 5,
-  "oscar_list": [
-   "Oscar dla najlepszego aktora pierwszoplanowego",
-   "Oscar za najlepszy scenariusz adaptowany",
-   "Oscar dla najlepszej aktorki pierwszoplanowej"
-  ],
-  "locations": [
-   "Port lotniczy Południowe Bimini",
-   "Bimini",
-   "Port lotniczy Pittsburgh",
-   "Pittsburgh"
-  ],
-  "based_on": [
-   "Milczenie owiec"
-  ]
- },
- "tt0167261": {
-  "qid": "Q164963",
-  "filmweb": "31451",
-  "letterboxd": "the-lord-of-the-rings-the-two-towers",
-  "rt": "m/the_lord_of_the_rings_the_two_towers",
-  "metacritic": "movie/the-lord-of-the-rings-the-two-towers",
-  "mubi": "2110",
-  "filmaffinity": "944222",
-  "allocine": "39186",
-  "kinopoisk": "312",
-  "douban": "1291572",
-  "trakt": "movies/the-lord-of-the-rings-the-two-towers-2002",
-  "tmdb": "121",
-  "boxofficemojo": "twotowers",
-  "allmovie": "am2542",
-  "ofdb": "28980",
-  "plwiki": "https://pl.wikipedia.org/wiki/W%C5%82adca_Pier%C5%9Bcieni:_Dwie_wie%C5%BCe",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers",
-  "budget": "94000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 1,
-  "oscar_noms": 4,
-  "oscar_list": [
-   "Oscar za najlepsze efekty specjalne"
-  ],
-  "locations": [
-   "Nowa Zelandia"
-  ],
-  "based_on": [
-   "Dwie Wieże"
-  ]
- },
- "tt0137523": {
-  "qid": "Q190050",
-  "filmweb": "837",
-  "letterboxd": "fight-club",
-  "rt": "m/fight_club",
-  "metacritic": "movie/fight-club",
-  "mubi": "918",
-  "filmaffinity": "536945",
-  "allocine": "21189",
-  "kinopoisk": "361",
-  "douban": "1292000",
-  "trakt": "movies/fight-club-1999",
-  "tmdb": "550",
-  "boxofficemojo": "fightclub",
-  "allmovie": "v180767",
-  "ofdb": "167",
-  "plwiki": "https://pl.wikipedia.org/wiki/Podziemny_kr%C4%85g_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Fight_Club",
-  "budget": "63000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Los Angeles"
-  ],
-  "based_on": [
-   "Podziemny krąg"
   ]
  },
  "tt0120689": {
@@ -2499,30 +2097,170 @@
    "Los Angeles"
   ]
  },
- "tt0230600": {
-  "qid": "Q332515",
-  "filmweb": "10701",
-  "letterboxd": "the-others",
-  "rt": "m/1109257-others",
-  "metacritic": "movie/the-others",
-  "mubi": "9991",
-  "filmaffinity": "370368",
-  "allocine": "26832",
-  "kinopoisk": "494",
-  "douban": "1301459",
-  "trakt": "movies/the-others-2001",
-  "tmdb": "1933",
-  "boxofficemojo": "others",
-  "allmovie": "v246294",
-  "ofdb": "13695",
-  "plwiki": "https://pl.wikipedia.org/wiki/Inni_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Others_(2001_film)",
-  "budget": "17000000",
+ "tt0112641": {
+  "qid": "Q220910",
+  "filmweb": "1029",
+  "letterboxd": "casino",
+  "rt": "m/1067987-casino",
+  "metacritic": "movie/casino",
+  "mubi": "871",
+  "filmaffinity": "765048",
+  "allocine": "14178",
+  "kinopoisk": "2494",
+  "douban": "1299799",
+  "trakt": "movies/casino-1995",
+  "tmdb": "524",
+  "boxofficemojo": "casino",
+  "allmovie": "v135453",
+  "ofdb": "1123",
+  "plwiki": "https://pl.wikipedia.org/wiki/Kasyno_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Casino_(1995_film)",
+  "budget": "50000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 1,
+  "locations": [
+   "Riviera",
+   "San Diego"
+  ]
+ },
+ "tt0166924": {
+  "qid": "Q272608",
+  "filmweb": "30630",
+  "letterboxd": "mulholland-drive",
+  "rt": "m/mulholland_dr",
+  "metacritic": "movie/mulholland-dr",
+  "mubi": "187",
+  "filmaffinity": "178603",
+  "allocine": "28682",
+  "kinopoisk": "466",
+  "douban": "1292217",
+  "trakt": "movies/mulholland-drive-2001",
+  "tmdb": "1018",
+  "boxofficemojo": "mulhollanddrive",
+  "allmovie": "v246240",
+  "ofdb": "13771",
+  "plwiki": "https://pl.wikipedia.org/wiki/Mulholland_Drive_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Mulholland_Drive_(film)",
+  "budget": "15000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt0118715": {
+  "qid": "Q337078",
+  "filmweb": "13",
+  "letterboxd": "the-big-lebowski",
+  "rt": "m/the_big_lebowski",
+  "metacritic": "movie/the-big-lebowski",
+  "mubi": "320",
+  "filmaffinity": "237285",
+  "allocine": "16463",
+  "kinopoisk": "555",
+  "douban": "1300044",
+  "trakt": "movies/the-big-lebowski-1998",
+  "tmdb": "115",
+  "boxofficemojo": "biglebowski",
+  "allmovie": "v158880",
+  "ofdb": "1971",
+  "plwiki": "https://pl.wikipedia.org/wiki/Big_Lebowski",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Big_Lebowski",
+  "budget": "15000000",
   "budgetUnit": "dolar amerykański",
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Madryt"
+   "Malibu",
+   "Santa Monica",
+   "Los Angeles"
+  ]
+ },
+ "tt0113247": {
+  "qid": "Q466101",
+  "filmweb": "8106",
+  "letterboxd": "la-haine",
+  "rt": "m/la_haine",
+  "mubi": "216",
+  "filmaffinity": "927274",
+  "allocine": "12551",
+  "kinopoisk": "9448",
+  "douban": "1306449",
+  "trakt": "movies/la-haine-1995",
+  "tmdb": "406",
+  "allmovie": "v134793",
+  "ofdb": "1478",
+  "plwiki": "https://pl.wikipedia.org/wiki/Nienawi%C5%9B%C4%87_(film_1995)",
+  "enwiki": "https://en.wikipedia.org/wiki/La_Haine",
+  "bw": "true",
+  "budget": "2600000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt0108052": {
+  "qid": "Q483941",
+  "filmweb": "1211",
+  "letterboxd": "schindlers-list",
+  "rt": "m/schindlers_list",
+  "metacritic": "movie/schindlers-list",
+  "mubi": "3401",
+  "filmaffinity": "656153",
+  "allocine": "9393",
+  "kinopoisk": "329",
+  "douban": "1295124",
+  "trakt": "movies/schindler-s-list-1993",
+  "tmdb": "424",
+  "boxofficemojo": "schindlerslist",
+  "allmovie": "v119912",
+  "ofdb": "1457",
+  "plwiki": "https://pl.wikipedia.org/wiki/Lista_Schindlera",
+  "enwiki": "https://en.wikipedia.org/wiki/Schindler%27s_List",
+  "bw": "true",
+  "budget": "25000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 5,
+  "oscar_noms": 10,
+  "oscar_list": [
+   "Oscar za najlepszą muzykę filmową",
+   "Oscar za najlepszy montaż",
+   "Oscar za najlepszą scenografię",
+   "Oscar za najlepsze zdjęcia",
+   "Oscar za najlepszy scenariusz adaptowany"
+  ],
+  "locations": [
+   "Kraków"
+  ],
+  "based_on": [
+   "Lista Schindlera"
+  ]
+ },
+ "tt0211915": {
+  "qid": "Q484048",
+  "filmweb": "31416",
+  "letterboxd": "amelie",
+  "rt": "m/amelie",
+  "metacritic": "movie/amelie",
+  "mubi": "205",
+  "filmaffinity": "151039",
+  "allocine": "27063",
+  "kinopoisk": "341",
+  "douban": "1292215",
+  "trakt": "movies/amelie-2001",
+  "tmdb": "194",
+  "boxofficemojo": "amelie",
+  "allmovie": "am1047",
+  "ofdb": "10346",
+  "plwiki": "https://pl.wikipedia.org/wiki/Amelia_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Am%C3%A9lie",
+  "budget": "10000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 5,
+  "locations": [
+   "Montmartre",
+   "Kolonia",
+   "Ermont - Eaubonne",
+   "Paryż"
   ]
  },
  "tt0110413": {
@@ -2549,11 +2287,11 @@
   "oscar_noms": 0,
   "locations": [
    "East Harlem",
-   "Hoboken",
-   "Hotel Chelsea",
    "West New York",
-   "Wall Street",
-   "Upper East Side"
+   "Hotel Chelsea",
+   "Upper East Side",
+   "Hoboken",
+   "Wall Street"
   ]
  },
  "tt0119177": {
@@ -2608,13 +2346,310 @@
    "Oscar za najlepszy scenariusz adaptowany"
   ],
   "locations": [
+   "South Somerset",
    "Greenwich",
    "Salisbury",
-   "Devon",
-   "South Somerset"
+   "Devon"
   ],
   "based_on": [
    "Rozważna i romantyczna"
+  ]
+ },
+ "tt0112471": {
+  "qid": "Q659609",
+  "filmweb": "4095",
+  "letterboxd": "before-sunrise",
+  "rt": "m/before_sunrise",
+  "metacritic": "movie/before-sunrise",
+  "mubi": "194",
+  "filmaffinity": "122813",
+  "allocine": "38493",
+  "kinopoisk": "18368",
+  "douban": "1296339",
+  "trakt": "movies/before-sunrise-1995",
+  "tmdb": "76",
+  "boxofficemojo": "beforesunrise",
+  "allmovie": "v133986",
+  "ofdb": "9586",
+  "plwiki": "https://pl.wikipedia.org/wiki/Przed_wschodem_s%C5%82o%C5%84ca",
+  "enwiki": "https://en.wikipedia.org/wiki/Before_Sunrise",
+  "budget": "2500000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Wiedeń"
+  ]
+ },
+ "tt0154506": {
+  "qid": "Q685817",
+  "filmweb": "93473",
+  "letterboxd": "following",
+  "rt": "m/following",
+  "metacritic": "movie/following",
+  "filmaffinity": "642855",
+  "allocine": "21632",
+  "kinopoisk": "8350",
+  "douban": "1397546",
+  "trakt": "movies/following-1999",
+  "tmdb": "11660",
+  "boxofficemojo": "following",
+  "allmovie": "am17591",
+  "ofdb": "16453",
+  "plwiki": "https://pl.wikipedia.org/wiki/%C5%9Aledz%C4%85c",
+  "enwiki": "https://en.wikipedia.org/wiki/Following",
+  "bw": "true",
+  "budget": "6000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Londyn"
+  ]
+ },
+ "tt0112682": {
+  "qid": "Q749988",
+  "filmweb": "674",
+  "letterboxd": "the-city-of-lost-children",
+  "rt": "m/city_of_lost_children",
+  "metacritic": "movie/the-city-of-lost-children",
+  "mubi": "482",
+  "filmaffinity": "183523",
+  "allocine": "9683",
+  "kinopoisk": "6494",
+  "douban": "1306450",
+  "trakt": "movies/the-city-of-lost-children-1995",
+  "tmdb": "902",
+  "boxofficemojo": "cityoflostchildren",
+  "allmovie": "v134729",
+  "ofdb": "4336",
+  "plwiki": "https://pl.wikipedia.org/wiki/Miasto_zaginionych_dzieci",
+  "enwiki": "https://en.wikipedia.org/wiki/The_City_of_Lost_Children",
+  "budget": "18000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Saint-Germain-lès-Arpajon"
+  ]
+ },
+ "tt0117381": {
+  "qid": "Q822057",
+  "filmweb": "1067",
+  "letterboxd": "primal-fear",
+  "rt": "m/1070992-primal_fear",
+  "metacritic": "movie/primal-fear",
+  "mubi": "4668",
+  "filmaffinity": "859193",
+  "allocine": "14712",
+  "kinopoisk": "2962",
+  "douban": "1296217",
+  "trakt": "movies/primal-fear-1996",
+  "tmdb": "1592",
+  "boxofficemojo": "primalfear",
+  "allmovie": "v136007",
+  "ofdb": "8438",
+  "plwiki": "https://pl.wikipedia.org/wiki/L%C4%99k_pierwotny",
+  "enwiki": "https://en.wikipedia.org/wiki/Primal_Fear_(film)",
+  "budget": "30000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 1,
+  "locations": [
+   "Chicago"
+  ]
+ },
+ "tt0118929": {
+  "qid": "Q1127281",
+  "filmweb": "4885",
+  "letterboxd": "dark-city-1998",
+  "rt": "m/dark_city",
+  "metacritic": "movie/dark-city",
+  "mubi": "3375",
+  "filmaffinity": "144063",
+  "allocine": "7165",
+  "kinopoisk": "4739",
+  "douban": "1292332",
+  "trakt": "movie/1797",
+  "tmdb": "2666",
+  "boxofficemojo": "darkcity",
+  "allmovie": "v158819",
+  "ofdb": "1304",
+  "plwiki": "https://pl.wikipedia.org/wiki/Mroczne_miasto",
+  "enwiki": "https://en.wikipedia.org/wiki/Dark_City_(1998_film)",
+  "budget": "27000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Sydney"
+  ]
+ },
+ "tt0166896": {
+  "qid": "Q1139454",
+  "filmweb": "821",
+  "letterboxd": "the-straight-story",
+  "rt": "m/straight_story",
+  "metacritic": "movie/the-straight-story",
+  "mubi": "1408",
+  "filmaffinity": "378700",
+  "allocine": "19642",
+  "kinopoisk": "442",
+  "douban": "1298506",
+  "trakt": "movies/the-straight-story-1999",
+  "tmdb": "404",
+  "boxofficemojo": "straightstory",
+  "allmovie": "v180138",
+  "ofdb": "4036",
+  "plwiki": "https://pl.wikipedia.org/wiki/Prosta_historia",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Straight_Story",
+  "budget": "10000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 1
+ },
+ "tt0105665": {
+  "qid": "Q1140578",
+  "filmweb": "1070",
+  "letterboxd": "twin-peaks-fire-walk-with-me",
+  "rt": "m/twin-peaks-fire-walk-with-me",
+  "metacritic": "movie/twin-peaks-fire-walk-with-me",
+  "mubi": "2270",
+  "filmaffinity": "252628",
+  "allocine": "7401",
+  "kinopoisk": "4392",
+  "douban": "1303472",
+  "trakt": "movies/twin-peaks-fire-walk-with-me-1992",
+  "tmdb": "1923",
+  "boxofficemojo": "twinpeaksfirewalkwithme",
+  "allmovie": "v51348",
+  "ofdb": "1807",
+  "plwiki": "https://pl.wikipedia.org/wiki/Twin_Peaks:_Ogniu_krocz_ze_mn%C4%85",
+  "enwiki": "https://en.wikipedia.org/wiki/Twin_Peaks:_Fire_Walk_with_Me",
+  "budget": "10000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Waszyngton"
+  ],
+  "based_on": [
+   "Miasteczko Twin Peaks"
+  ]
+ },
+ "tt0179116": {
+  "qid": "Q1257599",
+  "filmweb": "32020",
+  "letterboxd": "but-im-a-cheerleader",
+  "rt": "m/but_im_a_cheerleader",
+  "metacritic": "movie/but-im-a-cheerleader",
+  "mubi": "25441",
+  "filmaffinity": "690757",
+  "allocine": "23523",
+  "kinopoisk": "17148",
+  "douban": "1292957",
+  "trakt": "movies/but-i-m-a-cheerleader-2000",
+  "tmdb": "20770",
+  "boxofficemojo": "butimacheerleader",
+  "allmovie": "v181371",
+  "ofdb": "11103",
+  "plwiki": "https://pl.wikipedia.org/wiki/Cheerleaderka_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/But_I%27m_a_Cheerleader",
+  "budget": "1200000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt0146882": {
+  "qid": "Q1473804",
+  "filmweb": "943",
+  "letterboxd": "high-fidelity",
+  "rt": "m/1095420-high_fidelity",
+  "metacritic": "movie/high-fidelity",
+  "mubi": "2975",
+  "filmaffinity": "772059",
+  "allocine": "13823",
+  "kinopoisk": "698",
+  "douban": "1299786",
+  "trakt": "movies/high-fidelity-2000",
+  "tmdb": "243",
+  "boxofficemojo": "highfidelity",
+  "allmovie": "v184533",
+  "ofdb": "3737",
+  "plwiki": "https://pl.wikipedia.org/wiki/Przeboje_i_podboje",
+  "enwiki": "https://en.wikipedia.org/wiki/High_Fidelity_(film)",
+  "budget": "30000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Chicago"
+  ]
+ },
+ "tt0117571": {
+  "qid": "Q27411",
+  "filmweb": "91",
+  "letterboxd": "scream",
+  "rt": "m/1074316-scream",
+  "metacritic": "movie/scream",
+  "mubi": "12800",
+  "filmaffinity": "677939",
+  "allocine": "11091",
+  "kinopoisk": "1807",
+  "douban": "1301630",
+  "trakt": "movies/scream-1996",
+  "tmdb": "4232",
+  "boxofficemojo": "scream",
+  "allmovie": "v136657",
+  "ofdb": "112",
+  "plwiki": "https://pl.wikipedia.org/wiki/Krzyk_(film_1996)",
+  "enwiki": "https://en.wikipedia.org/wiki/Scream_(1996_film)",
+  "budget": "14000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Santa Rosa",
+   "Kalifornia"
+  ]
+ },
+ "tt0120338": {
+  "qid": "Q44578",
+  "filmweb": "187",
+  "letterboxd": "titanic-1997",
+  "rt": "m/titanic",
+  "metacritic": "movie/titanic",
+  "mubi": "3431",
+  "filmaffinity": "814379",
+  "allocine": "5818",
+  "kinopoisk": "2213",
+  "douban": "1292722",
+  "trakt": "movies/titanic-1997",
+  "tmdb": "597",
+  "boxofficemojo": "titanic",
+  "allmovie": "v158894",
+  "ofdb": "227",
+  "plwiki": "https://pl.wikipedia.org/wiki/Titanic_(film_1997)",
+  "enwiki": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+  "budget": "200000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 7,
+  "oscar_noms": 11,
+  "oscar_list": [
+   "Oscar za najlepszy dźwięk",
+   "Oscar za najlepsze efekty specjalne",
+   "Oscar za najlepszy montaż",
+   "Oscar za najlepszą scenografię",
+   "Oscar za najlepsze kostiumy",
+   "Oscar za najlepszą oryginalną piosenkę filmową",
+   "Oscar za najlepsze zdjęcia"
+  ],
+  "locations": [
+   "Vancouver",
+   "Nowa Szkocja",
+   "Long Beach",
+   "Meksyk",
+   "San Francisco"
   ]
  },
  "tt0117951": {
@@ -2640,41 +2675,15 @@
   "oscars": 0,
   "oscar_noms": 1,
   "locations": [
-   "Tower 42",
-   "Wellington Arch",
-   "Waterloo Bridge",
    "Lloyd's building",
    "Princes Street",
-   "Firhill Stadium"
+   "Firhill Stadium",
+   "Tower 42",
+   "Wellington Arch",
+   "Waterloo Bridge"
   ],
   "based_on": [
    "Ślepe tory"
-  ]
- },
- "tt0245429": {
-  "qid": "Q155653",
-  "filmweb": "33288",
-  "letterboxd": "spirited-away",
-  "rt": "m/spirited_away",
-  "metacritic": "movie/spirited-away",
-  "mubi": "979",
-  "filmaffinity": "759533",
-  "allocine": "37485",
-  "kinopoisk": "370",
-  "douban": "1291561",
-  "trakt": "movies/spirited-away-2001",
-  "tmdb": "129",
-  "boxofficemojo": "spiritedaway",
-  "allmovie": "am4470",
-  "ofdb": "16982",
-  "plwiki": "https://pl.wikipedia.org/wiki/Spirited_Away:_W_krainie_bog%C3%B3w",
-  "enwiki": "https://en.wikipedia.org/wiki/Spirited_Away",
-  "budget": "2000000000",
-  "budgetUnit": "jen",
-  "oscars": 1,
-  "oscar_noms": 1,
-  "oscar_list": [
-   "Oscar za najlepszy pełnometrażowy film animowany"
   ]
  },
  "tt0114814": {
@@ -2705,8 +2714,8 @@
   "locations": [
    "Malibu",
    "Kalifornia",
-   "Nowy Jork",
-   "Los Angeles"
+   "Los Angeles",
+   "Nowy Jork"
   ]
  },
  "tt0212712": {
@@ -2998,30 +3007,26 @@
    "Nowy Jork"
   ]
  },
- "tt0243133": {
-  "qid": "Q913440",
-  "filmweb": "31210",
-  "letterboxd": "the-man-who-wasnt-there-2001",
-  "rt": "m/man_who_wasnt_there",
-  "metacritic": "movie/the-man-who-wasnt-there",
-  "filmaffinity": "570402",
-  "allocine": "29117",
-  "kinopoisk": "554",
-  "douban": "1306032",
-  "trakt": "movies/the-man-who-wasn-t-there-2001",
-  "tmdb": "10778",
-  "boxofficemojo": "manwhowasntthere",
-  "allmovie": "v246226",
-  "ofdb": "14674",
-  "plwiki": "https://pl.wikipedia.org/wiki/Cz%C5%82owiek,_kt%C3%B3rego_nie_by%C5%82o_(film_2001)",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Man_Who_Wasn%27t_There_(2001_film)",
-  "bw": "true",
+ "tt0101700": {
+  "qid": "Q827105",
+  "filmweb": "30859",
+  "letterboxd": "delicatessen",
+  "rt": "m/delicatessen",
+  "metacritic": "movie/delicatessen",
+  "mubi": "326",
+  "filmaffinity": "200350",
+  "allocine": "6649",
+  "kinopoisk": "8365",
+  "douban": "1306666",
+  "trakt": "movies/delicatessen-1991",
+  "tmdb": "892",
+  "boxofficemojo": "delicatessen",
+  "allmovie": "v13135",
+  "ofdb": "3460",
+  "plwiki": "https://pl.wikipedia.org/wiki/Delicatessen",
+  "enwiki": "https://en.wikipedia.org/wiki/Delicatessen_(1991_film)",
   "oscars": 0,
-  "oscar_noms": 1,
-  "locations": [
-   "Santa Rosa",
-   "Kalifornia"
-  ]
+  "oscar_noms": 0
  },
  "tt0106519": {
   "qid": "Q939176",
@@ -3239,6 +3244,71 @@
   "oscars": 0,
   "oscar_noms": 0
  },
+ "tt0241527": {
+  "qid": "Q102438",
+  "filmweb": "30571",
+  "letterboxd": "harry-potter-and-the-philosophers-stone",
+  "rt": "m/harry_potter_and_the_sorcerers_stone",
+  "metacritic": "movie/harry-potter-and-the-sorcerers-stone",
+  "mubi": "15693",
+  "filmaffinity": "423821",
+  "allocine": "29276",
+  "kinopoisk": "689",
+  "douban": "1295038",
+  "trakt": "movies/harry-potter-and-the-philosopher-s-stone-2001",
+  "tmdb": "671",
+  "boxofficemojo": "harrypotter",
+  "allmovie": "v255538",
+  "ofdb": "13766",
+  "plwiki": "https://pl.wikipedia.org/wiki/Harry_Potter_i_Kamie%C5%84_Filozoficzny_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)",
+  "budget": "125000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 3,
+  "locations": [
+   "Harrow School",
+   "Katedra w Durham",
+   "Glen Nevis",
+   "Zamek Alnwick",
+   "London Zoo",
+   "Katedra w Gloucester"
+  ],
+  "based_on": [
+   "Harry Potter i Kamień Filozoficzny"
+  ]
+ },
+ "tt0335266": {
+  "qid": "Q107270",
+  "filmweb": "104454",
+  "letterboxd": "lost-in-translation",
+  "rt": "m/lost_in_translation",
+  "metacritic": "movie/lost-in-translation",
+  "mubi": "289",
+  "filmaffinity": "587836",
+  "allocine": "47395",
+  "kinopoisk": "5930",
+  "douban": "1291835",
+  "trakt": "movies/lost-in-translation-2003",
+  "tmdb": "153",
+  "boxofficemojo": "lostintranslation",
+  "allmovie": "am6281",
+  "ofdb": "37624",
+  "plwiki": "https://pl.wikipedia.org/wiki/Mi%C4%99dzy_s%C5%82owami",
+  "enwiki": "https://en.wikipedia.org/wiki/Lost_in_Translation",
+  "budget": "4000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 1,
+  "oscar_noms": 2,
+  "oscar_list": [
+   "Oscar za najlepszy scenariusz oryginalny"
+  ],
+  "locations": [
+   "Kioto",
+   "Tokio",
+   "Japonia"
+  ]
+ },
  "tt0468569": {
   "qid": "Q163872",
   "filmweb": "236351",
@@ -3307,34 +3377,27 @@
    "Infernal Affairs: Piekielna gra"
   ]
  },
- "tt0947798": {
-  "qid": "Q180214",
-  "filmweb": "526137",
-  "letterboxd": "black-swan",
-  "rt": "m/black_swan_2010",
-  "metacritic": "movie/black-swan",
-  "mubi": "30960",
-  "filmaffinity": "458406",
-  "allocine": "125828",
-  "kinopoisk": "278273",
-  "douban": "1978709",
-  "trakt": "movies/black-swan-2010",
-  "tmdb": "44214",
-  "boxofficemojo": "blackswan",
-  "allmovie": "v494816",
-  "ofdb": "197900",
-  "plwiki": "https://pl.wikipedia.org/wiki/Czarny_%C5%82ab%C4%99d%C5%BA_(film_2010)",
-  "enwiki": "https://en.wikipedia.org/wiki/Black_Swan_(film)",
-  "budget": "13000000",
+ "tt0488120": {
+  "qid": "Q180405",
+  "filmweb": "286244",
+  "letterboxd": "fracture",
+  "rt": "m/fracture",
+  "metacritic": "movie/fracture",
+  "filmaffinity": "974582",
+  "allocine": "112274",
+  "kinopoisk": "220617",
+  "douban": "1939173",
+  "trakt": "movies/fracture-2007",
+  "tmdb": "6145",
+  "boxofficemojo": "fracture",
+  "allmovie": "v345081",
+  "ofdb": "116839",
+  "plwiki": "https://pl.wikipedia.org/wiki/S%C5%82aby_punkt",
+  "enwiki": "https://en.wikipedia.org/wiki/Fracture_(2007_film)",
+  "budget": "10000000",
   "budgetUnit": "dolar amerykański",
-  "oscars": 1,
-  "oscar_noms": 3,
-  "oscar_list": [
-   "Oscar dla najlepszej aktorki pierwszoplanowej"
-  ],
-  "locations": [
-   "Nowy Jork"
-  ]
+  "oscars": 0,
+  "oscar_noms": 0
  },
  "tt0477348": {
   "qid": "Q183081",
@@ -3369,34 +3432,33 @@
    "To nie jest kraj dla starych ludzi"
   ]
  },
- "tt0405159": {
-  "qid": "Q184255",
-  "filmweb": "123697",
-  "letterboxd": "million-dollar-baby",
-  "rt": "m/million_dollar_baby",
-  "metacritic": "movie/million-dollar-baby",
-  "mubi": "1487",
-  "filmaffinity": "314359",
-  "allocine": "56714",
-  "kinopoisk": "81297",
-  "douban": "1309016",
-  "trakt": "movies/million-dollar-baby-2004",
-  "tmdb": "70",
-  "boxofficemojo": "milliondollarbaby",
-  "allmovie": "v305809",
-  "ofdb": "65662",
-  "plwiki": "https://pl.wikipedia.org/wiki/Za_wszelk%C4%85_cen%C4%99_(film_2004)",
-  "enwiki": "https://en.wikipedia.org/wiki/Million_Dollar_Baby",
-  "budget": "30000000",
+ "tt0308644": {
+  "qid": "Q208204",
+  "filmweb": "98590",
+  "letterboxd": "finding-neverland",
+  "rt": "m/finding_neverland",
+  "metacritic": "movie/finding-neverland",
+  "filmaffinity": "638214",
+  "allocine": "32458",
+  "kinopoisk": "4511",
+  "douban": "1308831",
+  "trakt": "movies/finding-neverland-2004",
+  "tmdb": "866",
+  "boxofficemojo": "findingneverland",
+  "allmovie": "v284568",
+  "ofdb": "37017",
+  "plwiki": "https://pl.wikipedia.org/wiki/Marzyciel",
+  "enwiki": "https://en.wikipedia.org/wiki/Finding_Neverland_(film)",
+  "budget": "25000000",
   "budgetUnit": "dolar amerykański",
-  "oscars": 2,
-  "oscar_noms": 5,
+  "oscars": 1,
+  "oscar_noms": 6,
   "oscar_list": [
-   "Oscar dla najlepszego aktora drugoplanowego",
-   "Oscar dla najlepszej aktorki pierwszoplanowej"
+   "Oscar za najlepszą muzykę filmową"
   ],
   "locations": [
-   "Kalifornia"
+   "Pinewood Studios",
+   "Londyn"
   ]
  },
  "tt0338013": {
@@ -3479,8 +3541,8 @@
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Vancouver",
    "Casa Loma",
+   "Vancouver",
    "Alberta",
    "Toronto",
    "Nowy Jork"
@@ -3516,6 +3578,37 @@
   ],
   "based_on": [
    "Miasto Boga"
+  ]
+ },
+ "tt0289043": {
+  "qid": "Q221075",
+  "filmweb": "35914",
+  "letterboxd": "28-days-later",
+  "rt": "m/28_days_later",
+  "metacritic": "movie/28-days-later",
+  "mubi": "1765",
+  "filmaffinity": "502524",
+  "allocine": "46940",
+  "kinopoisk": "577",
+  "douban": "1306421",
+  "trakt": "movies/28-days-later-2002",
+  "tmdb": "170",
+  "boxofficemojo": "28dayslater",
+  "allmovie": "v276152",
+  "ofdb": "22678",
+  "plwiki": "https://pl.wikipedia.org/wiki/28_dni_p%C3%B3%C5%BAniej",
+  "enwiki": "https://en.wikipedia.org/wiki/28_Days_Later",
+  "budget": "8000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Canary Wharf",
+   "Westminster Bridge",
+   "Pinewood Studios",
+   "Piccadilly Circus",
+   "Lake District",
+   "Trafalgar Square"
   ]
  },
  "tt0327056": {
@@ -3665,33 +3758,6 @@
    "Duma i uprzedzenie"
   ]
  },
- "tt0498380": {
-  "qid": "Q275187",
-  "filmweb": "302429",
-  "letterboxd": "letters-from-iwo-jima",
-  "rt": "m/letters_from_iwo_jima",
-  "metacritic": "movie/letters-from-iwo-jima",
-  "filmaffinity": "176123",
-  "allocine": "112342",
-  "kinopoisk": "252260",
-  "douban": "1917171",
-  "trakt": "movies/letters-from-iwo-jima-2006",
-  "tmdb": "1251",
-  "boxofficemojo": "lettersfromiwojima",
-  "allmovie": "v345580",
-  "ofdb": "114233",
-  "plwiki": "https://pl.wikipedia.org/wiki/Listy_z_Iwo_Jimy",
-  "enwiki": "https://en.wikipedia.org/wiki/Letters_from_Iwo_Jima",
-  "budget": "19000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 1,
-  "locations": [
-   "Malibu",
-   "Islandia",
-   "Japonia"
-  ]
- },
  "tt0824747": {
   "qid": "Q275553",
   "filmweb": "293878",
@@ -3743,6 +3809,32 @@
    "Alabama"
   ]
  },
+ "tt0230600": {
+  "qid": "Q332515",
+  "filmweb": "10701",
+  "letterboxd": "the-others",
+  "rt": "m/1109257-others",
+  "metacritic": "movie/the-others",
+  "mubi": "9991",
+  "filmaffinity": "370368",
+  "allocine": "26832",
+  "kinopoisk": "494",
+  "douban": "1301459",
+  "trakt": "movies/the-others-2001",
+  "tmdb": "1933",
+  "boxofficemojo": "others",
+  "allmovie": "v246294",
+  "ofdb": "13695",
+  "plwiki": "https://pl.wikipedia.org/wiki/Inni_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Others_(2001_film)",
+  "budget": "17000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Madryt"
+  ]
+ },
  "tt0246578": {
   "qid": "Q426828",
   "filmweb": "5158",
@@ -3766,32 +3858,65 @@
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Long Beach",
-   "Santa Monica"
+   "Santa Monica",
+   "Long Beach"
   ]
  },
- "tt0432283": {
-  "qid": "Q465275",
-  "filmweb": "156466",
-  "letterboxd": "fantastic-mr-fox",
-  "rt": "m/1197696-fantastic_mr_fox",
-  "metacritic": "movie/fantastic-mr-fox",
-  "mubi": "3518",
-  "filmaffinity": "604587",
-  "allocine": "114976",
-  "kinopoisk": "86621",
-  "douban": "1759386",
-  "trakt": "movies/fantastic-mr-fox-2009",
-  "tmdb": "10315",
-  "boxofficemojo": "fantasticmrfox",
-  "allmovie": "v378039",
-  "ofdb": "181402",
-  "plwiki": "https://pl.wikipedia.org/wiki/Fantastyczny_pan_Lis",
-  "enwiki": "https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)",
-  "budget": "40000000",
+ "tt0364569": {
+  "qid": "Q475693",
+  "filmweb": "115059",
+  "letterboxd": "oldboy",
+  "rt": "m/oldboy",
+  "metacritic": "movie/oldboy",
+  "mubi": "114",
+  "filmaffinity": "262430",
+  "allocine": "54137",
+  "kinopoisk": "75871",
+  "douban": "1308865",
+  "trakt": "movies/oldboy-2003",
+  "tmdb": "670",
+  "boxofficemojo": "oldboy",
+  "allmovie": "v302421",
+  "ofdb": "43066",
+  "plwiki": "https://pl.wikipedia.org/wiki/Oldboy",
+  "enwiki": "https://en.wikipedia.org/wiki/Oldboy_(2003_film)",
+  "budget": "3000000",
   "budgetUnit": "dolar amerykański",
   "oscars": 0,
-  "oscar_noms": 2
+  "oscar_noms": 0,
+  "locations": [
+   "Seul",
+   "Nowa Zelandia"
+  ],
+  "based_on": [
+   "Old Boy"
+  ]
+ },
+ "tt0353969": {
+  "qid": "Q488169",
+  "filmweb": "126171",
+  "letterboxd": "memories-of-murder",
+  "rt": "m/memories_of_murder_2003",
+  "metacritic": "movie/memories-of-murder",
+  "mubi": "2741",
+  "filmaffinity": "712766",
+  "allocine": "55483",
+  "kinopoisk": "65770",
+  "douban": "1300299",
+  "trakt": "movies/memories-of-murder-2003",
+  "tmdb": "11423",
+  "boxofficemojo": "memoriesofmurder",
+  "allmovie": "v285993",
+  "ofdb": "35890",
+  "plwiki": "https://pl.wikipedia.org/wiki/Zagadka_zbrodni",
+  "enwiki": "https://en.wikipedia.org/wiki/Memories_of_Murder",
+  "budget": "2800000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Korea Południowa"
+  ]
  },
  "tt0451094": {
   "qid": "Q495134",
@@ -3859,40 +3984,62 @@
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Angkor Thom",
    "Fort Dźajsalmer",
    "Pałac Miejski",
-   "Kapitol",
-   "Most Karola w Pradze",
-   "Andamany"
+   "Chand Baori",
+   "Jantar Mantar",
+   "Banggong Co",
+   "Ogród botaniczny w Buenos Aires"
   ]
  },
- "tt0272338": {
-  "qid": "Q580716",
-  "filmweb": "33325",
-  "letterboxd": "punch-drunk-love",
-  "rt": "m/punchdrunk_love",
-  "metacritic": "movie/punch-drunk-love",
-  "mubi": "1702",
-  "filmaffinity": "866033",
-  "allocine": "32282",
-  "kinopoisk": "793",
-  "douban": "1300211",
-  "trakt": "movies/punch-drunk-love-2002",
-  "tmdb": "8051",
-  "boxofficemojo": "punchdrunklove",
-  "allmovie": "v265458",
-  "ofdb": "20395",
-  "plwiki": "https://pl.wikipedia.org/wiki/Lewy_sercowy",
-  "enwiki": "https://en.wikipedia.org/wiki/Punch-Drunk_Love",
-  "budget": "25000000",
+ "tt0381681": {
+  "qid": "Q652186",
+  "filmweb": "111405",
+  "letterboxd": "before-sunset",
+  "rt": "m/before_sunset",
+  "metacritic": "movie/before-sunset",
+  "mubi": "195",
+  "filmaffinity": "564405",
+  "allocine": "56026",
+  "kinopoisk": "50598",
+  "douban": "1291990",
+  "trakt": "movies/before-sunset-2004",
+  "tmdb": "80",
+  "boxofficemojo": "beforesunset",
+  "allmovie": "v303145",
+  "ofdb": "48631",
+  "plwiki": "https://pl.wikipedia.org/wiki/Przed_zachodem_s%C5%82o%C5%84ca",
+  "enwiki": "https://en.wikipedia.org/wiki/Before_Sunset",
+  "budget": "2700000",
   "budgetUnit": "dolar amerykański",
   "oscars": 0,
-  "oscar_noms": 0,
+  "oscar_noms": 1,
   "locations": [
-   "Honolulu",
-   "Kalifornia"
+   "Paryż"
   ]
+ },
+ "tt0838221": {
+  "qid": "Q658944",
+  "filmweb": "375455",
+  "letterboxd": "the-darjeeling-limited",
+  "rt": "m/darjeeling_limited",
+  "metacritic": "movie/the-darjeeling-limited",
+  "mubi": "146",
+  "filmaffinity": "973233",
+  "allocine": "115736",
+  "kinopoisk": "278185",
+  "douban": "1968438",
+  "trakt": "movies/the-darjeeling-limited-2007",
+  "tmdb": "4538",
+  "boxofficemojo": "darjeelinglimited",
+  "allmovie": "v358375",
+  "ofdb": "132563",
+  "plwiki": "https://pl.wikipedia.org/wiki/Poci%C4%85g_do_Darjeeling",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Darjeeling_Limited",
+  "budget": "17500000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0
  },
  "tt0485947": {
   "qid": "Q732022",
@@ -3952,56 +4099,90 @@
    "Drive"
   ]
  },
- "tt0414993": {
-  "qid": "Q842770",
-  "filmweb": "119410",
-  "letterboxd": "the-fountain",
-  "rt": "m/the_fountain",
-  "metacritic": "movie/the-fountain",
-  "mubi": "3723",
-  "filmaffinity": "421385",
-  "allocine": "46113",
-  "kinopoisk": "81583",
-  "douban": "1438337",
-  "trakt": "movies/the-fountain-2006",
-  "tmdb": "1381",
-  "boxofficemojo": "fountain",
-  "allmovie": "v312594",
-  "ofdb": "93354",
-  "plwiki": "https://pl.wikipedia.org/wiki/%C5%B9r%C3%B3d%C5%82o_(film_2006)",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Fountain",
-  "budget": "35000000",
+ "tt0344510": {
+  "qid": "Q936425",
+  "filmweb": "96099",
+  "letterboxd": "a-very-long-engagement",
+  "rt": "m/a_very_long_engagement_2004",
+  "metacritic": "movie/a-very-long-engagement",
+  "mubi": "14469",
+  "filmaffinity": "738255",
+  "allocine": "48349",
+  "kinopoisk": "9462",
+  "trakt": "movies/a-very-long-engagement-2004",
+  "tmdb": "2841",
+  "boxofficemojo": "verylongengagement",
+  "allmovie": "v294959",
+  "ofdb": "61433",
+  "plwiki": "https://pl.wikipedia.org/wiki/Bardzo_d%C5%82ugie_zar%C4%99czyny",
+  "enwiki": "https://en.wikipedia.org/wiki/A_Very_Long_Engagement",
+  "budget": "56600000",
   "budgetUnit": "dolar amerykański",
   "oscars": 0,
-  "oscar_noms": 0,
+  "oscar_noms": 2,
   "locations": [
-   "Montreal"
+   "Speloncato",
+   "Pontpoint",
+   "Pleubian",
+   "Plougrescant",
+   "Lézardrieux",
+   "Ribemont"
   ]
  },
- "tt0805564": {
-  "qid": "Q926789",
-  "filmweb": "337532",
-  "letterboxd": "lars-and-the-real-girl",
-  "rt": "m/1175569-lars_and_the_real_girl",
-  "metacritic": "movie/lars-and-the-real-girl",
-  "mubi": "20106",
-  "filmaffinity": "764156",
-  "allocine": "121462",
-  "kinopoisk": "256497",
-  "douban": "1855834",
-  "trakt": "movies/lars-and-the-real-girl-2007",
-  "tmdb": "6615",
-  "boxofficemojo": "larsandtherealgirl",
-  "allmovie": "v353041",
-  "ofdb": "131387",
-  "plwiki": "https://pl.wikipedia.org/wiki/Mi%C5%82o%C5%9B%C4%87_Larsa",
-  "enwiki": "https://en.wikipedia.org/wiki/Lars_and_the_Real_Girl",
-  "budget": "12000000",
+ "tt0419887": {
+  "qid": "Q1057045",
+  "filmweb": "174167",
+  "letterboxd": "the-kite-runner",
+  "rt": "m/kite_runner",
+  "metacritic": "movie/the-kite-runner",
+  "mubi": "25250",
+  "filmaffinity": "943029",
+  "allocine": "57735",
+  "kinopoisk": "81844",
+  "douban": "1937502",
+  "trakt": "movies/the-kite-runner-2007",
+  "tmdb": "7979",
+  "boxofficemojo": "kiterunner",
+  "allmovie": "vm982843662",
+  "ofdb": "117527",
+  "plwiki": "https://pl.wikipedia.org/wiki/Ch%C5%82opiec_z_latawcem_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Kite_Runner_(film)",
+  "budget": "20000000",
   "budgetUnit": "dolar amerykański",
   "oscars": 0,
   "oscar_noms": 1,
   "locations": [
-   "Toronto"
+   "Pekin",
+   "San Francisco"
+  ],
+  "based_on": [
+   "Chłopiec z latawcem"
+  ]
+ },
+ "tt0362270": {
+  "qid": "Q1151947",
+  "filmweb": "99098",
+  "letterboxd": "the-life-aquatic-with-steve-zissou",
+  "rt": "m/life_aquatic",
+  "metacritic": "movie/the-life-aquatic-with-steve-zissou",
+  "mubi": "741",
+  "filmaffinity": "676911",
+  "allocine": "53109",
+  "kinopoisk": "18543",
+  "douban": "1308976",
+  "trakt": "movies/the-life-aquatic-with-steve-zissou-2004",
+  "tmdb": "421",
+  "boxofficemojo": "lifeaquatic",
+  "allmovie": "v292296",
+  "ofdb": "59985",
+  "plwiki": "https://pl.wikipedia.org/wiki/Podwodne_%C5%BCycie_ze_Steve%E2%80%99em_Zissou",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Life_Aquatic_with_Steve_Zissou",
+  "budget": "50000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Florencja"
   ]
  },
  "tt0390384": {
@@ -4088,35 +4269,9 @@
    "Oscar za najlepsze efekty specjalne"
   ],
   "locations": [
-   "Sognefjord",
    "Pinewood Studios",
+   "Sognefjord",
    "Londyn"
-  ]
- },
- "tt0437086": {
-  "qid": "Q24053265",
-  "filmweb": "193450",
-  "letterboxd": "alita-battle-angel",
-  "rt": "m/alita_battle_angel",
-  "metacritic": "movie/alita-battle-angel",
-  "mubi": "160019",
-  "filmaffinity": "504830",
-  "allocine": "61280",
-  "kinopoisk": "88173",
-  "douban": "1652592",
-  "trakt": "movies/alita-battle-angel-2019",
-  "tmdb": "399579",
-  "boxofficemojo": "alita",
-  "allmovie": "v644548",
-  "ofdb": "307163",
-  "plwiki": "https://pl.wikipedia.org/wiki/Alita:_Battle_Angel",
-  "enwiki": "https://en.wikipedia.org/wiki/Alita:_Battle_Angel",
-  "budget": "170000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "based_on": [
-   "Battle Angel Alita"
   ]
  },
  "tt0499549": {
@@ -4142,9 +4297,9 @@
   "oscars": 3,
   "oscar_noms": 6,
   "oscar_list": [
+   "Oscar za najlepsze efekty specjalne",
    "Oscar za najlepszą scenografię",
-   "Oscar za najlepsze zdjęcia",
-   "Oscar za najlepsze efekty specjalne"
+   "Oscar za najlepsze zdjęcia"
   ],
   "locations": [
    "Hawaje",
@@ -4180,173 +4335,6 @@
    "Los Angeles"
   ]
  },
- "tt0903624": {
-  "qid": "Q80379",
-  "filmweb": "343217",
-  "letterboxd": "the-hobbit-an-unexpected-journey",
-  "rt": "m/the_hobbit_an_unexpected_journey",
-  "metacritic": "movie/the-hobbit-an-unexpected-journey",
-  "mubi": "93428",
-  "filmaffinity": "172611",
-  "allocine": "119089",
-  "kinopoisk": "278522",
-  "douban": "1966182",
-  "trakt": "movies/the-hobbit-an-unexpected-journey-2012",
-  "tmdb": "49051",
-  "boxofficemojo": "hobbit",
-  "allmovie": "v427365",
-  "ofdb": "234258",
-  "plwiki": "https://pl.wikipedia.org/wiki/Hobbit:_Niezwyk%C5%82a_podr%C3%B3%C5%BC",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Hobbit:_An_Unexpected_Journey",
-  "budget": "180000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 3,
-  "based_on": [
-   "Hobbit, czyli tam i z powrotem"
-  ]
- },
- "tt0335266": {
-  "qid": "Q107270",
-  "filmweb": "104454",
-  "letterboxd": "lost-in-translation",
-  "rt": "m/lost_in_translation",
-  "metacritic": "movie/lost-in-translation",
-  "mubi": "289",
-  "filmaffinity": "587836",
-  "allocine": "47395",
-  "kinopoisk": "5930",
-  "douban": "1291835",
-  "trakt": "movies/lost-in-translation-2003",
-  "tmdb": "153",
-  "boxofficemojo": "lostintranslation",
-  "allmovie": "am6281",
-  "ofdb": "37624",
-  "plwiki": "https://pl.wikipedia.org/wiki/Mi%C4%99dzy_s%C5%82owami",
-  "enwiki": "https://en.wikipedia.org/wiki/Lost_in_Translation",
-  "budget": "4000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 1,
-  "oscar_noms": 2,
-  "oscar_list": [
-   "Oscar za najlepszy scenariusz oryginalny"
-  ],
-  "locations": [
-   "Kioto",
-   "Tokio",
-   "Japonia"
-  ]
- },
- "tt0289043": {
-  "qid": "Q221075",
-  "filmweb": "35914",
-  "letterboxd": "28-days-later",
-  "rt": "m/28_days_later",
-  "metacritic": "movie/28-days-later",
-  "mubi": "1765",
-  "filmaffinity": "502524",
-  "allocine": "46940",
-  "kinopoisk": "577",
-  "douban": "1306421",
-  "trakt": "movies/28-days-later-2002",
-  "tmdb": "170",
-  "boxofficemojo": "28dayslater",
-  "allmovie": "v276152",
-  "ofdb": "22678",
-  "plwiki": "https://pl.wikipedia.org/wiki/28_dni_p%C3%B3%C5%BAniej",
-  "enwiki": "https://en.wikipedia.org/wiki/28_Days_Later",
-  "budget": "8000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Pinewood Studios",
-   "Westminster Bridge",
-   "Canary Wharf",
-   "Piccadilly Circus",
-   "Lake District",
-   "Trafalgar Square"
-  ]
- },
- "tt0364569": {
-  "qid": "Q475693",
-  "filmweb": "115059",
-  "letterboxd": "oldboy",
-  "rt": "m/oldboy",
-  "metacritic": "movie/oldboy",
-  "mubi": "114",
-  "filmaffinity": "262430",
-  "allocine": "54137",
-  "kinopoisk": "75871",
-  "douban": "1308865",
-  "trakt": "movies/oldboy-2003",
-  "tmdb": "670",
-  "boxofficemojo": "oldboy",
-  "allmovie": "v302421",
-  "ofdb": "43066",
-  "plwiki": "https://pl.wikipedia.org/wiki/Oldboy",
-  "enwiki": "https://en.wikipedia.org/wiki/Oldboy_(2003_film)",
-  "budget": "3000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Seul",
-   "Nowa Zelandia"
-  ],
-  "based_on": [
-   "Old Boy"
-  ]
- },
- "tt0353969": {
-  "qid": "Q488169",
-  "filmweb": "126171",
-  "letterboxd": "memories-of-murder",
-  "rt": "m/memories_of_murder_2003",
-  "metacritic": "movie/memories-of-murder",
-  "mubi": "2741",
-  "filmaffinity": "712766",
-  "allocine": "55483",
-  "kinopoisk": "65770",
-  "douban": "1300299",
-  "trakt": "movies/memories-of-murder-2003",
-  "tmdb": "11423",
-  "boxofficemojo": "memoriesofmurder",
-  "allmovie": "v285993",
-  "ofdb": "35890",
-  "plwiki": "https://pl.wikipedia.org/wiki/Zagadka_zbrodni",
-  "enwiki": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-  "budget": "2800000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Korea Południowa"
-  ]
- },
- "tt0838221": {
-  "qid": "Q658944",
-  "filmweb": "375455",
-  "letterboxd": "the-darjeeling-limited",
-  "rt": "m/darjeeling_limited",
-  "metacritic": "movie/the-darjeeling-limited",
-  "mubi": "146",
-  "filmaffinity": "973233",
-  "allocine": "115736",
-  "kinopoisk": "278185",
-  "douban": "1968438",
-  "trakt": "movies/the-darjeeling-limited-2007",
-  "tmdb": "4538",
-  "boxofficemojo": "darjeelinglimited",
-  "allmovie": "v358375",
-  "ofdb": "132563",
-  "plwiki": "https://pl.wikipedia.org/wiki/Poci%C4%85g_do_Darjeeling",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Darjeeling_Limited",
-  "budget": "17500000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0
- },
  "tt0468492": {
   "qid": "Q488222",
   "filmweb": "251535",
@@ -4373,6 +4361,32 @@
    "Korea Południowa"
   ]
  },
+ "tt0245429": {
+  "qid": "Q155653",
+  "filmweb": "33288",
+  "letterboxd": "spirited-away",
+  "rt": "m/spirited_away",
+  "metacritic": "movie/spirited-away",
+  "mubi": "979",
+  "filmaffinity": "759533",
+  "allocine": "37485",
+  "kinopoisk": "370",
+  "douban": "1291561",
+  "trakt": "movies/spirited-away-2001",
+  "tmdb": "129",
+  "boxofficemojo": "spiritedaway",
+  "allmovie": "am4470",
+  "ofdb": "16982",
+  "plwiki": "https://pl.wikipedia.org/wiki/Spirited_Away:_W_krainie_bog%C3%B3w",
+  "enwiki": "https://en.wikipedia.org/wiki/Spirited_Away",
+  "budget": "2000000000",
+  "budgetUnit": "jen",
+  "oscars": 1,
+  "oscar_noms": 1,
+  "oscar_list": [
+   "Oscar za najlepszy pełnometrażowy film animowany"
+  ]
+ },
  "tt0420223": {
   "qid": "Q151898",
   "filmweb": "190312",
@@ -4394,33 +4408,6 @@
   "oscar_noms": 0,
   "locations": [
    "Chicago"
-  ]
- },
- "tt0405094": {
-  "qid": "Q153882",
-  "filmweb": "293175",
-  "letterboxd": "the-lives-of-others",
-  "rt": "m/the_lives_of_others",
-  "metacritic": "movie/the-lives-of-others",
-  "mubi": "122",
-  "filmaffinity": "381846",
-  "allocine": "111643",
-  "kinopoisk": "126196",
-  "douban": "1900841",
-  "trakt": "movies/the-lives-of-others-2006",
-  "tmdb": "582",
-  "boxofficemojo": "livesofothers",
-  "allmovie": "v350173",
-  "ofdb": "94371",
-  "plwiki": "https://pl.wikipedia.org/wiki/%C5%BBycie_na_pods%C5%82uchu",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Lives_of_Others",
-  "oscars": 1,
-  "oscar_noms": 1,
-  "oscar_list": [
-   "Oscar dla najlepszego filmu międzynarodowego"
-  ],
-  "locations": [
-   "Berlin"
   ]
  },
  "tt0358273": {
@@ -4472,6 +4459,25 @@
   "based_on": [
    "Pianistka"
   ]
+ },
+ "tt0260991": {
+  "qid": "Q202681",
+  "filmweb": "118169",
+  "letterboxd": "joint-security-area",
+  "rt": "m/jsa-joint-security-area-aka-gongdong-gyeongbi-guyeok",
+  "metacritic": "movie/jsa-joint-security-area",
+  "filmaffinity": "757945",
+  "allocine": "35946",
+  "kinopoisk": "47386",
+  "douban": "1306664",
+  "trakt": "movies/joint-security-area-2000",
+  "tmdb": "2440",
+  "allmovie": "v227029",
+  "ofdb": "21716",
+  "plwiki": "https://pl.wikipedia.org/wiki/Strefa_bezpiecze%C5%84stwa",
+  "enwiki": "https://en.wikipedia.org/wiki/Joint_Security_Area_(film)",
+  "oscars": 0,
+  "oscar_noms": 0
  },
  "tt0457430": {
   "qid": "Q216006",
@@ -4526,31 +4532,6 @@
    "Vancouver"
   ]
  },
- "tt0887883": {
-  "qid": "Q381731",
-  "filmweb": "430851",
-  "letterboxd": "burn-after-reading",
-  "rt": "m/burn_after_reading",
-  "metacritic": "movie/burn-after-reading",
-  "mubi": "1847",
-  "filmaffinity": "948617",
-  "allocine": "122744",
-  "kinopoisk": "309423",
-  "douban": "2054933",
-  "trakt": "movies/burn-after-reading-2008",
-  "tmdb": "4944",
-  "boxofficemojo": "burnafterreading",
-  "allmovie": "v377737",
-  "ofdb": "150345",
-  "plwiki": "https://pl.wikipedia.org/wiki/Tajne_przez_poufne",
-  "enwiki": "https://en.wikipedia.org/wiki/Burn_After_Reading",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "New Jersey",
-   "Nowy Jork"
-  ]
- },
  "tt0387898": {
   "qid": "Q383173",
   "filmweb": "108588",
@@ -4573,27 +4554,6 @@
   "locations": [
    "Paryż"
   ]
- },
- "tt0310775": {
-  "qid": "Q483849",
-  "filmweb": "124550",
-  "letterboxd": "sympathy-for-mr-vengeance",
-  "rt": "m/sympathy_for_mr_vengeance_2002",
-  "metacritic": "movie/sympathy-for-mr-vengeance",
-  "mubi": "21380",
-  "filmaffinity": "473854",
-  "allocine": "47562",
-  "kinopoisk": "75872",
-  "douban": "1304026",
-  "trakt": "movies/sympathy-for-mr-vengeance-2002",
-  "tmdb": "4689",
-  "boxofficemojo": "sympathyformrvengeance",
-  "allmovie": "v284095",
-  "ofdb": "25445",
-  "plwiki": "https://pl.wikipedia.org/wiki/Pan_Zemsta",
-  "enwiki": "https://en.wikipedia.org/wiki/Sympathy_for_Mr._Vengeance",
-  "oscars": 0,
-  "oscar_noms": 0
  },
  "tt0269743": {
   "qid": "Q498765",
@@ -4635,6 +4595,37 @@
   "oscar_noms": 0,
   "locations": [
    "Paryż"
+  ]
+ },
+ "tt0369702": {
+  "qid": "Q593615",
+  "filmweb": "108150",
+  "letterboxd": "the-sea-inside",
+  "rt": "m/sea_inside",
+  "metacritic": "movie/the-sea-inside",
+  "mubi": "1355",
+  "filmaffinity": "936995",
+  "allocine": "53097",
+  "kinopoisk": "41830",
+  "douban": "1309003",
+  "trakt": "movies/the-sea-inside-2004",
+  "tmdb": "1913",
+  "boxofficemojo": "seainside",
+  "allmovie": "v313622",
+  "ofdb": "61199",
+  "plwiki": "https://pl.wikipedia.org/wiki/W_stron%C4%99_morza",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Sea_Inside",
+  "oscars": 1,
+  "oscar_noms": 2,
+  "oscar_list": [
+   "Oscar dla najlepszego filmu międzynarodowego"
+  ],
+  "locations": [
+   "Torno",
+   "Lago di Como",
+   "Galicja",
+   "Madryt",
+   "Barcelona"
   ]
  },
  "tt0309698": {
@@ -4827,6 +4818,49 @@
    "Dotknięcie pustki"
   ]
  },
+ "tt0425118": {
+  "qid": "Q60749344",
+  "filmweb": "807020",
+  "rt": "tv/i_know_this_much_is_true",
+  "metacritic": "tv/i-know-this-much-is-true",
+  "filmaffinity": "361205",
+  "kinopoisk": "1115132",
+  "trakt": "shows/i-know-this-much-is-true",
+  "tmdb_tv": "88166",
+  "plwiki": "https://pl.wikipedia.org/wiki/To_wiem_na_pewno",
+  "enwiki": "https://en.wikipedia.org/wiki/I_Know_This_Much_Is_True_(miniseries)",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt0947798": {
+  "qid": "Q180214",
+  "filmweb": "526137",
+  "letterboxd": "black-swan",
+  "rt": "m/black_swan_2010",
+  "metacritic": "movie/black-swan",
+  "mubi": "30960",
+  "filmaffinity": "458406",
+  "allocine": "125828",
+  "kinopoisk": "278273",
+  "douban": "1978709",
+  "trakt": "movies/black-swan-2010",
+  "tmdb": "44214",
+  "boxofficemojo": "blackswan",
+  "allmovie": "v494816",
+  "ofdb": "197900",
+  "plwiki": "https://pl.wikipedia.org/wiki/Czarny_%C5%82ab%C4%99d%C5%BA_(film_2010)",
+  "enwiki": "https://en.wikipedia.org/wiki/Black_Swan_(film)",
+  "budget": "13000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 1,
+  "oscar_noms": 3,
+  "oscar_list": [
+   "Oscar dla najlepszej aktorki pierwszoplanowej"
+  ],
+  "locations": [
+   "Nowy Jork"
+  ]
+ },
  "tt14849194": {
   "qid": "Q112114745",
   "filmweb": "10032689",
@@ -4847,29 +4881,116 @@
   "oscars": 0,
   "oscar_noms": 0
  },
- "tt14905854": {
-  "qid": "Q122741016",
-  "filmweb": "10035555",
-  "letterboxd": "hamnet",
-  "rt": "m/hamnet",
-  "metacritic": "movie/hamnet",
-  "mubi": "375425",
-  "filmaffinity": "868058",
-  "allocine": "315003",
-  "kinopoisk": "5454868",
-  "douban": "35618471",
-  "trakt": "movies/hamnet-2025",
-  "tmdb": "858024",
-  "allmovie": "am608713",
-  "ofdb": "396775",
-  "plwiki": "https://pl.wikipedia.org/wiki/Hamnet_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Hamnet_(film)",
-  "budget": "30000000",
+ "tt0903624": {
+  "qid": "Q80379",
+  "filmweb": "343217",
+  "letterboxd": "the-hobbit-an-unexpected-journey",
+  "rt": "m/the_hobbit_an_unexpected_journey",
+  "metacritic": "movie/the-hobbit-an-unexpected-journey",
+  "mubi": "93428",
+  "filmaffinity": "172611",
+  "allocine": "119089",
+  "kinopoisk": "278522",
+  "douban": "1966182",
+  "trakt": "movies/the-hobbit-an-unexpected-journey-2012",
+  "tmdb": "49051",
+  "boxofficemojo": "hobbit",
+  "allmovie": "v427365",
+  "ofdb": "234258",
+  "plwiki": "https://pl.wikipedia.org/wiki/Hobbit:_Niezwyk%C5%82a_podr%C3%B3%C5%BC",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Hobbit:_An_Unexpected_Journey",
+  "budget": "180000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 3,
+  "based_on": [
+   "Hobbit, czyli tam i z powrotem"
+  ]
+ },
+ "tt1010048": {
+  "qid": "Q125076",
+  "filmweb": "468296",
+  "letterboxd": "slumdog-millionaire",
+  "rt": "m/slumdog_millionaire",
+  "metacritic": "movie/slumdog-millionaire",
+  "mubi": "1607",
+  "filmaffinity": "230028",
+  "allocine": "129924",
+  "kinopoisk": "413362",
+  "douban": "2209573",
+  "trakt": "movies/slumdog-millionaire-2008",
+  "tmdb": "12405",
+  "boxofficemojo": "slumdogmillionaire",
+  "allmovie": "am15508",
+  "ofdb": "160876",
+  "plwiki": "https://pl.wikipedia.org/wiki/Slumdog._Milioner_z_ulicy",
+  "enwiki": "https://en.wikipedia.org/wiki/Slumdog_Millionaire",
+  "budget": "15000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 5,
+  "oscar_noms": 5,
+  "oscar_list": [
+   "Oscar za najlepszą muzykę filmową",
+   "Oscar za najlepszy montaż",
+   "Oscar za najlepszy dźwięk",
+   "Oscar za najlepsze zdjęcia",
+   "Oscar za najlepszy scenariusz adaptowany"
+  ],
+  "locations": [
+   "Mumbaj"
+  ]
+ },
+ "tt1205489": {
+  "qid": "Q126699",
+  "filmweb": "476580",
+  "letterboxd": "gran-torino",
+  "rt": "m/gran_torino",
+  "metacritic": "movie/gran-torino",
+  "mubi": "1917",
+  "filmaffinity": "539054",
+  "allocine": "135063",
+  "kinopoisk": "408410",
+  "douban": "3026357",
+  "trakt": "movies/gran-torino-2008",
+  "tmdb": "13223",
+  "boxofficemojo": "grantorino",
+  "allmovie": "vm2420455",
+  "ofdb": "160786",
+  "plwiki": "https://pl.wikipedia.org/wiki/Gran_Torino",
+  "enwiki": "https://en.wikipedia.org/wiki/Gran_Torino",
+  "budget": "33000000",
   "budgetUnit": "dolar amerykański",
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Walia"
+   "Detroit"
+  ]
+ },
+ "tt1125849": {
+  "qid": "Q139326",
+  "filmweb": "461946",
+  "letterboxd": "the-wrestler",
+  "rt": "m/the_wrestler",
+  "metacritic": "movie/the-wrestler",
+  "mubi": "1647",
+  "filmaffinity": "545673",
+  "allocine": "86254",
+  "kinopoisk": "402514",
+  "douban": "3007826",
+  "trakt": "movies/the-wrestler-2008",
+  "tmdb": "12163",
+  "boxofficemojo": "wrestler",
+  "allmovie": "v421997",
+  "ofdb": "154942",
+  "plwiki": "https://pl.wikipedia.org/wiki/Zapa%C5%9Bnik_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Wrestler_(2008_film)",
+  "budget": "6000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 2,
+  "locations": [
+   "New Jersey",
+   "Nowy Jork"
   ]
  },
  "tt0985699": {
@@ -4901,30 +5022,37 @@
    "Zamach 20 lipca"
   ]
  },
- "tt1542344": {
-  "qid": "Q174371",
-  "filmweb": "546975",
-  "letterboxd": "127-hours",
-  "rt": "m/127_hours",
-  "metacritic": "movie/127-hours",
-  "mubi": "32287",
-  "filmaffinity": "497396",
-  "allocine": "174939",
-  "kinopoisk": "484878",
-  "douban": "4164444",
-  "trakt": "movies/127-hours-2010",
-  "tmdb": "44115",
-  "boxofficemojo": "127hours",
-  "allmovie": "v504504",
-  "ofdb": "198562",
-  "plwiki": "https://pl.wikipedia.org/wiki/127_godzin",
-  "enwiki": "https://en.wikipedia.org/wiki/127_Hours",
-  "budget": "18000000",
+ "tt1285016": {
+  "qid": "Q185888",
+  "filmweb": "528258",
+  "letterboxd": "the-social-network",
+  "rt": "m/the-social-network",
+  "metacritic": "movie/the-social-network",
+  "mubi": "29583",
+  "filmaffinity": "577699",
+  "allocine": "147912",
+  "kinopoisk": "427198",
+  "douban": "3205624",
+  "trakt": "movies/the-social-network-2010",
+  "tmdb": "37799",
+  "boxofficemojo": "socialnetwork",
+  "allmovie": "v468401",
+  "ofdb": "198935",
+  "plwiki": "https://pl.wikipedia.org/wiki/The_Social_Network",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Social_Network",
+  "budget": "40000000",
   "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 4,
+  "oscars": 3,
+  "oscar_noms": 6,
+  "oscar_list": [
+   "Oscar za najlepszy montaż",
+   "Oscar za najlepszy scenariusz adaptowany",
+   "Oscar za najlepszą muzykę filmową"
+  ],
   "locations": [
-   "Salt Lake City"
+   "Santa Monica",
+   "Baltimore",
+   "Kalifornia"
   ]
  },
  "tt1130884": {
@@ -4977,31 +5105,32 @@
    "Nowy Jork"
   ]
  },
- "tt1560747": {
-  "qid": "Q283586",
-  "filmweb": "583006",
-  "letterboxd": "the-master-2012",
-  "rt": "m/the_master_2011",
-  "metacritic": "movie/the-master",
-  "mubi": "97752",
-  "filmaffinity": "112983",
-  "allocine": "176279",
-  "kinopoisk": "585056",
-  "douban": "6433905",
-  "trakt": "movies/the-master-2012",
-  "tmdb": "68722",
-  "boxofficemojo": "themaster",
-  "allmovie": "v537713",
-  "ofdb": "228884",
-  "plwiki": "https://pl.wikipedia.org/wiki/Mistrz_(film_2012)",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Master_(2012_film)",
-  "budget": "35000000",
+ "tt0945513": {
+  "qid": "Q266209",
+  "filmweb": "418967",
+  "letterboxd": "source-code",
+  "rt": "m/source_code",
+  "metacritic": "movie/source-code",
+  "mubi": "36716",
+  "filmaffinity": "332725",
+  "allocine": "175053",
+  "kinopoisk": "409295",
+  "douban": "3075287",
+  "trakt": "movies/source-code-2011",
+  "tmdb": "45612",
+  "boxofficemojo": "sourcecode",
+  "allmovie": "v386148",
+  "ofdb": "203250",
+  "plwiki": "https://pl.wikipedia.org/wiki/Kod_nie%C5%9Bmiertelno%C5%9Bci",
+  "enwiki": "https://en.wikipedia.org/wiki/Source_Code",
+  "budget": "32000000",
   "budgetUnit": "dolar amerykański",
   "oscars": 0,
-  "oscar_noms": 3,
+  "oscar_noms": 0,
   "locations": [
-   "Kalifornia",
-   "San Francisco"
+   "Ottawa",
+   "Chicago",
+   "Montreal"
   ]
  },
  "tt1216496": {
@@ -5024,32 +5153,6 @@
   "budgetUnit": "dolar amerykański",
   "oscars": 0,
   "oscar_noms": 0
- },
- "tt1588170": {
-  "qid": "Q485725",
-  "filmweb": "570957",
-  "letterboxd": "i-saw-the-devil",
-  "rt": "m/i_saw_the_devil_2010",
-  "metacritic": "movie/i-saw-the-devil",
-  "mubi": "33961",
-  "filmaffinity": "440099",
-  "allocine": "185542",
-  "kinopoisk": "497027",
-  "douban": "4280770",
-  "trakt": "movies/i-saw-the-devil-2010",
-  "tmdb": "49797",
-  "boxofficemojo": "isawthedevil",
-  "allmovie": "v525768",
-  "ofdb": "198380",
-  "plwiki": "https://pl.wikipedia.org/wiki/Ujrza%C5%82em_diab%C5%82a",
-  "enwiki": "https://en.wikipedia.org/wiki/I_Saw_the_Devil",
-  "budget": "6000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Seul"
-  ]
  },
  "tt1483013": {
   "qid": "Q638544",
@@ -5102,6 +5205,32 @@
   "oscar_noms": 1,
   "locations": [
    "Nowy Jork"
+  ]
+ },
+ "tt0840361": {
+  "qid": "Q725539",
+  "filmweb": "375721",
+  "letterboxd": "the-town",
+  "rt": "m/the_town",
+  "metacritic": "movie/the-town",
+  "filmaffinity": "222873",
+  "allocine": "82376",
+  "kinopoisk": "462732",
+  "douban": "3217165",
+  "trakt": "movies/the-town-2010",
+  "tmdb": "23168",
+  "boxofficemojo": "town10",
+  "allmovie": "v358131",
+  "ofdb": "197908",
+  "plwiki": "https://pl.wikipedia.org/wiki/Miasto_z%C5%82odziei",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Town_(2010_film)",
+  "budget": "37000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 1,
+  "locations": [
+   "Charlestown",
+   "Fenway Park"
   ]
  },
  "tt1255953": {
@@ -5280,39 +5409,6 @@
   "oscar_noms": 4,
   "oscar_list": [
    "Oscar dla najlepszej aktorki drugoplanowej"
-  ]
- },
- "tt1596363": {
-  "qid": "Q19850715",
-  "filmweb": "732548",
-  "letterboxd": "the-big-short",
-  "rt": "m/the_big_short",
-  "metacritic": "movie/the-big-short",
-  "mubi": "133067",
-  "filmaffinity": "774066",
-  "allocine": "227900",
-  "kinopoisk": "501333",
-  "douban": "26303622",
-  "trakt": "movies/the-big-short-2015",
-  "tmdb": "318846",
-  "boxofficemojo": "bigshort",
-  "allmovie": "v596340",
-  "ofdb": "283219",
-  "plwiki": "https://pl.wikipedia.org/wiki/Big_Short",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Big_Short_(film)",
-  "budget": "28000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 1,
-  "oscar_noms": 3,
-  "oscar_list": [
-   "Oscar za najlepszy scenariusz adaptowany"
-  ],
-  "locations": [
-   "Nowy Orlean",
-   "Nowy Jork"
-  ],
-  "based_on": [
-   "Wielki szort. Mechanizm maszyny zagłady"
   ]
  },
  "tt1213641": {
@@ -5583,69 +5679,6 @@
    "Biedne istoty"
   ]
  },
- "tt15398776": {
-  "qid": "Q108839994",
-  "filmweb": "10002817",
-  "letterboxd": "oppenheimer-2023",
-  "rt": "m/oppenheimer_2023",
-  "metacritic": "movie/oppenheimer",
-  "mubi": "317388",
-  "filmaffinity": "294474",
-  "allocine": "296168",
-  "kinopoisk": "4664634",
-  "douban": "35593344",
-  "trakt": "movies/oppenheimer-2023",
-  "tmdb": "872585",
-  "allmovie": "v734156",
-  "ofdb": "370318",
-  "plwiki": "https://pl.wikipedia.org/wiki/Oppenheimer_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
-  "bw": "true",
-  "budget": "100000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 2,
-  "oscar_noms": 0,
-  "oscar_list": [
-   "Oscar dla najlepszego aktora drugoplanowego",
-   "Oscar dla najlepszego aktora pierwszoplanowego"
-  ],
-  "locations": [
-   "Nowy Meksyk",
-   "Kalifornia",
-   "Los Angeles"
-  ]
- },
- "tt15239678": {
-  "qid": "Q109228991",
-  "filmweb": "10003481",
-  "letterboxd": "dune-part-two",
-  "rt": "m/dune_part_two",
-  "metacritic": "movie/dune-part-two",
-  "mubi": "391664",
-  "filmaffinity": "180929",
-  "allocine": "278742",
-  "kinopoisk": "4540126",
-  "douban": "35575567",
-  "trakt": "movies/dune-part-two-2023",
-  "tmdb": "693134",
-  "allmovie": "am253657",
-  "ofdb": "373438",
-  "plwiki": "https://pl.wikipedia.org/wiki/Diuna:_Cz%C4%99%C5%9B%C4%87_druga",
-  "enwiki": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
-  "budget": "190000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 1,
-  "locations": [
-   "Budapeszt",
-   "Abu Zabi",
-   "Jordania",
-   "Włochy"
-  ],
-  "based_on": [
-   "Diuna"
-  ]
- },
  "tt10638522": {
   "qid": "Q116193178",
   "filmweb": "10026657",
@@ -5748,8 +5781,8 @@
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Dunecht House",
    "Royal Mile",
+   "Dunecht House",
    "Toronto"
   ],
   "based_on": [
@@ -5804,27 +5837,6 @@
    "High Wycombe"
   ]
  },
- "tt1493274": {
-  "qid": "Q130248726",
-  "filmweb": "685741",
-  "letterboxd": "caught-stealing",
-  "rt": "m/caught_stealing",
-  "metacritic": "movie/caught-stealing",
-  "mubi": "407395",
-  "filmaffinity": "258335",
-  "allocine": "1000000214",
-  "kinopoisk": "707166",
-  "douban": "36779171",
-  "tmdb": "1245993",
-  "enwiki": "https://en.wikipedia.org/wiki/Caught_Stealing",
-  "budget": "40000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Nowy Jork"
-  ]
- },
  "tt14173636": {
   "qid": "Q134083296",
   "filmweb": "10109168",
@@ -5869,17 +5881,17 @@
   "oscars": 3,
   "oscar_noms": 6,
   "oscar_list": [
-   "Oscar za najlepsze zdjęcia",
    "Oscar za najlepszy dźwięk",
-   "Oscar za najlepsze efekty specjalne"
+   "Oscar za najlepsze efekty specjalne",
+   "Oscar za najlepsze zdjęcia"
   ],
   "locations": [
-   "University College London",
-   "Pont de Bir-Hakeim",
-   "Tanger",
-   "Malibu",
    "Calgary",
-   "Alberta"
+   "Tokio",
+   "Alberta",
+   "Maroko",
+   "Kalifornia",
+   "Paryż"
   ]
  },
  "tt1182345": {
@@ -5902,25 +5914,6 @@
   "enwiki": "https://en.wikipedia.org/wiki/Moon_(2009_film)",
   "budget": "5000000",
   "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt1527793": {
-  "qid": "Q129906152",
-  "filmweb": "10058716",
-  "letterboxd": "no-other-choice-2025",
-  "rt": "m/no_other_choice",
-  "metacritic": "movie/no-other-choice",
-  "mubi": "255497",
-  "filmaffinity": "288774",
-  "allocine": "1000001960",
-  "kinopoisk": "484791",
-  "douban": "4092781",
-  "tmdb": "639988",
-  "ofdb": "396539",
-  "enwiki": "https://en.wikipedia.org/wiki/No_Other_Choice",
-  "budget": "17000000000",
-  "budgetUnit": "won południowokoreański",
   "oscars": 0,
   "oscar_noms": 0
  },
@@ -5950,6 +5943,32 @@
    "Australia"
   ]
  },
+ "tt1403865": {
+  "qid": "Q326114",
+  "filmweb": "506212",
+  "letterboxd": "true-grit-2010",
+  "rt": "m/true_grit_2010",
+  "metacritic": "movie/true-grit",
+  "mubi": "33039",
+  "filmaffinity": "986371",
+  "allocine": "145213",
+  "kinopoisk": "462553",
+  "douban": "3626372",
+  "trakt": "movies/true-grit-2010",
+  "tmdb": "44264",
+  "boxofficemojo": "truegrit2010",
+  "allmovie": "v483734",
+  "ofdb": "202998",
+  "plwiki": "https://pl.wikipedia.org/wiki/Prawdziwe_m%C4%99stwo_(film_2010)",
+  "enwiki": "https://en.wikipedia.org/wiki/True_Grit_(2010_film)",
+  "budget": "38000000",
+  "budgetUnit": "dolar kanadyjski",
+  "oscars": 0,
+  "oscar_noms": 7,
+  "locations": [
+   "Nowy Meksyk"
+  ]
+ },
  "tt1149362": {
   "qid": "Q158023",
   "filmweb": "467482",
@@ -5974,6 +5993,31 @@
   "locations": [
    "Lipsk",
    "Niemcy"
+  ]
+ },
+ "tt0887883": {
+  "qid": "Q381731",
+  "filmweb": "430851",
+  "letterboxd": "burn-after-reading",
+  "rt": "m/burn_after_reading",
+  "metacritic": "movie/burn-after-reading",
+  "mubi": "1847",
+  "filmaffinity": "948617",
+  "allocine": "122744",
+  "kinopoisk": "309423",
+  "douban": "2054933",
+  "trakt": "movies/burn-after-reading-2008",
+  "tmdb": "4944",
+  "boxofficemojo": "burnafterreading",
+  "allmovie": "v377737",
+  "ofdb": "150345",
+  "plwiki": "https://pl.wikipedia.org/wiki/Tajne_przez_poufne",
+  "enwiki": "https://en.wikipedia.org/wiki/Burn_After_Reading",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "New Jersey",
+   "Nowy Jork"
   ]
  },
  "tt0976060": {
@@ -6040,25 +6084,31 @@
   "oscars": 0,
   "oscar_noms": 0
  },
- "tt15791034": {
-  "qid": "Q38526439",
-  "filmweb": "10015211",
-  "letterboxd": "barbarian-2022",
-  "rt": "m/barbarian_2022",
-  "metacritic": "movie/barbarian",
-  "mubi": "332615",
-  "filmaffinity": "880123",
-  "allocine": "279104",
-  "kinopoisk": "4749790",
-  "douban": "35730910",
-  "trakt": "movies/barbarian-2022",
-  "tmdb": "913290",
-  "allmovie": "v732404",
-  "ofdb": "362642",
-  "plwiki": "https://pl.wikipedia.org/wiki/Barbarzy%C5%84cy_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Barbarian_(2022_film)",
+ "tt10234724": {
+  "qid": "Q84712802",
+  "filmweb": "843538",
+  "letterboxd": "moon-knight-2022",
+  "rt": "tv/moon_knight",
+  "metacritic": "tv/moon-knight",
+  "filmaffinity": "520907",
+  "kinopoisk": "1320559",
+  "douban": "26358318",
+  "trakt": "shows/moon-knight",
+  "tmdb_tv": "92749",
+  "plwiki": "https://pl.wikipedia.org/wiki/Moon_Knight_(serial_telewizyjny)",
+  "enwiki": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)",
   "oscars": 0,
-  "oscar_noms": 0
+  "oscar_noms": 0,
+  "locations": [
+   "Atlanta",
+   "Budapeszt",
+   "Jordania",
+   "Słowenia",
+   "Węgry"
+  ],
+  "based_on": [
+   "Marvel Comics"
+  ]
  },
  "tt10147644": {
   "qid": "Q101137196",
@@ -6075,14 +6125,26 @@
   "locations": [
    "Port lotniczy Barcelona",
    "Museu Nacional d'Art de Catalunya",
-   "Szpital św. Pawła w Barcelonie",
    "Hesperia Tower",
-   "Manresa",
-   "Lloret de Mar"
+   "Terrassa",
+   "Szpital św. Pawła w Barcelonie",
+   "Manresa"
   ],
   "based_on": [
    "Niewinny (powieść)"
   ]
+ },
+ "tt13623608": {
+  "qid": "Q104881913",
+  "filmweb": "866852",
+  "letterboxd": "the-curse-2023",
+  "rt": "tv/the_curse_2023",
+  "metacritic": "tv/the-curse-2023",
+  "kinopoisk": "4292836",
+  "tmdb_tv": "114655",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Curse_(American_TV_series)",
+  "oscars": 0,
+  "oscar_noms": 0
  },
  "tt13453006": {
   "qid": "Q105657351",
@@ -6132,24 +6194,6 @@
   "oscars": 0,
   "oscar_noms": 0
  },
- "tt15552142": {
-  "qid": "Q109535859",
-  "letterboxd": "caddo-lake",
-  "rt": "m/caddo_lake",
-  "metacritic": "movie/caddo-lake",
-  "mubi": "350466",
-  "filmaffinity": "110095",
-  "allocine": "295627",
-  "kinopoisk": "4645941",
-  "tmdb": "863873",
-  "allmovie": "am610464",
-  "enwiki": "https://en.wikipedia.org/wiki/Caddo_Lake_(film)",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Shreveport"
-  ]
- },
  "tt11790780": {
   "qid": "Q109986454",
   "letterboxd": "the-alpinist",
@@ -6162,6 +6206,22 @@
   "enwiki": "https://en.wikipedia.org/wiki/The_Alpinist",
   "oscars": 0,
   "oscar_noms": 0
+ },
+ "tt14417718": {
+  "qid": "Q111670669",
+  "filmweb": "872817",
+  "letterboxd": "the-crowded-room",
+  "rt": "tv/the_crowded_room",
+  "metacritic": "tv/the-crowded-room",
+  "kinopoisk": "4424478",
+  "trakt": "shows/the-crowded-room",
+  "tmdb_tv": "123192",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Crowded_Room",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "based_on": [
+   "Człowiek o 24 twarzach"
+  ]
  },
  "tt13238346": {
   "qid": "Q116025865",
@@ -6218,59 +6278,83 @@
   "oscars": 0,
   "oscar_noms": 0
  },
- "tt15799564": {
-  "qid": "Q133341572",
-  "filmweb": "10075493",
-  "letterboxd": "wild-horse-nine",
-  "rt": "m/wild_horse_nine",
-  "metacritic": "movie/wild-horse-nine",
-  "mubi": "435801",
-  "filmaffinity": "366928",
-  "allocine": "298024",
-  "kinopoisk": "7149768",
-  "douban": "35641228",
-  "trakt": "movies/wild-horse-nine",
-  "tmdb": "891621",
-  "allmovie": "am688764",
-  "plwiki": "https://pl.wikipedia.org/wiki/Dziki_Ko%C5%84_Dziewi%C4%99%C4%87",
-  "enwiki": "https://en.wikipedia.org/wiki/Wild_Horse_Nine",
+ "tt1542344": {
+  "qid": "Q174371",
+  "filmweb": "546975",
+  "letterboxd": "127-hours",
+  "rt": "m/127_hours",
+  "metacritic": "movie/127-hours",
+  "mubi": "32287",
+  "filmaffinity": "497396",
+  "allocine": "174939",
+  "kinopoisk": "484878",
+  "douban": "4164444",
+  "trakt": "movies/127-hours-2010",
+  "tmdb": "44115",
+  "boxofficemojo": "127hours",
+  "allmovie": "v504504",
+  "ofdb": "198562",
+  "plwiki": "https://pl.wikipedia.org/wiki/127_godzin",
+  "enwiki": "https://en.wikipedia.org/wiki/127_Hours",
+  "budget": "18000000",
+  "budgetUnit": "dolar amerykański",
   "oscars": 0,
-  "oscar_noms": 0,
+  "oscar_noms": 4,
   "locations": [
-   "Port lotniczy Santiago de Chile",
-   "Santiago",
-   "Wyspa Wielkanocna",
-   "Utah"
+   "Salt Lake City"
   ]
  },
- "tt1371111": {
-  "qid": "Q28936",
-  "filmweb": "580801",
-  "letterboxd": "cloud-atlas",
-  "rt": "m/cloud_atlas_2012",
-  "metacritic": "movie/cloud-atlas",
-  "mubi": "99310",
-  "filmaffinity": "600609",
-  "allocine": "143067",
-  "kinopoisk": "464484",
-  "douban": "3530403",
-  "trakt": "movies/cloud-atlas-2012",
-  "tmdb": "83542",
-  "boxofficemojo": "cloudatlas",
-  "allmovie": "v545241",
-  "ofdb": "227586",
-  "plwiki": "https://pl.wikipedia.org/wiki/Atlas_chmur_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Cloud_Atlas_(film)",
+ "tt1560747": {
+  "qid": "Q283586",
+  "filmweb": "583006",
+  "letterboxd": "the-master-2012",
+  "rt": "m/the_master_2011",
+  "metacritic": "movie/the-master",
+  "mubi": "97752",
+  "filmaffinity": "112983",
+  "allocine": "176279",
+  "kinopoisk": "585056",
+  "douban": "6433905",
+  "trakt": "movies/the-master-2012",
+  "tmdb": "68722",
+  "boxofficemojo": "themaster",
+  "allmovie": "v537713",
+  "ofdb": "228884",
+  "plwiki": "https://pl.wikipedia.org/wiki/Mistrz_(film_2012)",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Master_(2012_film)",
+  "budget": "35000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 3,
+  "locations": [
+   "Kalifornia",
+   "San Francisco"
+  ]
+ },
+ "tt1588170": {
+  "qid": "Q485725",
+  "filmweb": "570957",
+  "letterboxd": "i-saw-the-devil",
+  "rt": "m/i_saw_the_devil_2010",
+  "metacritic": "movie/i-saw-the-devil",
+  "mubi": "33961",
+  "filmaffinity": "440099",
+  "allocine": "185542",
+  "kinopoisk": "497027",
+  "douban": "4280770",
+  "trakt": "movies/i-saw-the-devil-2010",
+  "tmdb": "49797",
+  "boxofficemojo": "isawthedevil",
+  "allmovie": "v525768",
+  "ofdb": "198380",
+  "plwiki": "https://pl.wikipedia.org/wiki/Ujrza%C5%82em_diab%C5%82a",
+  "enwiki": "https://en.wikipedia.org/wiki/I_Saw_the_Devil",
+  "budget": "6000000",
+  "budgetUnit": "dolar amerykański",
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Edynburg",
-   "Glasgow",
-   "Majorka",
-   "Berlin"
-  ],
-  "based_on": [
-   "Atlas chmur"
+   "Seul"
   ]
  },
  "tt1706620": {
@@ -6334,6 +6418,35 @@
    "Los Angeles"
   ]
  },
+ "tt1517451": {
+  "qid": "Q3286391",
+  "filmweb": "542576",
+  "letterboxd": "a-star-is-born-2018",
+  "rt": "m/a_star_is_born_2018",
+  "metacritic": "movie/a-star-is-born",
+  "mubi": "157757",
+  "filmaffinity": "684177",
+  "allocine": "173109",
+  "kinopoisk": "474935",
+  "douban": "4058933",
+  "trakt": "movies/a-star-is-born-2018",
+  "tmdb": "332562",
+  "boxofficemojo": "astarisborn2018",
+  "allmovie": "v548181",
+  "ofdb": "307305",
+  "plwiki": "https://pl.wikipedia.org/wiki/Narodziny_gwiazdy_(film_2018)",
+  "enwiki": "https://en.wikipedia.org/wiki/A_Star_Is_Born_(2018_film)",
+  "budget": "36000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 1,
+  "oscar_noms": 1,
+  "oscar_list": [
+   "Oscar za najlepszą oryginalną piosenkę filmową"
+  ],
+  "based_on": [
+   "Narodziny gwiazdy"
+  ]
+ },
  "tt2278388": {
   "qid": "Q3521099",
   "filmweb": "661817",
@@ -6357,10 +6470,10 @@
   "oscars": 4,
   "oscar_noms": 7,
   "oscar_list": [
-   "Oscar za najlepszą scenografię",
-   "Oscar za najlepsze kostiumy",
+   "Oscar za najlepszą muzykę filmową",
    "Oscar za najlepszą charakteryzację",
-   "Oscar za najlepszą muzykę filmową"
+   "Oscar za najlepsze kostiumy",
+   "Oscar za najlepszą scenografię"
   ],
   "locations": [
    "Kraków",
@@ -6446,8 +6559,8 @@
   "oscar_noms": 0,
   "locations": [
    "Kalifornia",
-   "Nowy Jork",
-   "Paryż"
+   "Paryż",
+   "Nowy Jork"
   ]
  },
  "tt2359024": {
@@ -6522,60 +6635,46 @@
   "oscars": 3,
   "oscar_noms": 4,
   "oscar_list": [
+   "Oscar za najlepszy dźwięk",
    "Oscar za najlepszy montaż",
-   "Oscar dla najlepszego aktora drugoplanowego",
-   "Oscar za najlepszy dźwięk"
+   "Oscar dla najlepszego aktora drugoplanowego"
   ],
   "locations": [
    "Los Angeles"
   ]
  },
- "tt3011894": {
-  "qid": "Q16672466",
-  "filmweb": "689545",
-  "letterboxd": "wild-tales",
-  "rt": "m/wild_tales",
-  "metacritic": "movie/wild-tales",
-  "mubi": "114084",
-  "filmaffinity": "809035",
-  "allocine": "221270",
-  "kinopoisk": "775727",
-  "douban": "24750126",
-  "trakt": "movies/wild-tales-2014",
-  "tmdb": "265195",
-  "boxofficemojo": "wildtales",
-  "allmovie": "v597851",
-  "ofdb": "262820",
-  "plwiki": "https://pl.wikipedia.org/wiki/Dzikie_historie",
-  "enwiki": "https://en.wikipedia.org/wiki/Wild_Tales_(film)",
-  "budget": "4000000",
+ "tt1596363": {
+  "qid": "Q19850715",
+  "filmweb": "732548",
+  "letterboxd": "the-big-short",
+  "rt": "m/the_big_short",
+  "metacritic": "movie/the-big-short",
+  "mubi": "133067",
+  "filmaffinity": "774066",
+  "allocine": "227900",
+  "kinopoisk": "501333",
+  "douban": "26303622",
+  "trakt": "movies/the-big-short-2015",
+  "tmdb": "318846",
+  "boxofficemojo": "bigshort",
+  "allmovie": "v596340",
+  "ofdb": "283219",
+  "plwiki": "https://pl.wikipedia.org/wiki/Big_Short",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Big_Short_(film)",
+  "budget": "28000000",
   "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 1,
+  "oscars": 1,
+  "oscar_noms": 3,
+  "oscar_list": [
+   "Oscar za najlepszy scenariusz adaptowany"
+  ],
   "locations": [
-   "Buenos Aires"
+   "Nowy Orlean",
+   "Nowy Jork"
+  ],
+  "based_on": [
+   "Wielki szort. Mechanizm maszyny zagłady"
   ]
- },
- "tt2866360": {
-  "qid": "Q17150929",
-  "filmweb": "701517",
-  "letterboxd": "coherence",
-  "rt": "m/coherence_2013",
-  "metacritic": "movie/coherence",
-  "filmaffinity": "974551",
-  "allocine": "224546",
-  "kinopoisk": "760829",
-  "douban": "25807345",
-  "trakt": "movies/coherence-2013",
-  "tmdb": "220289",
-  "boxofficemojo": "coherence",
-  "allmovie": "v591982",
-  "ofdb": "252260",
-  "enwiki": "https://en.wikipedia.org/wiki/Coherence_(film)",
-  "budget": "50000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0
  },
  "tt2543164": {
   "qid": "Q20382729",
@@ -6635,30 +6734,58 @@
    "Oscar za najlepsze efekty specjalne"
   ]
  },
- "tt2798920": {
-  "qid": "Q25136228",
-  "filmweb": "730844",
-  "letterboxd": "annihilation",
-  "rt": "m/annihilation",
-  "metacritic": "movie/annihilation",
-  "mubi": "154545",
-  "filmaffinity": "253007",
-  "allocine": "232771",
-  "kinopoisk": "749370",
-  "douban": "26384741",
-  "trakt": "movies/annihilation-2018",
-  "tmdb": "300668",
-  "boxofficemojo": "annihilation",
-  "allmovie": "v691907",
-  "ofdb": "302080",
-  "plwiki": "https://pl.wikipedia.org/wiki/Anihilacja_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Annihilation_(film)",
-  "budget": "40000000",
+ "tt1745960": {
+  "qid": "Q31202708",
+  "filmweb": "602101",
+  "letterboxd": "top-gun-maverick",
+  "rt": "m/top_gun_maverick",
+  "metacritic": "movie/top-gun-maverick",
+  "mubi": "192643",
+  "filmaffinity": "395388",
+  "allocine": "186636",
+  "kinopoisk": "572032",
+  "douban": "6893932",
+  "trakt": "movies/top-gun-maverick-2022",
+  "tmdb": "361743",
+  "boxofficemojo": "topgun2",
+  "allmovie": "v638141",
+  "ofdb": "352543",
+  "plwiki": "https://pl.wikipedia.org/wiki/Top_Gun:_Maverick",
+  "enwiki": "https://en.wikipedia.org/wiki/Top_Gun:_Maverick",
+  "budget": "152000000",
   "budgetUnit": "dolar amerykański",
-  "oscars": 0,
+  "oscars": 1,
+  "oscar_noms": 5,
+  "oscar_list": [
+   "Oscar za najlepszy dźwięk"
+  ]
+ },
+ "tt1950186": {
+  "qid": "Q55081822",
+  "filmweb": "705791",
+  "letterboxd": "ford-v-ferrari",
+  "rt": "m/ford_v_ferrari",
+  "metacritic": "movie/ford-v-ferrari",
+  "mubi": "206648",
+  "filmaffinity": "274299",
+  "allocine": "262396",
+  "kinopoisk": "835086",
+  "douban": "6538866",
+  "trakt": "movies/ford-v-ferrari-2019",
+  "tmdb": "359724",
+  "boxofficemojo": "untitledjamesmangold",
+  "ofdb": "330468",
+  "plwiki": "https://pl.wikipedia.org/wiki/Le_Mans_%E2%80%9966",
+  "enwiki": "https://en.wikipedia.org/wiki/Ford_v_Ferrari",
+  "budget": "97600000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 1,
   "oscar_noms": 0,
-  "based_on": [
-   "Unicestwienie"
+  "oscar_list": [
+   "Oscar za najlepszy montaż"
+  ],
+  "locations": [
+   "Kalifornia"
   ]
  },
  "tt1877830": {
@@ -6684,10 +6811,104 @@
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Glasgow",
    "studio filmowe Warner Bros. w Leavesden",
+   "Glasgow",
    "Chicago",
    "Londyn"
+  ]
+ },
+ "tt1488589": {
+  "qid": "Q73895818",
+  "filmweb": "624231",
+  "letterboxd": "guillermo-del-toros-pinocchio",
+  "rt": "m/guillermo_del_toros_pinocchio",
+  "metacritic": "movie/guillermo-del-toros-pinocchio",
+  "mubi": "225930",
+  "filmaffinity": "563328",
+  "allocine": "207445",
+  "kinopoisk": "580661",
+  "douban": "3927767",
+  "trakt": "movies/guillermo-del-toro-s-pinocchio-2022",
+  "tmdb": "555604",
+  "allmovie": "v733927",
+  "ofdb": "364610",
+  "plwiki": "https://pl.wikipedia.org/wiki/Guillermo_del_Toro:_Pinokio",
+  "enwiki": "https://en.wikipedia.org/wiki/Guillermo_del_Toro%27s_Pinocchio",
+  "budget": "35000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 1,
+  "oscar_noms": 0,
+  "oscar_list": [
+   "Oscar za najlepszy pełnometrażowy film animowany"
+  ],
+  "locations": [
+   "Portland"
+  ],
+  "based_on": [
+   "Pinokio"
+  ]
+ },
+ "tt15398776": {
+  "qid": "Q108839994",
+  "filmweb": "10002817",
+  "letterboxd": "oppenheimer-2023",
+  "rt": "m/oppenheimer_2023",
+  "metacritic": "movie/oppenheimer",
+  "mubi": "317388",
+  "filmaffinity": "294474",
+  "allocine": "296168",
+  "kinopoisk": "4664634",
+  "douban": "35593344",
+  "trakt": "movies/oppenheimer-2023",
+  "tmdb": "872585",
+  "allmovie": "v734156",
+  "ofdb": "370318",
+  "plwiki": "https://pl.wikipedia.org/wiki/Oppenheimer_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+  "bw": "true",
+  "budget": "100000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 2,
+  "oscar_noms": 0,
+  "oscar_list": [
+   "Oscar dla najlepszego aktora drugoplanowego",
+   "Oscar dla najlepszego aktora pierwszoplanowego"
+  ],
+  "locations": [
+   "Nowy Meksyk",
+   "Kalifornia",
+   "Los Angeles"
+  ]
+ },
+ "tt15239678": {
+  "qid": "Q109228991",
+  "filmweb": "10003481",
+  "letterboxd": "dune-part-two",
+  "rt": "m/dune_part_two",
+  "metacritic": "movie/dune-part-two",
+  "mubi": "391664",
+  "filmaffinity": "180929",
+  "allocine": "278742",
+  "kinopoisk": "4540126",
+  "douban": "35575567",
+  "trakt": "movies/dune-part-two-2023",
+  "tmdb": "693134",
+  "allmovie": "am253657",
+  "ofdb": "373438",
+  "plwiki": "https://pl.wikipedia.org/wiki/Diuna:_Cz%C4%99%C5%9B%C4%87_druga",
+  "enwiki": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
+  "budget": "190000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 1,
+  "locations": [
+   "Budapeszt",
+   "Abu Zabi",
+   "Jordania",
+   "Włochy"
+  ],
+  "based_on": [
+   "Diuna"
   ]
  },
  "tt17526714": {
@@ -6755,41 +6976,29 @@
   "oscars": 0,
   "oscar_noms": 0
  },
- "tt30144839": {
-  "qid": "Q117085614",
-  "filmweb": "10059894",
-  "letterboxd": "one-battle-after-another",
-  "rt": "m/one_battle_after_another",
-  "metacritic": "movie/one-battle-after-another",
-  "mubi": "363407",
-  "filmaffinity": "910030",
-  "allocine": "311364",
-  "kinopoisk": "5437094",
-  "douban": "36176155",
-  "trakt": "movies/one-battle-after-another-2025",
-  "tmdb": "1054867",
-  "allmovie": "am598895",
-  "ofdb": "396242",
-  "plwiki": "https://pl.wikipedia.org/wiki/Jedna_bitwa_po_drugiej",
-  "enwiki": "https://en.wikipedia.org/wiki/One_Battle_After_Another",
-  "budget": "140000000",
+ "tt14905854": {
+  "qid": "Q122741016",
+  "filmweb": "10035555",
+  "letterboxd": "hamnet",
+  "rt": "m/hamnet",
+  "metacritic": "movie/hamnet",
+  "mubi": "375425",
+  "filmaffinity": "868058",
+  "allocine": "315003",
+  "kinopoisk": "5454868",
+  "douban": "35618471",
+  "trakt": "movies/hamnet-2025",
+  "tmdb": "858024",
+  "allmovie": "am608713",
+  "ofdb": "396775",
+  "plwiki": "https://pl.wikipedia.org/wiki/Hamnet_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Hamnet_(film)",
+  "budget": "30000000",
   "budgetUnit": "dolar amerykański",
-  "oscars": 4,
-  "oscar_noms": 7,
-  "oscar_list": [
-   "Oscar za najlepszy scenariusz adaptowany",
-   "Oscar dla najlepszego aktora drugoplanowego",
-   "Oscar za najlepszy casting",
-   "Oscar za najlepszy montaż"
-  ],
+  "oscars": 0,
+  "oscar_noms": 0,
   "locations": [
-   "Borrego Springs",
-   "Stockton",
-   "Eureka",
-   "Sacramento"
-  ],
-  "based_on": [
-   "Vineland"
+   "Walia"
   ]
  },
  "tt2056785": {
@@ -6812,82 +7021,6 @@
   "oscars": 0,
   "oscar_noms": 0
  },
- "tt31193180": {
-  "qid": "Q125473145",
-  "filmweb": "10061426",
-  "letterboxd": "sinners-2025",
-  "rt": "m/sinners_2025",
-  "metacritic": "movie/sinners",
-  "mubi": "408918",
-  "filmaffinity": "699169",
-  "allocine": "326355",
-  "kinopoisk": "5499518",
-  "douban": "36742579",
-  "tmdb": "1233413",
-  "allmovie": "am612223",
-  "ofdb": "389368",
-  "plwiki": "https://pl.wikipedia.org/wiki/Grzesznicy",
-  "enwiki": "https://en.wikipedia.org/wiki/Sinners_(2025_film)",
-  "budget": "90000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 4,
-  "oscar_noms": 0,
-  "oscar_list": [
-   "Oscar za najlepsze zdjęcia",
-   "Oscar za najlepszą muzykę filmową",
-   "Oscar dla najlepszego aktora pierwszoplanowego",
-   "Oscar za najlepszy scenariusz oryginalny"
-  ],
-  "locations": [
-   "Nowy Orlean"
-  ]
- },
- "tt30253473": {
-  "qid": "Q125726790",
-  "filmweb": "10054963",
-  "letterboxd": "materialists",
-  "rt": "m/materialists",
-  "metacritic": "movie/materialists",
-  "mubi": "382328",
-  "filmaffinity": "380170",
-  "allocine": "326585",
-  "kinopoisk": "5446941",
-  "douban": "36453674",
-  "tmdb": "1136867",
-  "enwiki": "https://en.wikipedia.org/wiki/Materialists_(film)",
-  "budget": "20000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Nowy Jork"
-  ]
- },
- "tt29768334": {
-  "qid": "Q126086662",
-  "filmweb": "10052956",
-  "letterboxd": "train-dreams",
-  "rt": "m/train_dreams",
-  "metacritic": "movie/train-dreams",
-  "mubi": "431173",
-  "filmaffinity": "827752",
-  "allocine": "326588",
-  "kinopoisk": "6408658",
-  "douban": "36778356",
-  "tmdb": "1241983",
-  "allmovie": "am625044",
-  "plwiki": "https://pl.wikipedia.org/wiki/Sny_o_poci%C4%85gach_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Train_Dreams_(film)",
-  "budget": "10000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Colville",
-   "Metaline Falls",
-   "Spokane"
-  ]
- },
  "tt26581740": {
   "qid": "Q126487478",
   "filmweb": "10035859",
@@ -6907,6 +7040,27 @@
   "budgetUnit": "dolar amerykański",
   "oscars": 0,
   "oscar_noms": 0
+ },
+ "tt1493274": {
+  "qid": "Q130248726",
+  "filmweb": "685741",
+  "letterboxd": "caught-stealing",
+  "rt": "m/caught_stealing",
+  "metacritic": "movie/caught-stealing",
+  "mubi": "407395",
+  "filmaffinity": "258335",
+  "allocine": "1000000214",
+  "kinopoisk": "707166",
+  "douban": "36779171",
+  "tmdb": "1245993",
+  "enwiki": "https://en.wikipedia.org/wiki/Caught_Stealing",
+  "budget": "40000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Nowy Jork"
+  ]
  },
  "tt27714581": {
   "qid": "Q130284179",
@@ -6931,75 +7085,9 @@
    "Oscar dla najlepszego filmu międzynarodowego"
   ],
   "locations": [
-   "Normandia",
    "Dives-sur-Mer",
+   "Normandia",
    "Belgia"
-  ]
- },
- "tt29611136": {
-  "qid": "Q136428321",
-  "filmweb": "10108008",
-  "letterboxd": "wicker",
-  "rt": "m/wicker",
-  "metacritic": "movie/wicker",
-  "mubi": "461916",
-  "filmaffinity": "180963",
-  "allocine": "322884",
-  "kinopoisk": "11095481",
-  "douban": "36618556",
-  "trakt": "movies/wicker-2026",
-  "tmdb": "1195803",
-  "enwiki": "https://en.wikipedia.org/wiki/Wicker_(film)",
-  "budget": "10000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt2762506": {
-  "qid": "Q63246555",
-  "filmweb": "789068",
-  "letterboxd": "bacurau",
-  "rt": "m/bacurau",
-  "metacritic": "movie/bacurau",
-  "mubi": "226295",
-  "filmaffinity": "507152",
-  "allocine": "247818",
-  "kinopoisk": "747780",
-  "douban": "24389792",
-  "trakt": "movies/bacurau-2019",
-  "tmdb": "446159",
-  "allmovie": "v716229",
-  "ofdb": "325031",
-  "plwiki": "https://pl.wikipedia.org/wiki/Bacurau_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Bacurau",
-  "budget": "7700000",
-  "budgetUnit": "real brazylijski",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt27847051": {
-  "qid": "Q132531438",
-  "filmweb": "10075964",
-  "letterboxd": "the-secret-agent-2025",
-  "rt": "m/the_secret_agent_2025",
-  "metacritic": "movie/the-secret-agent-2025",
-  "mubi": "411498",
-  "filmaffinity": "457500",
-  "allocine": "1000009761",
-  "kinopoisk": "7605767",
-  "douban": "36697078",
-  "tmdb": "1220564",
-  "allmovie": "am636601",
-  "plwiki": "https://pl.wikipedia.org/wiki/Tajny_agent_(film_2025)",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Secret_Agent_(2025_film)",
-  "budget": "27000000",
-  "budgetUnit": "real brazylijski",
-  "oscars": 0,
-  "oscar_noms": 1,
-  "locations": [
-   "Recife",
-   "Brasília",
-   "São Paulo"
   ]
  },
  "tt19770238": {
@@ -7026,6 +7114,47 @@
   "locations": [
    "Stambuł"
   ]
+ },
+ "tt2762506": {
+  "qid": "Q63246555",
+  "filmweb": "789068",
+  "letterboxd": "bacurau",
+  "rt": "m/bacurau",
+  "metacritic": "movie/bacurau",
+  "mubi": "226295",
+  "filmaffinity": "507152",
+  "allocine": "247818",
+  "kinopoisk": "747780",
+  "douban": "24389792",
+  "trakt": "movies/bacurau-2019",
+  "tmdb": "446159",
+  "allmovie": "v716229",
+  "ofdb": "325031",
+  "plwiki": "https://pl.wikipedia.org/wiki/Bacurau_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Bacurau",
+  "budget": "7700000",
+  "budgetUnit": "real brazylijski",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt1527793": {
+  "qid": "Q129906152",
+  "filmweb": "10058716",
+  "letterboxd": "no-other-choice-2025",
+  "rt": "m/no_other_choice",
+  "metacritic": "movie/no-other-choice",
+  "mubi": "255497",
+  "filmaffinity": "288774",
+  "allocine": "1000001960",
+  "kinopoisk": "484791",
+  "douban": "4092781",
+  "tmdb": "639988",
+  "ofdb": "396539",
+  "enwiki": "https://en.wikipedia.org/wiki/No_Other_Choice",
+  "budget": "17000000000",
+  "budgetUnit": "won południowokoreański",
+  "oscars": 0,
+  "oscar_noms": 0
  },
  "tt1736633": {
   "qid": "Q401566",
@@ -7152,22 +7281,6 @@
   "oscars": 0,
   "oscar_noms": 0
  },
- "tt2044056": {
-  "qid": "Q7766753",
-  "letterboxd": "the-story-of-film-an-odyssey-2011",
-  "rt": "m/the_story_of_film_an_odyssey_2012",
-  "metacritic": "movie/the-story-of-film-an-odyssey",
-  "filmaffinity": "482160",
-  "kinopoisk": "615612",
-  "douban": "6793337",
-  "trakt": "shows/the-story-of-film-an-odyssey",
-  "tmdb_tv": "45571",
-  "allmovie": "v548318",
-  "ofdb": "223317",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Story_of_Film:_An_Odyssey",
-  "oscars": 0,
-  "oscar_noms": 0
- },
  "tt2297757": {
   "qid": "Q10935299",
   "filmweb": "10012030",
@@ -7280,18 +7393,69 @@
   "oscars": 0,
   "oscar_noms": 0
  },
- "tt2980696": {
-  "qid": "Q19798752",
-  "filmweb": "737516",
-  "rt": "tv/quarry",
-  "metacritic": "tv/quarry",
-  "kinopoisk": "771363",
-  "trakt": "shows/quarry",
-  "tmdb_tv": "66911",
-  "plwiki": "https://pl.wikipedia.org/wiki/Zam%C4%99t_(serial_telewizyjny)",
-  "enwiki": "https://en.wikipedia.org/wiki/Quarry_(TV_series)",
+ "tt1727824": {
+  "qid": "Q27894574",
+  "filmweb": "619201",
+  "letterboxd": "bohemian-rhapsody",
+  "rt": "m/bohemian_rhapsody",
+  "metacritic": "movie/bohemian-rhapsody",
+  "mubi": "170934",
+  "filmaffinity": "486640",
+  "allocine": "185719",
+  "kinopoisk": "568289",
+  "douban": "5300054",
+  "trakt": "movies/bohemian-rhapsody-2018",
+  "tmdb": "424694",
+  "boxofficemojo": "bohemianrhapsody",
+  "allmovie": "v670695",
+  "ofdb": "314714",
+  "plwiki": "https://pl.wikipedia.org/wiki/Bohemian_Rhapsody_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody_(film)",
+  "oscars": 3,
+  "oscar_noms": 0,
+  "oscar_list": [
+   "Oscar za najlepszy dźwięk",
+   "Oscar za najlepszy montaż",
+   "Oscar dla najlepszego aktora pierwszoplanowego"
+  ]
+ },
+ "tt15791034": {
+  "qid": "Q38526439",
+  "filmweb": "10015211",
+  "letterboxd": "barbarian-2022",
+  "rt": "m/barbarian_2022",
+  "metacritic": "movie/barbarian",
+  "mubi": "332615",
+  "filmaffinity": "880123",
+  "allocine": "279104",
+  "kinopoisk": "4749790",
+  "douban": "35730910",
+  "trakt": "movies/barbarian-2022",
+  "tmdb": "913290",
+  "allmovie": "v732404",
+  "ofdb": "362642",
+  "plwiki": "https://pl.wikipedia.org/wiki/Barbarzy%C5%84cy_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Barbarian_(2022_film)",
   "oscars": 0,
   "oscar_noms": 0
+ },
+ "tt15552142": {
+  "qid": "Q109535859",
+  "letterboxd": "caddo-lake",
+  "rt": "m/caddo_lake",
+  "metacritic": "movie/caddo-lake",
+  "mubi": "350466",
+  "filmaffinity": "110095",
+  "allocine": "295627",
+  "kinopoisk": "4645941",
+  "tmdb": "863873",
+  "allmovie": "am610464",
+  "enwiki": "https://en.wikipedia.org/wiki/Caddo_Lake_(film)",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Shreveport"
+  ]
  },
  "tt17041964": {
   "qid": "Q110550428",
@@ -7366,9 +7530,9 @@
   "oscars": 0,
   "oscar_noms": 3,
   "locations": [
+   "Saintes",
    "Sabaudia",
-   "Isère",
-   "Saintes"
+   "Isère"
   ]
  },
  "tt27503384": {
@@ -7430,133 +7594,49 @@
   "oscars": 0,
   "oscar_noms": 0
  },
- "tt28607951": {
-  "qid": "Q123185887",
-  "filmweb": "10051624",
-  "letterboxd": "anora",
-  "rt": "m/anora",
-  "metacritic": "movie/anora",
-  "mubi": "391724",
-  "filmaffinity": "429924",
-  "allocine": "323024",
-  "kinopoisk": "5405057",
-  "douban": "36195543",
-  "tmdb": "1064213",
-  "allmovie": "am595080",
-  "ofdb": "379561",
-  "plwiki": "https://pl.wikipedia.org/wiki/Anora",
-  "enwiki": "https://en.wikipedia.org/wiki/Anora",
-  "oscars": 3,
-  "oscar_noms": 0,
-  "oscar_list": [
-   "Oscar dla najlepszej aktorki pierwszoplanowej",
-   "Oscar za najlepszy montaż",
-   "Oscar za najlepszy scenariusz oryginalny"
-  ]
- },
- "tt31378509": {
-  "qid": "Q124714245",
-  "filmweb": "10068059",
-  "letterboxd": "dune-part-three",
-  "rt": "m/dune_part_three",
-  "metacritic": "movie/dune-part-three",
-  "mubi": "408292",
-  "filmaffinity": "766877",
-  "allocine": "324508",
-  "kinopoisk": "5458743",
-  "trakt": "movies/dune-part-three-2026",
-  "tmdb": "1170608",
-  "ofdb": "409452",
-  "plwiki": "https://pl.wikipedia.org/wiki/Diuna:_Cz%C4%99%C5%9B%C4%87_trzecia",
-  "enwiki": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+ "tt21823606": {
+  "qid": "Q123690368",
+  "filmweb": "10044898",
+  "letterboxd": "a-real-pain",
+  "rt": "m/a_real_pain",
+  "metacritic": "movie/a-real-pain",
+  "mubi": "353572",
+  "filmaffinity": "480439",
+  "allocine": "307411",
+  "kinopoisk": "5105866",
+  "douban": "36065388",
+  "trakt": "movies/a-real-pain-2024",
+  "tmdb": "1013850",
+  "allmovie": "am574887",
+  "plwiki": "https://pl.wikipedia.org/wiki/Prawdziwy_b%C3%B3l",
+  "enwiki": "https://en.wikipedia.org/wiki/A_Real_Pain",
   "oscars": 0,
-  "oscar_noms": 0,
-  "based_on": [
-   "Mesjasz Diuny"
-  ]
+  "oscar_noms": 0
  },
- "tt30840798": {
-  "qid": "Q124758337",
-  "filmweb": "658333",
-  "letterboxd": "the-phoenician-scheme",
-  "rt": "m/the_phoenician_scheme",
-  "metacritic": "movie/the-phoenician-scheme",
-  "mubi": "400814",
-  "filmaffinity": "746010",
-  "allocine": "316205",
-  "kinopoisk": "5460719",
-  "douban": "36465394",
-  "tmdb": "1137350",
-  "ofdb": "390894",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Phoenician_Scheme",
+ "tt15799564": {
+  "qid": "Q133341572",
+  "filmweb": "10075493",
+  "letterboxd": "wild-horse-nine",
+  "rt": "m/wild_horse_nine",
+  "metacritic": "movie/wild-horse-nine",
+  "mubi": "435801",
+  "filmaffinity": "366928",
+  "allocine": "298024",
+  "kinopoisk": "7149768",
+  "douban": "35641228",
+  "trakt": "movies/wild-horse-nine",
+  "tmdb": "891621",
+  "allmovie": "am688764",
+  "plwiki": "https://pl.wikipedia.org/wiki/Dziki_Ko%C5%84_Dziewi%C4%99%C4%87",
+  "enwiki": "https://en.wikipedia.org/wiki/Wild_Horse_Nine",
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Poczdam"
+   "Port lotniczy Santiago de Chile",
+   "Santiago",
+   "Wyspa Wielkanocna",
+   "Utah"
   ]
- },
- "tt30446847": {
-  "qid": "Q124829697",
-  "letterboxd": "jay-kelly",
-  "rt": "m/jay_kelly",
-  "metacritic": "movie/jay-kelly",
-  "mubi": "398515",
-  "filmaffinity": "429989",
-  "allocine": "324707",
-  "kinopoisk": "5458629",
-  "douban": "36686604",
-  "tmdb": "1069905",
-  "enwiki": "https://en.wikipedia.org/wiki/Jay_Kelly",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Londyn",
-   "Nowy Jork"
-  ]
- },
- "tt30505698": {
-  "qid": "Q127821688",
-  "letterboxd": "friendship-2024",
-  "rt": "m/friendship_2024",
-  "metacritic": "movie/friendship",
-  "mubi": "419579",
-  "filmaffinity": "147683",
-  "allocine": "326423",
-  "kinopoisk": "5511688",
-  "douban": "36697050",
-  "tmdb": "1239655",
-  "enwiki": "https://en.wikipedia.org/wiki/Friendship_(2024_film)",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt28083456": {
-  "qid": "Q132189965",
-  "letterboxd": "is-this-thing-on-2025",
-  "rt": "m/is_this_thing_on",
-  "metacritic": "movie/is-this-thing-on",
-  "allocine": "317213",
-  "kinopoisk": "5503131",
-  "douban": "36446114",
-  "tmdb": "1140498",
-  "enwiki": "https://en.wikipedia.org/wiki/Is_This_Thing_On%3F",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt28690468": {
-  "qid": "Q133848181",
-  "letterboxd": "sound-of-falling",
-  "rt": "m/sound_of_falling",
-  "metacritic": "movie/sound-of-falling",
-  "mubi": "436826",
-  "filmaffinity": "188033",
-  "allocine": "325123",
-  "kinopoisk": "7605765",
-  "douban": "36678301",
-  "tmdb": "1221061",
-  "allmovie": "am636068",
-  "enwiki": "https://en.wikipedia.org/wiki/Sound_of_Falling",
-  "oscars": 0,
-  "oscar_noms": 0
  },
  "tt27722618": {
   "qid": "Q133871355",
@@ -7571,6 +7651,53 @@
   "tmdb": "999075",
   "allmovie": "am636386",
   "enwiki": "https://en.wikipedia.org/wiki/Left-Handed_Girl",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt3011894": {
+  "qid": "Q16672466",
+  "filmweb": "689545",
+  "letterboxd": "wild-tales",
+  "rt": "m/wild_tales",
+  "metacritic": "movie/wild-tales",
+  "mubi": "114084",
+  "filmaffinity": "809035",
+  "allocine": "221270",
+  "kinopoisk": "775727",
+  "douban": "24750126",
+  "trakt": "movies/wild-tales-2014",
+  "tmdb": "265195",
+  "boxofficemojo": "wildtales",
+  "allmovie": "v597851",
+  "ofdb": "262820",
+  "plwiki": "https://pl.wikipedia.org/wiki/Dzikie_historie",
+  "enwiki": "https://en.wikipedia.org/wiki/Wild_Tales_(film)",
+  "budget": "4000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 1,
+  "locations": [
+   "Buenos Aires"
+  ]
+ },
+ "tt2866360": {
+  "qid": "Q17150929",
+  "filmweb": "701517",
+  "letterboxd": "coherence",
+  "rt": "m/coherence_2013",
+  "metacritic": "movie/coherence",
+  "filmaffinity": "974551",
+  "allocine": "224546",
+  "kinopoisk": "760829",
+  "douban": "25807345",
+  "trakt": "movies/coherence-2013",
+  "tmdb": "220289",
+  "boxofficemojo": "coherence",
+  "allmovie": "v591982",
+  "ofdb": "252260",
+  "enwiki": "https://en.wikipedia.org/wiki/Coherence_(film)",
+  "budget": "50000",
+  "budgetUnit": "dolar amerykański",
   "oscars": 0,
   "oscar_noms": 0
  },
@@ -7681,28 +7808,6 @@
    "Ontario"
   ]
  },
- "tt4285496": {
-  "qid": "Q19824642",
-  "filmweb": "743356",
-  "letterboxd": "embrace-of-the-serpent",
-  "rt": "m/embrace_of_the_serpent",
-  "metacritic": "movie/embrace-of-the-serpent",
-  "filmaffinity": "917148",
-  "allocine": "236295",
-  "kinopoisk": "875336",
-  "trakt": "movies/embrace-of-the-serpent-2015",
-  "tmdb": "336808",
-  "boxofficemojo": "embraceoftheserpent",
-  "allmovie": "v649344",
-  "ofdb": "278358",
-  "plwiki": "https://pl.wikipedia.org/wiki/W_obj%C4%99ciach_w%C4%99%C5%BCa",
-  "enwiki": "https://en.wikipedia.org/wiki/Embrace_of_the_Serpent",
-  "bw": "true",
-  "budget": "1500000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 1
- },
  "tt4034228": {
   "qid": "Q19864603",
   "filmweb": "736182",
@@ -7756,9 +7861,9 @@
   "oscars": 5,
   "oscar_noms": 10,
   "oscar_list": [
-   "Oscar za najlepszą oryginalną piosenkę filmową",
    "Oscar za najlepszą scenografię",
    "Oscar za najlepsze zdjęcia",
+   "Oscar za najlepszą oryginalną piosenkę filmową",
    "Oscar za najlepszą muzykę filmową",
    "Oscar dla najlepszej aktorki pierwszoplanowej"
   ],
@@ -7768,60 +7873,32 @@
    "Los Angeles"
   ]
  },
- "tt4975722": {
-  "qid": "Q21527875",
-  "filmweb": "759367",
-  "letterboxd": "moonlight-2016",
-  "rt": "m/moonlight_2016",
-  "metacritic": "movie/moonlight-2016",
-  "mubi": "152823",
-  "filmaffinity": "395573",
-  "allocine": "242054",
-  "kinopoisk": "939981",
-  "douban": "26648249",
-  "trakt": "movies/moonlight-2016",
-  "tmdb": "376867",
-  "boxofficemojo": "moonlight2016",
-  "allmovie": "v663898",
-  "ofdb": "291475",
-  "plwiki": "https://pl.wikipedia.org/wiki/Moonlight_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Moonlight_(2016_film)",
-  "budget": "1500000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 2,
-  "oscar_noms": 6,
-  "oscar_list": [
-   "Oscar za najlepszy scenariusz adaptowany",
-   "Oscar dla najlepszego aktora drugoplanowego"
-  ],
-  "locations": [
-   "Miami"
-  ]
- },
- "tt4550098": {
-  "qid": "Q21527905",
-  "filmweb": "744969",
-  "letterboxd": "nocturnal-animals",
-  "rt": "m/nocturnal_animals",
-  "metacritic": "movie/nocturnal-animals",
-  "mubi": "133739",
-  "filmaffinity": "731857",
-  "allocine": "236498",
-  "kinopoisk": "909898",
-  "douban": "26353372",
-  "trakt": "movies/nocturnal-animals-2016",
-  "tmdb": "340666",
-  "boxofficemojo": "nocturnalanimals",
-  "allmovie": "v664200",
-  "ofdb": "286450",
-  "plwiki": "https://pl.wikipedia.org/wiki/Zwierz%C4%99ta_nocy",
-  "enwiki": "https://en.wikipedia.org/wiki/Nocturnal_Animals",
-  "budget": "22500000",
+ "tt3263904": {
+  "qid": "Q21062112",
+  "filmweb": "746389",
+  "letterboxd": "sully",
+  "rt": "m/sully",
+  "metacritic": "movie/sully",
+  "mubi": "146884",
+  "filmaffinity": "650789",
+  "allocine": "238330",
+  "kinopoisk": "805650",
+  "douban": "26416603",
+  "trakt": "movies/sully-2016",
+  "tmdb": "363676",
+  "boxofficemojo": "sully",
+  "allmovie": "v640389",
+  "ofdb": "289107",
+  "plwiki": "https://pl.wikipedia.org/wiki/Sully_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Sully_(film)",
+  "budget": "60000000",
   "budgetUnit": "dolar amerykański",
   "oscars": 0,
-  "oscar_noms": 1,
+  "oscar_noms": 0,
   "locations": [
-   "Los Angeles"
+   "Atlanta",
+   "Karolina Północna",
+   "Nowy Jork"
   ]
  },
  "tt4034354": {
@@ -7849,29 +7926,6 @@
    "Los Angeles"
   ]
  },
- "tt4846232": {
-  "qid": "Q22350752",
-  "filmweb": "786615",
-  "letterboxd": "good-time",
-  "rt": "m/good_time",
-  "metacritic": "movie/good-time",
-  "mubi": "151966",
-  "filmaffinity": "962795",
-  "allocine": "239303",
-  "kinopoisk": "928796",
-  "douban": "26528871",
-  "trakt": "movies/good-time-2017",
-  "tmdb": "429200",
-  "boxofficemojo": "goodtime",
-  "allmovie": "vm4202123944",
-  "ofdb": "299037",
-  "plwiki": "https://pl.wikipedia.org/wiki/Good_Time_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Good_Time_(film)",
-  "budget": "2000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0
- },
  "tt3315342": {
   "qid": "Q24053263",
   "filmweb": "713552",
@@ -7895,136 +7949,62 @@
   "oscars": 0,
   "oscar_noms": 1,
   "locations": [
-   "Luizjana",
    "Nowy Meksyk",
-   "Missisipi"
+   "Missisipi",
+   "Luizjana"
   ],
   "based_on": [
    "Wolverine"
   ]
  },
- "tt5580390": {
-  "qid": "Q26698156",
-  "filmweb": "775970",
-  "letterboxd": "the-shape-of-water",
-  "rt": "m/the_shape_of_water_2017",
-  "metacritic": "movie/the-shape-of-water",
-  "mubi": "154504",
-  "filmaffinity": "383204",
-  "allocine": "246009",
-  "kinopoisk": "977743",
-  "douban": "26752852",
-  "trakt": "movies/the-shape-of-water-2017",
-  "tmdb": "399055",
-  "boxofficemojo": "theshapeofwater",
-  "allmovie": "v671302",
-  "ofdb": "298492",
-  "plwiki": "https://pl.wikipedia.org/wiki/Kszta%C5%82t_wody",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Shape_of_Water",
-  "budget": "19500001",
+ "tt2798920": {
+  "qid": "Q25136228",
+  "filmweb": "730844",
+  "letterboxd": "annihilation",
+  "rt": "m/annihilation",
+  "metacritic": "movie/annihilation",
+  "mubi": "154545",
+  "filmaffinity": "253007",
+  "allocine": "232771",
+  "kinopoisk": "749370",
+  "douban": "26384741",
+  "trakt": "movies/annihilation-2018",
+  "tmdb": "300668",
+  "boxofficemojo": "annihilation",
+  "allmovie": "v691907",
+  "ofdb": "302080",
+  "plwiki": "https://pl.wikipedia.org/wiki/Anihilacja_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Annihilation_(film)",
+  "budget": "40000000",
   "budgetUnit": "dolar amerykański",
-  "oscars": 2,
-  "oscar_noms": 10,
-  "oscar_list": [
-   "Oscar za najlepszą scenografię",
-   "Oscar za najlepszą muzykę filmową"
-  ],
+  "oscars": 0,
+  "oscar_noms": 0,
+  "based_on": [
+   "Unicestwienie"
+  ]
+ },
+ "tt3829920": {
+  "qid": "Q25136669",
+  "filmweb": "766773",
+  "letterboxd": "only-the-brave-2017",
+  "rt": "m/only_the_brave_2017",
+  "metacritic": "movie/only-the-brave",
+  "filmaffinity": "339362",
+  "allocine": "229864",
+  "kinopoisk": "965754",
+  "trakt": "movies/only-the-brave-2017",
+  "tmdb": "395991",
+  "boxofficemojo": "granitemountain",
+  "allmovie": "v663041",
+  "plwiki": "https://pl.wikipedia.org/wiki/Tylko_dla_odwa%C5%BCnych_(film_2017)",
+  "enwiki": "https://en.wikipedia.org/wiki/Only_the_Brave_(2017_film)",
+  "budget": "38000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
   "locations": [
-   "Hamilton"
+   "Nowy Meksyk"
   ]
- },
- "tt4925292": {
-  "qid": "Q27480769",
-  "filmweb": "762864",
-  "letterboxd": "lady-bird",
-  "rt": "m/lady_bird",
-  "metacritic": "movie/lady-bird",
-  "mubi": "154518",
-  "filmaffinity": "600146",
-  "allocine": "32941",
-  "kinopoisk": "958293",
-  "douban": "26588314",
-  "trakt": "movies/lady-bird-2017",
-  "tmdb": "391713",
-  "boxofficemojo": "ladybird",
-  "allmovie": "v650544",
-  "ofdb": "301643",
-  "plwiki": "https://pl.wikipedia.org/wiki/Lady_Bird_(film)",
-  "enwiki": "https://en.wikipedia.org/wiki/Lady_Bird_(film)",
-  "budget": "10000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 3
- },
- "tt4555426": {
-  "qid": "Q27958298",
-  "filmweb": "782092",
-  "letterboxd": "darkest-hour",
-  "rt": "m/darkest_hour_2017",
-  "metacritic": "movie/darkest-hour",
-  "mubi": "158014",
-  "filmaffinity": "821742",
-  "allocine": "246284",
-  "kinopoisk": "972777",
-  "douban": "26761416",
-  "trakt": "movies/darkest-hour-2017",
-  "tmdb": "399404",
-  "boxofficemojo": "darkesthour2017",
-  "allmovie": "v666931",
-  "plwiki": "https://pl.wikipedia.org/wiki/Czas_mroku",
-  "enwiki": "https://en.wikipedia.org/wiki/Darkest_Hour_(film)",
-  "budget": "30000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 2,
-  "oscar_noms": 5,
-  "oscar_list": [
-   "Oscar dla najlepszego aktora pierwszoplanowego",
-   "Oscar za najlepszą charakteryzację"
-  ]
- },
- "tt5649144": {
-  "qid": "Q29514872",
-  "filmweb": "787309",
-  "letterboxd": "the-florida-project",
-  "rt": "m/the_florida_project",
-  "metacritic": "movie/the-florida-project",
-  "mubi": "157631",
-  "filmaffinity": "908973",
-  "allocine": "246882",
-  "kinopoisk": "998317",
-  "trakt": "movies/the-florida-project-2017",
-  "tmdb": "394117",
-  "boxofficemojo": "thefloridaproject",
-  "allmovie": "v686781",
-  "plwiki": "https://pl.wikipedia.org/wiki/Projekt_Floryda",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Florida_Project",
-  "budget": "2000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 1
- },
- "tt5727208": {
-  "qid": "Q56312570",
-  "filmweb": "792989",
-  "letterboxd": "uncut-gems",
-  "rt": "m/uncut_gems",
-  "metacritic": "movie/uncut-gems",
-  "mubi": "172992",
-  "filmaffinity": "360338",
-  "allocine": "256322",
-  "kinopoisk": "1076152",
-  "douban": "27045860",
-  "trakt": "movies/uncut-gems-2019",
-  "tmdb": "473033",
-  "boxofficemojo": "uncutgems",
-  "allmovie": "vm6524144795",
-  "ofdb": "330963",
-  "plwiki": "https://pl.wikipedia.org/wiki/Nieoszlifowane_diamenty",
-  "enwiki": "https://en.wikipedia.org/wiki/Uncut_Gems",
-  "budget": "19000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0
  },
  "tt3281548": {
   "qid": "Q56881140",
@@ -8055,118 +8035,141 @@
    "Małe kobietki"
   ]
  },
- "tt6751668": {
-  "qid": "Q61448040",
-  "filmweb": "798143",
-  "letterboxd": "parasite-2019",
-  "rt": "m/parasite_2019",
-  "metacritic": "movie/parasite",
-  "mubi": "172930",
-  "filmaffinity": "520465",
-  "allocine": "255238",
-  "kinopoisk": "1043758",
-  "douban": "27010768",
-  "trakt": "movies/parasite-2019",
-  "tmdb": "496243",
-  "boxofficemojo": "parasite2019",
-  "allmovie": "v716252",
-  "ofdb": "325087",
-  "plwiki": "https://pl.wikipedia.org/wiki/Parasite",
-  "enwiki": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
-  "budget": "13200000",
+ "tt30144839": {
+  "qid": "Q117085614",
+  "filmweb": "10059894",
+  "letterboxd": "one-battle-after-another",
+  "rt": "m/one_battle_after_another",
+  "metacritic": "movie/one-battle-after-another",
+  "mubi": "363407",
+  "filmaffinity": "910030",
+  "allocine": "311364",
+  "kinopoisk": "5437094",
+  "douban": "36176155",
+  "trakt": "movies/one-battle-after-another-2025",
+  "tmdb": "1054867",
+  "allmovie": "am598895",
+  "ofdb": "396242",
+  "plwiki": "https://pl.wikipedia.org/wiki/Jedna_bitwa_po_drugiej",
+  "enwiki": "https://en.wikipedia.org/wiki/One_Battle_After_Another",
+  "budget": "140000000",
   "budgetUnit": "dolar amerykański",
-  "oscars": 2,
-  "oscar_noms": 2,
+  "oscars": 4,
+  "oscar_noms": 7,
   "oscar_list": [
-   "Oscar za najlepszy scenariusz oryginalny",
-   "Oscar dla najlepszego filmu międzynarodowego"
+   "Oscar za najlepszy scenariusz adaptowany",
+   "Oscar dla najlepszego aktora drugoplanowego",
+   "Oscar za najlepszy casting",
+   "Oscar za najlepszy montaż"
   ],
   "locations": [
-   "Seul",
-   "Jeonju",
-   "Goyang"
-  ]
- },
- "tt6723592": {
-  "qid": "Q63985561",
-  "filmweb": "831653",
-  "letterboxd": "tenet",
-  "rt": "m/tenet",
-  "metacritic": "movie/tenet",
-  "mubi": "231738",
-  "filmaffinity": "257249",
-  "allocine": "251315",
-  "kinopoisk": "1236063",
-  "douban": "30444960",
-  "trakt": "movies/tenet-2020",
-  "tmdb": "577922",
-  "boxofficemojo": "wbevent2019b",
-  "allmovie": "v718407",
-  "ofdb": "342647",
-  "plwiki": "https://pl.wikipedia.org/wiki/Tenet",
-  "enwiki": "https://en.wikipedia.org/wiki/Tenet",
-  "budget": "200000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Amalfi",
-   "Tallinn",
-   "Mumbaj",
-   "Londyn"
-  ]
- },
- "tt6710474": {
-  "qid": "Q83808444",
-  "filmweb": "853675",
-  "letterboxd": "everything-everywhere-all-at-once",
-  "rt": "m/everything_everywhere_all_at_once",
-  "metacritic": "movie/everything-everywhere-all-at-once",
-  "mubi": "216139",
-  "filmaffinity": "506901",
-  "allocine": "270743",
-  "kinopoisk": "1322324",
-  "douban": "30314848",
-  "trakt": "movies/everything-everywhere-all-at-once-2022",
-  "tmdb": "545611",
-  "allmovie": "v730099",
-  "ofdb": "358780",
-  "plwiki": "https://pl.wikipedia.org/wiki/Wszystko_wsz%C4%99dzie_naraz",
-  "enwiki": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once",
-  "budget": "25000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 1,
-  "oscar_noms": 0,
-  "oscar_list": [
-   "Oscar za najlepszy scenariusz oryginalny"
-  ]
- },
- "tt5040012": {
-  "qid": "Q116361132",
-  "filmweb": "10011311",
-  "letterboxd": "nosferatu-2024",
-  "rt": "m/nosferatu_2024",
-  "metacritic": "movie/nosferatu-2024",
-  "mubi": "391740",
-  "filmaffinity": "779702",
-  "allocine": "239839",
-  "kinopoisk": "1048253",
-  "douban": "26596871",
-  "tmdb": "426063",
-  "allmovie": "am147127",
-  "ofdb": "383407",
-  "enwiki": "https://en.wikipedia.org/wiki/Nosferatu_(2024_film)",
-  "budget": "50000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Pernštejn",
-   "Praga"
+   "Borrego Springs",
+   "Stockton",
+   "Sacramento",
+   "Eureka"
   ],
   "based_on": [
-   "Drakula",
-   "Nosferatu - symfonia grozy"
+   "Vineland"
+  ]
+ },
+ "tt31193180": {
+  "qid": "Q125473145",
+  "filmweb": "10061426",
+  "letterboxd": "sinners-2025",
+  "rt": "m/sinners_2025",
+  "metacritic": "movie/sinners",
+  "mubi": "408918",
+  "filmaffinity": "699169",
+  "allocine": "326355",
+  "kinopoisk": "5499518",
+  "douban": "36742579",
+  "tmdb": "1233413",
+  "allmovie": "am612223",
+  "ofdb": "389368",
+  "plwiki": "https://pl.wikipedia.org/wiki/Grzesznicy",
+  "enwiki": "https://en.wikipedia.org/wiki/Sinners_(2025_film)",
+  "budget": "90000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 4,
+  "oscar_noms": 0,
+  "oscar_list": [
+   "Oscar za najlepszą muzykę filmową",
+   "Oscar za najlepsze zdjęcia",
+   "Oscar dla najlepszego aktora pierwszoplanowego",
+   "Oscar za najlepszy scenariusz oryginalny"
+  ],
+  "locations": [
+   "Nowy Orlean"
+  ]
+ },
+ "tt30253473": {
+  "qid": "Q125726790",
+  "filmweb": "10054963",
+  "letterboxd": "materialists",
+  "rt": "m/materialists",
+  "metacritic": "movie/materialists",
+  "mubi": "382328",
+  "filmaffinity": "380170",
+  "allocine": "326585",
+  "kinopoisk": "5446941",
+  "douban": "36453674",
+  "tmdb": "1136867",
+  "enwiki": "https://en.wikipedia.org/wiki/Materialists_(film)",
+  "budget": "20000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Nowy Jork"
+  ]
+ },
+ "tt29768334": {
+  "qid": "Q126086662",
+  "filmweb": "10052956",
+  "letterboxd": "train-dreams",
+  "rt": "m/train_dreams",
+  "metacritic": "movie/train-dreams",
+  "mubi": "431173",
+  "filmaffinity": "827752",
+  "allocine": "326588",
+  "kinopoisk": "6408658",
+  "douban": "36778356",
+  "tmdb": "1241983",
+  "allmovie": "am625044",
+  "plwiki": "https://pl.wikipedia.org/wiki/Sny_o_poci%C4%85gach_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Train_Dreams_(film)",
+  "budget": "10000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Colville",
+   "Metaline Falls",
+   "Spokane"
+  ]
+ },
+ "tt32565993": {
+  "qid": "Q126405648",
+  "filmweb": "10110027",
+  "letterboxd": "the-sheep-detectives",
+  "rt": "m/the_sheep_detectives",
+  "metacritic": "movie/the-sheep-detectives",
+  "mubi": "462214",
+  "filmaffinity": "251675",
+  "allocine": "1000004629",
+  "kinopoisk": "6447742",
+  "douban": "36918069",
+  "trakt": "movies/three-bags-full-a-sheep-detective-movie-2026",
+  "tmdb": "1301421",
+  "allmovie": "am601001",
+  "plwiki": "https://pl.wikipedia.org/wiki/Sprawiedliwo%C5%9B%C4%87_owiec_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Sheep_Detectives",
+  "budget": "75000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "based_on": [
+   "Sprawiedliwość owiec"
   ]
  },
  "tt32246771": {
@@ -8276,11 +8279,11 @@
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Sycylia",
-   "Maroko",
-   "Vulcano",
-   "Wielka Brytania",
+   "Snæfellsnes",
+   "Markarfljót",
+   "Lipari",
    "Zamek Findlater",
+   "Basiluzzo",
    "Akrokorynt"
   ],
   "based_on": [
@@ -8333,6 +8336,25 @@
    "Burbank"
   ]
  },
+ "tt29611136": {
+  "qid": "Q136428321",
+  "filmweb": "10108008",
+  "letterboxd": "wicker",
+  "rt": "m/wicker",
+  "metacritic": "movie/wicker",
+  "mubi": "461916",
+  "filmaffinity": "180963",
+  "allocine": "322884",
+  "kinopoisk": "11095481",
+  "douban": "36618556",
+  "trakt": "movies/wicker-2026",
+  "tmdb": "1195803",
+  "enwiki": "https://en.wikipedia.org/wiki/Wicker_(film)",
+  "budget": "10000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
  "tt35538033": {
   "qid": "Q136565785",
   "filmweb": "10075167",
@@ -8356,25 +8378,47 @@
    "Resident Evil"
   ]
  },
- "tt45368240": {
-  "qid": "Q141336617",
-  "filmweb": "10133825",
-  "letterboxd": "you-can-see-everything",
-  "rt": "m/you_can_see_everything",
-  "metacritic": "movie/you-can-see-everything",
-  "mubi": "481632",
-  "filmaffinity": "757838",
-  "allocine": "1000051707",
-  "kinopoisk": "14001130",
-  "douban": "38643086",
-  "trakt": "movies/you-can-see-everything-2026",
-  "tmdb": "1765072",
-  "plwiki": "https://pl.wikipedia.org/wiki/Zobaczysz_wszystko",
-  "enwiki": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
-  "budget": "7000000",
-  "budgetUnit": "dolar amerykański",
+ "tt32321317": {
+  "qid": "Q125975336",
+  "letterboxd": "pillion-2025",
+  "rt": "m/pillion",
+  "metacritic": "movie/pillion",
+  "mubi": "436829",
+  "filmaffinity": "363348",
+  "allocine": "1000004467",
+  "kinopoisk": "7605779",
+  "douban": "36885941",
+  "tmdb": "1287141",
+  "enwiki": "https://en.wikipedia.org/wiki/Pillion_(film)",
+  "budget": "814000",
+  "budgetUnit": "funt szterling",
   "oscars": 0,
   "oscar_noms": 0
+ },
+ "tt27847051": {
+  "qid": "Q132531438",
+  "filmweb": "10075964",
+  "letterboxd": "the-secret-agent-2025",
+  "rt": "m/the_secret_agent_2025",
+  "metacritic": "movie/the-secret-agent-2025",
+  "mubi": "411498",
+  "filmaffinity": "457500",
+  "allocine": "1000009761",
+  "kinopoisk": "7605767",
+  "douban": "36697078",
+  "tmdb": "1220564",
+  "allmovie": "am636601",
+  "plwiki": "https://pl.wikipedia.org/wiki/Tajny_agent_(film_2025)",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Secret_Agent_(2025_film)",
+  "budget": "27000000",
+  "budgetUnit": "real brazylijski",
+  "oscars": 0,
+  "oscar_noms": 1,
+  "locations": [
+   "Recife",
+   "São Paulo",
+   "Brasília"
+  ]
  },
  "tt4016934": {
   "qid": "Q20444585",
@@ -8399,8 +8443,8 @@
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Nagoja",
-   "Pjongczang"
+   "Pjongczang",
+   "Nagoja"
   ]
  },
  "tt3674140": {
@@ -8422,8 +8466,8 @@
   "oscars": 0,
   "oscar_noms": 1,
   "locations": [
-   "Brazylia",
-   "Indonezja"
+   "Indonezja",
+   "Brazylia"
   ]
  },
  "tt3464902": {
@@ -8516,17 +8560,16 @@
    "Los Angeles"
   ]
  },
- "tt4299972": {
-  "qid": "Q19602027",
-  "filmweb": "737090",
-  "letterboxd": "the-jinx-the-life-and-deaths-of-robert-durst",
-  "rt": "tv/the_jinx_the_life_and_deaths_of_robert_durst",
-  "metacritic": "tv/the-jinx-the-life-and-deaths-of-robert-durst",
-  "kinopoisk": "870265",
-  "trakt": "shows/the-jinx-the-life-and-deaths-of-robert-durst",
-  "tmdb_tv": "61929",
-  "ofdb": "275871",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Jinx_(TV_series)",
+ "tt2980696": {
+  "qid": "Q19798752",
+  "filmweb": "737516",
+  "rt": "tv/quarry",
+  "metacritic": "tv/quarry",
+  "kinopoisk": "771363",
+  "trakt": "shows/quarry",
+  "tmdb_tv": "66911",
+  "plwiki": "https://pl.wikipedia.org/wiki/Zam%C4%99t_(serial_telewizyjny)",
+  "enwiki": "https://en.wikipedia.org/wiki/Quarry_(TV_series)",
   "oscars": 0,
   "oscar_noms": 0
  },
@@ -8544,43 +8587,6 @@
   "allmovie": "v632152",
   "ofdb": "278362",
   "enwiki": "https://en.wikipedia.org/wiki/Krisha",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt5311514": {
-  "qid": "Q21697406",
-  "filmweb": "760082",
-  "letterboxd": "your-name",
-  "rt": "m/your_name_2017",
-  "metacritic": "movie/your-name",
-  "mubi": "155526",
-  "filmaffinity": "307521",
-  "allocine": "249877",
-  "kinopoisk": "958722",
-  "douban": "26683290",
-  "trakt": "movies/your-name-2016",
-  "tmdb": "372058",
-  "boxofficemojo": "yourname",
-  "allmovie": "v665644",
-  "ofdb": "289725",
-  "plwiki": "https://pl.wikipedia.org/wiki/Twoje_imi%C4%99",
-  "enwiki": "https://en.wikipedia.org/wiki/Your_Name",
-  "oscars": 0,
-  "oscar_noms": 0
- },
- "tt5536736": {
-  "qid": "Q23755497",
-  "letterboxd": "the-meyerowitz-stories-new-and-selected",
-  "rt": "m/the_meyerowitz_stories",
-  "metacritic": "movie/the-meyerowitz-stories-new-and-selected",
-  "filmaffinity": "337651",
-  "allocine": "245697",
-  "kinopoisk": "968307",
-  "douban": "26743601",
-  "trakt": "movies/the-meyerowitz-stories-new-and-selected-2017",
-  "tmdb": "396398",
-  "allmovie": "v663668",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Meyerowitz_Stories",
   "oscars": 0,
   "oscar_noms": 0
  },
@@ -8604,67 +8610,89 @@
   "oscars": 0,
   "oscar_noms": 0
  },
- "tt5715874": {
-  "qid": "Q27492140",
-  "filmweb": "776169",
-  "letterboxd": "the-killing-of-a-sacred-deer",
-  "rt": "m/the_killing_of_a_sacred_deer",
-  "metacritic": "movie/the-killing-of-a-sacred-deer",
-  "mubi": "155443",
-  "filmaffinity": "839710",
-  "allocine": "245011",
-  "kinopoisk": "984309",
-  "douban": "26724989",
-  "trakt": "movies/the-killing-of-a-sacred-deer-2017",
-  "tmdb": "399057",
-  "boxofficemojo": "killingofasacreddeer",
-  "allmovie": "v683463",
-  "ofdb": "298041",
-  "plwiki": "https://pl.wikipedia.org/wiki/Zabicie_%C5%9Bwi%C4%99tego_jelenia",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Killing_of_a_Sacred_Deer",
-  "oscars": 0,
-  "oscar_noms": 0
+ "tt28607951": {
+  "qid": "Q123185887",
+  "filmweb": "10051624",
+  "letterboxd": "anora",
+  "rt": "m/anora",
+  "metacritic": "movie/anora",
+  "mubi": "391724",
+  "filmaffinity": "429924",
+  "allocine": "323024",
+  "kinopoisk": "5405057",
+  "douban": "36195543",
+  "tmdb": "1064213",
+  "allmovie": "am595080",
+  "ofdb": "379561",
+  "plwiki": "https://pl.wikipedia.org/wiki/Anora",
+  "enwiki": "https://en.wikipedia.org/wiki/Anora",
+  "oscars": 3,
+  "oscar_noms": 0,
+  "oscar_list": [
+   "Oscar dla najlepszej aktorki pierwszoplanowej",
+   "Oscar za najlepszy montaż",
+   "Oscar za najlepszy scenariusz oryginalny"
+  ]
  },
- "tt4857264": {
-  "qid": "Q28114432",
-  "filmweb": "754287",
-  "letterboxd": "the-invisible-guest",
-  "rt": "m/the_invisible_guest",
-  "filmaffinity": "994025",
-  "allocine": "241486",
-  "kinopoisk": "959365",
-  "douban": "26580232",
-  "trakt": "movies/the-invisible-guest-2017",
-  "tmdb": "411088",
-  "allmovie": "v673765",
-  "ofdb": "294203",
-  "plwiki": "https://pl.wikipedia.org/wiki/Niewidzialny_go%C5%9B%C4%87",
-  "enwiki": "https://en.wikipedia.org/wiki/The_Invisible_Guest",
+ "tt31378509": {
+  "qid": "Q124714245",
+  "filmweb": "10068059",
+  "letterboxd": "dune-part-three",
+  "rt": "m/dune_part_three",
+  "metacritic": "movie/dune-part-three",
+  "mubi": "408292",
+  "filmaffinity": "766877",
+  "allocine": "324508",
+  "kinopoisk": "5458743",
+  "trakt": "movies/dune-part-three-2026",
+  "tmdb": "1170608",
+  "ofdb": "409452",
+  "plwiki": "https://pl.wikipedia.org/wiki/Diuna:_Cz%C4%99%C5%9B%C4%87_trzecia",
+  "enwiki": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "based_on": [
+   "Mesjasz Diuny"
+  ]
+ },
+ "tt30840798": {
+  "qid": "Q124758337",
+  "filmweb": "658333",
+  "letterboxd": "the-phoenician-scheme",
+  "rt": "m/the_phoenician_scheme",
+  "metacritic": "movie/the-phoenician-scheme",
+  "mubi": "400814",
+  "filmaffinity": "746010",
+  "allocine": "316205",
+  "kinopoisk": "5460719",
+  "douban": "36465394",
+  "tmdb": "1137350",
+  "ofdb": "390894",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Phoenician_Scheme",
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Terrassa",
-   "Barcelona",
-   "Bizkaia"
+   "Poczdam"
   ]
  },
- "tt5431890": {
-  "qid": "Q50825136",
-  "letterboxd": "official-secrets",
-  "rt": "m/official_secrets",
-  "metacritic": "movie/official-secrets",
-  "mubi": "156184",
-  "filmaffinity": "625997",
-  "allocine": "244743",
-  "kinopoisk": "958464",
-  "douban": "26718799",
-  "trakt": "movies/official-secrets-2019",
-  "tmdb": "393624",
-  "allmovie": "v651637",
-  "ofdb": "319088",
-  "enwiki": "https://en.wikipedia.org/wiki/Official_Secrets",
+ "tt30446847": {
+  "qid": "Q124829697",
+  "letterboxd": "jay-kelly",
+  "rt": "m/jay_kelly",
+  "metacritic": "movie/jay-kelly",
+  "mubi": "398515",
+  "filmaffinity": "429989",
+  "allocine": "324707",
+  "kinopoisk": "5458629",
+  "douban": "36686604",
+  "tmdb": "1069905",
+  "enwiki": "https://en.wikipedia.org/wiki/Jay_Kelly",
   "oscars": 0,
-  "oscar_noms": 0
+  "oscar_noms": 0,
+  "locations": [
+   "Nowy Jork",
+   "Londyn"
+  ]
  },
  "tt31688586": {
   "qid": "Q125867250",
@@ -8714,24 +8742,20 @@
   "oscars": 0,
   "oscar_noms": 0
  },
- "tt33296751": {
-  "qid": "Q130660452",
-  "letterboxd": "tuner",
-  "rt": "m/tuner",
-  "metacritic": "movie/tuner",
-  "mubi": "453000",
-  "filmaffinity": "675850",
-  "allocine": "1000010215",
-  "kinopoisk": "7518867",
-  "douban": "37006052",
-  "tmdb": "1340206",
-  "allmovie": "am652123",
-  "enwiki": "https://en.wikipedia.org/wiki/Tuner_(film)",
+ "tt30505698": {
+  "qid": "Q127821688",
+  "letterboxd": "friendship-2024",
+  "rt": "m/friendship_2024",
+  "metacritic": "movie/friendship",
+  "mubi": "419579",
+  "filmaffinity": "147683",
+  "allocine": "326423",
+  "kinopoisk": "5511688",
+  "douban": "36697050",
+  "tmdb": "1239655",
+  "enwiki": "https://en.wikipedia.org/wiki/Friendship_(2024_film)",
   "oscars": 0,
-  "oscar_noms": 0,
-  "locations": [
-   "Toronto"
-  ]
+  "oscar_noms": 0
  },
  "tt34381258": {
   "qid": "Q130744998",
@@ -8768,6 +8792,35 @@
    "Göteborg",
    "Budapeszt"
   ]
+ },
+ "tt28083456": {
+  "qid": "Q132189965",
+  "letterboxd": "is-this-thing-on-2025",
+  "rt": "m/is_this_thing_on",
+  "metacritic": "movie/is-this-thing-on",
+  "allocine": "317213",
+  "kinopoisk": "5503131",
+  "douban": "36446114",
+  "tmdb": "1140498",
+  "enwiki": "https://en.wikipedia.org/wiki/Is_This_Thing_On%3F",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt28690468": {
+  "qid": "Q133848181",
+  "letterboxd": "sound-of-falling",
+  "rt": "m/sound_of_falling",
+  "metacritic": "movie/sound-of-falling",
+  "mubi": "436826",
+  "filmaffinity": "188033",
+  "allocine": "325123",
+  "kinopoisk": "7605765",
+  "douban": "36678301",
+  "tmdb": "1221061",
+  "allmovie": "am636068",
+  "enwiki": "https://en.wikipedia.org/wiki/Sound_of_Falling",
+  "oscars": 0,
+  "oscar_noms": 0
  },
  "tt32298285": {
   "qid": "Q133850188",
@@ -8901,6 +8954,233 @@
   "oscars": 0,
   "oscar_noms": 0
  },
+ "tt4285496": {
+  "qid": "Q19824642",
+  "filmweb": "743356",
+  "letterboxd": "embrace-of-the-serpent",
+  "rt": "m/embrace_of_the_serpent",
+  "metacritic": "movie/embrace-of-the-serpent",
+  "filmaffinity": "917148",
+  "allocine": "236295",
+  "kinopoisk": "875336",
+  "trakt": "movies/embrace-of-the-serpent-2015",
+  "tmdb": "336808",
+  "boxofficemojo": "embraceoftheserpent",
+  "allmovie": "v649344",
+  "ofdb": "278358",
+  "plwiki": "https://pl.wikipedia.org/wiki/W_obj%C4%99ciach_w%C4%99%C5%BCa",
+  "enwiki": "https://en.wikipedia.org/wiki/Embrace_of_the_Serpent",
+  "bw": "true",
+  "budget": "1500000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 1
+ },
+ "tt4975722": {
+  "qid": "Q21527875",
+  "filmweb": "759367",
+  "letterboxd": "moonlight-2016",
+  "rt": "m/moonlight_2016",
+  "metacritic": "movie/moonlight-2016",
+  "mubi": "152823",
+  "filmaffinity": "395573",
+  "allocine": "242054",
+  "kinopoisk": "939981",
+  "douban": "26648249",
+  "trakt": "movies/moonlight-2016",
+  "tmdb": "376867",
+  "boxofficemojo": "moonlight2016",
+  "allmovie": "v663898",
+  "ofdb": "291475",
+  "plwiki": "https://pl.wikipedia.org/wiki/Moonlight_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Moonlight_(2016_film)",
+  "budget": "1500000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 2,
+  "oscar_noms": 6,
+  "oscar_list": [
+   "Oscar za najlepszy scenariusz adaptowany",
+   "Oscar dla najlepszego aktora drugoplanowego"
+  ],
+  "locations": [
+   "Miami"
+  ]
+ },
+ "tt4550098": {
+  "qid": "Q21527905",
+  "filmweb": "744969",
+  "letterboxd": "nocturnal-animals",
+  "rt": "m/nocturnal_animals",
+  "metacritic": "movie/nocturnal-animals",
+  "mubi": "133739",
+  "filmaffinity": "731857",
+  "allocine": "236498",
+  "kinopoisk": "909898",
+  "douban": "26353372",
+  "trakt": "movies/nocturnal-animals-2016",
+  "tmdb": "340666",
+  "boxofficemojo": "nocturnalanimals",
+  "allmovie": "v664200",
+  "ofdb": "286450",
+  "plwiki": "https://pl.wikipedia.org/wiki/Zwierz%C4%99ta_nocy",
+  "enwiki": "https://en.wikipedia.org/wiki/Nocturnal_Animals",
+  "budget": "22500000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 1,
+  "locations": [
+   "Los Angeles"
+  ]
+ },
+ "tt4846232": {
+  "qid": "Q22350752",
+  "filmweb": "786615",
+  "letterboxd": "good-time",
+  "rt": "m/good_time",
+  "metacritic": "movie/good-time",
+  "mubi": "151966",
+  "filmaffinity": "962795",
+  "allocine": "239303",
+  "kinopoisk": "928796",
+  "douban": "26528871",
+  "trakt": "movies/good-time-2017",
+  "tmdb": "429200",
+  "boxofficemojo": "goodtime",
+  "allmovie": "vm4202123944",
+  "ofdb": "299037",
+  "plwiki": "https://pl.wikipedia.org/wiki/Good_Time_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Good_Time_(film)",
+  "budget": "2000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt5580390": {
+  "qid": "Q26698156",
+  "filmweb": "775970",
+  "letterboxd": "the-shape-of-water",
+  "rt": "m/the_shape_of_water_2017",
+  "metacritic": "movie/the-shape-of-water",
+  "mubi": "154504",
+  "filmaffinity": "383204",
+  "allocine": "246009",
+  "kinopoisk": "977743",
+  "douban": "26752852",
+  "trakt": "movies/the-shape-of-water-2017",
+  "tmdb": "399055",
+  "boxofficemojo": "theshapeofwater",
+  "allmovie": "v671302",
+  "ofdb": "298492",
+  "plwiki": "https://pl.wikipedia.org/wiki/Kszta%C5%82t_wody",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Shape_of_Water",
+  "budget": "19500001",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 2,
+  "oscar_noms": 10,
+  "oscar_list": [
+   "Oscar za najlepszą muzykę filmową",
+   "Oscar za najlepszą scenografię"
+  ],
+  "locations": [
+   "Hamilton"
+  ]
+ },
+ "tt4925292": {
+  "qid": "Q27480769",
+  "filmweb": "762864",
+  "letterboxd": "lady-bird",
+  "rt": "m/lady_bird",
+  "metacritic": "movie/lady-bird",
+  "mubi": "154518",
+  "filmaffinity": "600146",
+  "allocine": "32941",
+  "kinopoisk": "958293",
+  "douban": "26588314",
+  "trakt": "movies/lady-bird-2017",
+  "tmdb": "391713",
+  "boxofficemojo": "ladybird",
+  "allmovie": "v650544",
+  "ofdb": "301643",
+  "plwiki": "https://pl.wikipedia.org/wiki/Lady_Bird_(film)",
+  "enwiki": "https://en.wikipedia.org/wiki/Lady_Bird_(film)",
+  "budget": "10000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 3
+ },
+ "tt4555426": {
+  "qid": "Q27958298",
+  "filmweb": "782092",
+  "letterboxd": "darkest-hour",
+  "rt": "m/darkest_hour_2017",
+  "metacritic": "movie/darkest-hour",
+  "mubi": "158014",
+  "filmaffinity": "821742",
+  "allocine": "246284",
+  "kinopoisk": "972777",
+  "douban": "26761416",
+  "trakt": "movies/darkest-hour-2017",
+  "tmdb": "399404",
+  "boxofficemojo": "darkesthour2017",
+  "allmovie": "v666931",
+  "plwiki": "https://pl.wikipedia.org/wiki/Czas_mroku",
+  "enwiki": "https://en.wikipedia.org/wiki/Darkest_Hour_(film)",
+  "budget": "30000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 2,
+  "oscar_noms": 5,
+  "oscar_list": [
+   "Oscar za najlepszą charakteryzację",
+   "Oscar dla najlepszego aktora pierwszoplanowego"
+  ]
+ },
+ "tt5776858": {
+  "qid": "Q28840386",
+  "filmweb": "789687",
+  "letterboxd": "phantom-thread",
+  "rt": "m/phantom_thread",
+  "metacritic": "movie/phantom-thread",
+  "mubi": "157754",
+  "filmaffinity": "346983",
+  "allocine": "247980",
+  "kinopoisk": "991628",
+  "douban": "26809592",
+  "trakt": "movies/phantom-thread-2017",
+  "tmdb": "400617",
+  "boxofficemojo": "paulthomasanderson2017",
+  "allmovie": "v667228",
+  "ofdb": "304333",
+  "plwiki": "https://pl.wikipedia.org/wiki/Ni%C4%87_widmo",
+  "enwiki": "https://en.wikipedia.org/wiki/Phantom_Thread",
+  "budget": "35000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 1,
+  "oscar_noms": 4,
+  "oscar_list": [
+   "Oscar za najlepsze kostiumy"
+  ]
+ },
+ "tt5649144": {
+  "qid": "Q29514872",
+  "filmweb": "787309",
+  "letterboxd": "the-florida-project",
+  "rt": "m/the_florida_project",
+  "metacritic": "movie/the-florida-project",
+  "mubi": "157631",
+  "filmaffinity": "908973",
+  "allocine": "246882",
+  "kinopoisk": "998317",
+  "trakt": "movies/the-florida-project-2017",
+  "tmdb": "394117",
+  "boxofficemojo": "thefloridaproject",
+  "allmovie": "v686781",
+  "plwiki": "https://pl.wikipedia.org/wiki/Projekt_Floryda",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Florida_Project",
+  "budget": "2000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 1
+ },
  "tt7131622": {
   "qid": "Q47300912",
   "filmweb": "804561",
@@ -8930,8 +9210,8 @@
   ],
   "locations": [
    "Beverly Hills",
-   "Los Angeles",
-   "Simi Valley"
+   "Simi Valley",
+   "Los Angeles"
   ]
  },
  "tt7653254": {
@@ -8958,33 +9238,6 @@
    "Oscar dla najlepszej aktorki drugoplanowej"
   ]
  },
- "tt6966692": {
-  "qid": "Q48673898",
-  "filmweb": "809630",
-  "letterboxd": "green-book",
-  "rt": "m/green_book",
-  "metacritic": "movie/green-book",
-  "mubi": "192625",
-  "filmaffinity": "710220",
-  "allocine": "256661",
-  "kinopoisk": "1108577",
-  "douban": "27060077",
-  "trakt": "movies/green-book-2018",
-  "tmdb": "490132",
-  "boxofficemojo": "greenbook",
-  "allmovie": "v710042",
-  "ofdb": "314069",
-  "plwiki": "https://pl.wikipedia.org/wiki/Green_Book",
-  "enwiki": "https://en.wikipedia.org/wiki/Green_Book_(film)",
-  "budget": "23000000",
-  "budgetUnit": "dolar amerykański",
-  "oscars": 2,
-  "oscar_noms": 0,
-  "oscar_list": [
-   "Oscar dla najlepszego aktora drugoplanowego",
-   "Oscar za najlepszy scenariusz oryginalny"
-  ]
- },
  "tt7984734": {
   "qid": "Q55402791",
   "filmweb": "803179",
@@ -9009,28 +9262,114 @@
   "oscars": 0,
   "oscar_noms": 1
  },
- "tt8847712": {
-  "qid": "Q59551547",
-  "filmweb": "817418",
-  "letterboxd": "the-french-dispatch",
-  "rt": "m/the_french_dispatch",
-  "metacritic": "movie/the-french-dispatch",
-  "mubi": "223289",
-  "filmaffinity": "322207",
-  "allocine": "269684",
-  "kinopoisk": "1211076",
-  "douban": "30300279",
-  "trakt": "movies/the-french-dispatch-2021",
-  "tmdb": "542178",
-  "allmovie": "v719725",
-  "ofdb": "337559",
-  "plwiki": "https://pl.wikipedia.org/wiki/Kurier_francuski_z_Liberty,_Kansas_Evening_Sun",
-  "enwiki": "https://en.wikipedia.org/wiki/The_French_Dispatch",
-  "bw": "true",
-  "budget": "25000000",
+ "tt5727208": {
+  "qid": "Q56312570",
+  "filmweb": "792989",
+  "letterboxd": "uncut-gems",
+  "rt": "m/uncut_gems",
+  "metacritic": "movie/uncut-gems",
+  "mubi": "172992",
+  "filmaffinity": "360338",
+  "allocine": "256322",
+  "kinopoisk": "1076152",
+  "douban": "27045860",
+  "trakt": "movies/uncut-gems-2019",
+  "tmdb": "473033",
+  "boxofficemojo": "uncutgems",
+  "allmovie": "vm6524144795",
+  "ofdb": "330963",
+  "plwiki": "https://pl.wikipedia.org/wiki/Nieoszlifowane_diamenty",
+  "enwiki": "https://en.wikipedia.org/wiki/Uncut_Gems",
+  "budget": "19000000",
   "budgetUnit": "dolar amerykański",
   "oscars": 0,
   "oscar_noms": 0
+ },
+ "tt6751668": {
+  "qid": "Q61448040",
+  "filmweb": "798143",
+  "letterboxd": "parasite-2019",
+  "rt": "m/parasite_2019",
+  "metacritic": "movie/parasite",
+  "mubi": "172930",
+  "filmaffinity": "520465",
+  "allocine": "255238",
+  "kinopoisk": "1043758",
+  "douban": "27010768",
+  "trakt": "movies/parasite-2019",
+  "tmdb": "496243",
+  "boxofficemojo": "parasite2019",
+  "allmovie": "v716252",
+  "ofdb": "325087",
+  "plwiki": "https://pl.wikipedia.org/wiki/Parasite",
+  "enwiki": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+  "budget": "13200000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 2,
+  "oscar_noms": 2,
+  "oscar_list": [
+   "Oscar dla najlepszego filmu międzynarodowego",
+   "Oscar za najlepszy scenariusz oryginalny"
+  ],
+  "locations": [
+   "Jeonju",
+   "Goyang",
+   "Seul"
+  ]
+ },
+ "tt6723592": {
+  "qid": "Q63985561",
+  "filmweb": "831653",
+  "letterboxd": "tenet",
+  "rt": "m/tenet",
+  "metacritic": "movie/tenet",
+  "mubi": "231738",
+  "filmaffinity": "257249",
+  "allocine": "251315",
+  "kinopoisk": "1236063",
+  "douban": "30444960",
+  "trakt": "movies/tenet-2020",
+  "tmdb": "577922",
+  "boxofficemojo": "wbevent2019b",
+  "allmovie": "v718407",
+  "ofdb": "342647",
+  "plwiki": "https://pl.wikipedia.org/wiki/Tenet",
+  "enwiki": "https://en.wikipedia.org/wiki/Tenet",
+  "budget": "200000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Amalfi",
+   "Tallinn",
+   "Mumbaj",
+   "Londyn"
+  ]
+ },
+ "tt6710474": {
+  "qid": "Q83808444",
+  "filmweb": "853675",
+  "letterboxd": "everything-everywhere-all-at-once",
+  "rt": "m/everything_everywhere_all_at_once",
+  "metacritic": "movie/everything-everywhere-all-at-once",
+  "mubi": "216139",
+  "filmaffinity": "506901",
+  "allocine": "270743",
+  "kinopoisk": "1322324",
+  "douban": "30314848",
+  "trakt": "movies/everything-everywhere-all-at-once-2022",
+  "tmdb": "545611",
+  "allmovie": "v730099",
+  "ofdb": "358780",
+  "plwiki": "https://pl.wikipedia.org/wiki/Wszystko_wsz%C4%99dzie_naraz",
+  "enwiki": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once",
+  "budget": "25000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 1,
+  "oscar_noms": 0,
+  "oscar_list": [
+   "Oscar za najlepszy scenariusz oryginalny"
+  ]
  },
  "tt7405458": {
   "qid": "Q111608782",
@@ -9062,6 +9401,34 @@
    "Mężczyzna imieniem Ove"
   ]
  },
+ "tt5040012": {
+  "qid": "Q116361132",
+  "filmweb": "10011311",
+  "letterboxd": "nosferatu-2024",
+  "rt": "m/nosferatu_2024",
+  "metacritic": "movie/nosferatu-2024",
+  "mubi": "391740",
+  "filmaffinity": "779702",
+  "allocine": "239839",
+  "kinopoisk": "1048253",
+  "douban": "26596871",
+  "tmdb": "426063",
+  "allmovie": "am147127",
+  "ofdb": "383407",
+  "enwiki": "https://en.wikipedia.org/wiki/Nosferatu_(2024_film)",
+  "budget": "50000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Pernštejn",
+   "Praga"
+  ],
+  "based_on": [
+   "Drakula",
+   "Nosferatu - symfonia grozy"
+  ]
+ },
  "tt7526136": {
   "qid": "Q131900904",
   "filmweb": "10100526",
@@ -9084,6 +9451,121 @@
   "oscar_noms": 0,
   "locations": [
    "Queenstown"
+  ]
+ },
+ "tt45368240": {
+  "qid": "Q141336617",
+  "filmweb": "10133825",
+  "letterboxd": "you-can-see-everything",
+  "rt": "m/you_can_see_everything",
+  "metacritic": "movie/you-can-see-everything",
+  "mubi": "481632",
+  "filmaffinity": "757838",
+  "allocine": "1000051707",
+  "kinopoisk": "14001130",
+  "douban": "38643086",
+  "trakt": "movies/you-can-see-everything-2026",
+  "tmdb": "1765072",
+  "plwiki": "https://pl.wikipedia.org/wiki/Zobaczysz_wszystko",
+  "enwiki": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
+  "budget": "7000000",
+  "budgetUnit": "dolar amerykański",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt4299972": {
+  "qid": "Q19602027",
+  "filmweb": "737090",
+  "letterboxd": "the-jinx-the-life-and-deaths-of-robert-durst",
+  "rt": "tv/the_jinx_the_life_and_deaths_of_robert_durst",
+  "metacritic": "tv/the-jinx-the-life-and-deaths-of-robert-durst",
+  "kinopoisk": "870265",
+  "trakt": "shows/the-jinx-the-life-and-deaths-of-robert-durst",
+  "tmdb_tv": "61929",
+  "ofdb": "275871",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Jinx_(TV_series)",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt5536736": {
+  "qid": "Q23755497",
+  "letterboxd": "the-meyerowitz-stories-new-and-selected",
+  "rt": "m/the_meyerowitz_stories",
+  "metacritic": "movie/the-meyerowitz-stories-new-and-selected",
+  "filmaffinity": "337651",
+  "allocine": "245697",
+  "kinopoisk": "968307",
+  "douban": "26743601",
+  "trakt": "movies/the-meyerowitz-stories-new-and-selected-2017",
+  "tmdb": "396398",
+  "allmovie": "v663668",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Meyerowitz_Stories",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt5715874": {
+  "qid": "Q27492140",
+  "filmweb": "776169",
+  "letterboxd": "the-killing-of-a-sacred-deer",
+  "rt": "m/the_killing_of_a_sacred_deer",
+  "metacritic": "movie/the-killing-of-a-sacred-deer",
+  "mubi": "155443",
+  "filmaffinity": "839710",
+  "allocine": "245011",
+  "kinopoisk": "984309",
+  "douban": "26724989",
+  "trakt": "movies/the-killing-of-a-sacred-deer-2017",
+  "tmdb": "399057",
+  "boxofficemojo": "killingofasacreddeer",
+  "allmovie": "v683463",
+  "ofdb": "298041",
+  "plwiki": "https://pl.wikipedia.org/wiki/Zabicie_%C5%9Bwi%C4%99tego_jelenia",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Killing_of_a_Sacred_Deer",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt5104604": {
+  "qid": "Q28065409",
+  "filmweb": "756278",
+  "letterboxd": "isle-of-dogs-2018",
+  "rt": "m/isle_of_dogs_2018",
+  "metacritic": "movie/isle-of-dogs",
+  "mubi": "156335",
+  "filmaffinity": "763335",
+  "allocine": "241680",
+  "kinopoisk": "939785",
+  "douban": "26640371",
+  "trakt": "movies/isle-of-dogs-2018",
+  "tmdb": "399174",
+  "boxofficemojo": "isleofdogs",
+  "allmovie": "v667229",
+  "ofdb": "308604",
+  "plwiki": "https://pl.wikipedia.org/wiki/Wyspa_ps%C3%B3w",
+  "enwiki": "https://en.wikipedia.org/wiki/Isle_of_Dogs_(film)",
+  "oscars": 0,
+  "oscar_noms": 1
+ },
+ "tt4857264": {
+  "qid": "Q28114432",
+  "filmweb": "754287",
+  "letterboxd": "the-invisible-guest",
+  "rt": "m/the_invisible_guest",
+  "filmaffinity": "994025",
+  "allocine": "241486",
+  "kinopoisk": "959365",
+  "douban": "26580232",
+  "trakt": "movies/the-invisible-guest-2017",
+  "tmdb": "411088",
+  "allmovie": "v673765",
+  "ofdb": "294203",
+  "plwiki": "https://pl.wikipedia.org/wiki/Niewidzialny_go%C5%9B%C4%87",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Invisible_Guest",
+  "oscars": 0,
+  "oscar_noms": 0,
+  "locations": [
+   "Bizkaia",
+   "Terrassa",
+   "Barcelona"
   ]
  },
  "tt7014006": {
@@ -9126,6 +9608,24 @@
   "oscars": 0,
   "oscar_noms": 0
  },
+ "tt5431890": {
+  "qid": "Q50825136",
+  "letterboxd": "official-secrets",
+  "rt": "m/official_secrets",
+  "metacritic": "movie/official-secrets",
+  "mubi": "156184",
+  "filmaffinity": "625997",
+  "allocine": "244743",
+  "kinopoisk": "958464",
+  "douban": "26718799",
+  "trakt": "movies/official-secrets-2019",
+  "tmdb": "393624",
+  "allmovie": "v651637",
+  "ofdb": "319088",
+  "enwiki": "https://en.wikipedia.org/wiki/Official_Secrets",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
  "tt8772262": {
   "qid": "Q55907451",
   "filmweb": "817414",
@@ -9162,6 +9662,20 @@
   "allmovie": "v718840",
   "ofdb": "330964",
   "enwiki": "https://en.wikipedia.org/wiki/Waves_(2019_film)",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt8134186": {
+  "qid": "Q56276177",
+  "filmweb": "829258",
+  "rt": "tv/devs",
+  "metacritic": "tv/devs",
+  "filmaffinity": "120510",
+  "kinopoisk": "1137249",
+  "douban": "30169926",
+  "trakt": "shows/devs",
+  "tmdb_tv": "81349",
+  "enwiki": "https://en.wikipedia.org/wiki/Devs_(TV_series)",
   "oscars": 0,
   "oscar_noms": 0
  },
@@ -9202,8 +9716,8 @@
   "oscars": 0,
   "oscar_noms": 0,
   "locations": [
-   "Wyspy Kanaryjskie",
-   "L'Ametlla del Vallès"
+   "L'Ametlla del Vallès",
+   "Wyspy Kanaryjskie"
   ]
  },
  "tt8637428": {
@@ -9261,6 +9775,22 @@
   "allmovie": "am209237",
   "ofdb": "354938",
   "enwiki": "https://en.wikipedia.org/wiki/Nightmare_Alley_(2021_film)",
+  "oscars": 0,
+  "oscar_noms": 0
+ },
+ "tt9735318": {
+  "qid": "Q88532913",
+  "filmweb": "10014474",
+  "letterboxd": "the-beatles-get-back",
+  "rt": "tv/the_beatles_get_back",
+  "metacritic": "tv/the-beatles-get-back",
+  "allocine": "281807",
+  "kinopoisk": "1355015",
+  "douban": "30466797",
+  "trakt": "shows/the-beatles-get-back",
+  "tmdb_tv": "128876",
+  "plwiki": "https://pl.wikipedia.org/wiki/The_Beatles:_Get_Back",
+  "enwiki": "https://en.wikipedia.org/wiki/The_Beatles:_Get_Back",
   "oscars": 0,
   "oscar_noms": 0
  }

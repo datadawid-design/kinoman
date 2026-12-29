@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29T21:22:06.902303+00:00",
+ "generated": "2026-12-29T21:27:10.604116+00:00",
  "channels": 70,
- "broadcasts_scanned": 22141,
+ "broadcasts_scanned": 22139,
  "window_to": "2027-01-13",
  "airings": [
   {
@@ -166,16 +166,6 @@
   },
   {
    "date": "2026-12-31",
-   "time": "18:20",
-   "channel": "Cinemax 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2026-12-31#prog28989814",
-   "title": "Green Book",
-   "genre": "dramat obyczajowy, USA 2018",
-   "cat": "fil",
-   "id": "tm404187"
-  },
-  {
-   "date": "2026-12-31",
    "time": "20:00",
    "channel": "FILMBOX+ Action",
    "url": "https://www.teleman.pl/program-tv/stacje/Filmbox-Action?date=2026-12-31#prog28990436",
@@ -256,6 +246,16 @@
   },
   {
    "date": "2027-01-01",
+   "time": "03:55",
+   "channel": "HBO 3",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO3?date=2026-12-31#prog28990720",
+   "title": "Miasto złodziei",
+   "genre": "dramat kryminalny, USA 2010",
+   "cat": "fil",
+   "id": "tm101190"
+  },
+  {
+   "date": "2027-01-01",
    "time": "14:25",
    "channel": "Cinemax",
    "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-01#prog28994315",
@@ -293,16 +293,6 @@
    "genre": "dramat sensacyjny, USA 1994",
    "cat": "fil",
    "id": "tm112130"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "20:00",
-   "channel": "Warner TV",
-   "url": "https://www.teleman.pl/program-tv/stacje/Warner-TV?date=2027-01-01#prog28997340",
-   "title": "Parszywe dranie",
-   "genre": "komedia, USA 1988",
-   "cat": "fil",
-   "id": "tm49292"
   },
   {
    "date": "2027-01-01",
@@ -376,16 +366,6 @@
   },
   {
    "date": "2027-01-02",
-   "time": "00:05",
-   "channel": "CANAL+ Premium",
-   "url": "https://www.teleman.pl/program-tv/stacje/CanalPlus?date=2027-01-01#prog28993917",
-   "title": "Stroiciel sejfów",
-   "genre": "thriller, Kanada/USA 2025",
-   "cat": "fil",
-   "id": "tm1663575"
-  },
-  {
-   "date": "2027-01-02",
    "time": "00:25",
    "channel": "Cinemax",
    "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-01#prog28994320",
@@ -393,26 +373,6 @@
    "genre": "thriller, USA 1995",
    "cat": "fil",
    "id": "tm15897"
-  },
-  {
-   "date": "2027-01-02",
-   "time": "00:35",
-   "channel": "Polsat Film 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/Polsat-Film-2?date=2027-01-01#prog28995895",
-   "title": "Kurier Francuski z Liberty, Kansas Evening Sun",
-   "genre": "komediodramat, Niemcy/USA 2021",
-   "cat": "fil",
-   "id": "tm429301"
-  },
-  {
-   "date": "2027-01-02",
-   "time": "01:05",
-   "channel": "CANAL+ 1",
-   "url": "https://www.teleman.pl/program-tv/stacje/CanalPlus-1?date=2027-01-01#prog28993701",
-   "title": "Stroiciel sejfów",
-   "genre": "thriller, Kanada/USA 2025",
-   "cat": "fil",
-   "id": "tm1663575"
   },
   {
    "date": "2027-01-02",
@@ -656,16 +616,6 @@
   },
   {
    "date": "2027-01-03",
-   "time": "22:00",
-   "channel": "Polsat Film 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/Polsat-Film-2?date=2027-01-03#prog29004056",
-   "title": "Kurier Francuski z Liberty, Kansas Evening Sun",
-   "genre": "komediodramat, Niemcy/USA 2021",
-   "cat": "fil",
-   "id": "tm429301"
-  },
-  {
-   "date": "2027-01-03",
    "time": "22:35",
    "channel": "Cinemax 2",
    "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2027-01-03#prog29002436",
@@ -826,16 +776,6 @@
   },
   {
    "date": "2027-01-05",
-   "time": "00:50",
-   "channel": "Warner TV",
-   "url": "https://www.teleman.pl/program-tv/stacje/Warner-TV?date=2027-01-04#prog29010397",
-   "title": "Parszywe dranie",
-   "genre": "komedia, USA 1988",
-   "cat": "fil",
-   "id": "tm49292"
-  },
-  {
-   "date": "2027-01-05",
    "time": "07:30",
    "channel": "HBO 2",
    "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-05#prog29012645",
@@ -907,16 +847,6 @@
   {
    "date": "2027-01-06",
    "time": "17:20",
-   "channel": "HBO 3",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO3?date=2027-01-06#prog29018153",
-   "title": "Źródło",
-   "genre": "dramat psychologiczny, Kanada/USA 2006",
-   "cat": "fil",
-   "id": "tm30245"
-  },
-  {
-   "date": "2027-01-06",
-   "time": "17:20",
    "channel": "TVN Fabuła",
    "url": "https://www.teleman.pl/program-tv/stacje/TVN-Fabula?date=2027-01-06#prog29019774",
    "title": "Top Gun: Maverick",
@@ -956,6 +886,16 @@
   },
   {
    "date": "2027-01-07",
+   "time": "00:40",
+   "channel": "TVN Fabuła",
+   "url": "https://www.teleman.pl/program-tv/stacje/TVN-Fabula?date=2027-01-06#prog29019777",
+   "title": "Miasto złodziei",
+   "genre": "dramat kryminalny, USA 2010",
+   "cat": "fil",
+   "id": "tm101190"
+  },
+  {
+   "date": "2027-01-07",
    "time": "13:55",
    "channel": "HBO 2",
    "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-07#prog29022300",
@@ -966,6 +906,16 @@
   },
   {
    "date": "2027-01-07",
+   "time": "20:00",
+   "channel": "Paramount Network",
+   "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2027-01-07#prog29022855",
+   "title": "Sully",
+   "genre": "dramat obyczajowy, USA 2016",
+   "cat": "fil",
+   "id": "tm228812"
+  },
+  {
+   "date": "2027-01-07",
    "time": "22:05",
    "channel": "Stopklatka",
    "url": "https://www.teleman.pl/program-tv/stacje/Stopklatka-TV?date=2027-01-07#prog29023620",
@@ -973,16 +923,6 @@
    "genre": "dramat psychologiczny, USA 1997",
    "cat": "fil",
    "id": "tm191716"
-  },
-  {
-   "date": "2027-01-07",
-   "time": "22:15",
-   "channel": "Warner TV",
-   "url": "https://www.teleman.pl/program-tv/stacje/Warner-TV?date=2027-01-07#prog29024765",
-   "title": "Parszywe dranie",
-   "genre": "komedia, USA 1988",
-   "cat": "fil",
-   "id": "tm49292"
   },
   {
    "date": "2027-01-08",
@@ -1066,16 +1006,6 @@
   },
   {
    "date": "2027-01-09",
-   "time": "06:00",
-   "channel": "Cinemax",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-09#prog29030062",
-   "title": "Green Book",
-   "genre": "dramat obyczajowy, USA 2018",
-   "cat": "fil",
-   "id": "tm404187"
-  },
-  {
-   "date": "2027-01-09",
    "time": "11:40",
    "channel": "HBO 2",
    "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-09#prog29030875",
@@ -1116,13 +1046,13 @@
   },
   {
    "date": "2027-01-09",
-   "time": "17:55",
-   "channel": "Cinemax",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-09#prog29030068",
-   "title": "Green Book",
-   "genre": "dramat obyczajowy, USA 2018",
+   "time": "19:05",
+   "channel": "HBO 3",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO3?date=2027-01-09#prog29030895",
+   "title": "Gran Torino",
+   "genre": "dramat sensacyjny, Niemcy/USA 2008",
    "cat": "fil",
-   "id": "tm404187"
+   "id": "tm48591"
   },
   {
    "date": "2027-01-09",
@@ -1156,16 +1086,6 @@
   },
   {
    "date": "2027-01-09",
-   "time": "22:10",
-   "channel": "TV Puls 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/Puls-2?date=2027-01-09#prog29031971",
-   "title": "Atlas chmur",
-   "genre": "dramat SF, Hongkong/Niemcy/Singapur/USA 2012",
-   "cat": "fil",
-   "id": "tm63108"
-  },
-  {
-   "date": "2027-01-09",
    "time": "22:25",
    "channel": "Paramount Network",
    "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2027-01-09#prog29031400",
@@ -1186,6 +1106,16 @@
   },
   {
    "date": "2027-01-10",
+   "time": "04:05",
+   "channel": "HBO 3",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO3?date=2027-01-09#prog29030902",
+   "title": "Gran Torino",
+   "genre": "dramat sensacyjny, Niemcy/USA 2008",
+   "cat": "fil",
+   "id": "tm48591"
+  },
+  {
+   "date": "2027-01-10",
    "time": "10:50",
    "channel": "CANAL+ Premium",
    "url": "https://www.teleman.pl/program-tv/stacje/CanalPlus?date=2027-01-10#prog29033797",
@@ -1203,6 +1133,16 @@
    "genre": "dramat biograficzny, Francja/USA 2025",
    "cat": "fil",
    "id": "tm1617587"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "15:30",
+   "channel": "Paramount Network",
+   "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2027-01-10#prog29035537",
+   "title": "Sully",
+   "genre": "dramat obyczajowy, USA 2016",
+   "cat": "fil",
+   "id": "tm228812"
   },
   {
    "date": "2027-01-10",
@@ -1383,16 +1323,6 @@
    "genre": "horror, Wielka Brytania/USA 2025",
    "cat": "fil",
    "id": "tm1444647"
-  },
-  {
-   "date": "2027-01-12",
-   "time": "22:25",
-   "channel": "HBO 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-12#prog28980927",
-   "title": "Red Rocket",
-   "genre": "komediodramat, USA 2021",
-   "cat": "fil",
-   "id": "tm1048000"
   },
   {
    "date": "2027-01-12",

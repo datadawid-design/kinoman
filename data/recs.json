@@ -560,28 +560,6 @@
   "multi": 2
  },
  {
-  "imdb": "tt1937149",
-  "jw": "tm66872",
-  "score": 7.0,
-  "dir": [
-   "Contratiempo. Niewidzialny gość"
-  ],
-  "sim": [
-   "Contratiempo. Niewidzialny gość",
-   "Lobster",
-   "Pogorzelisko",
-   "Przeznaczenie",
-   "Zniknięcie"
-  ],
-  "dir_ids": [
-   "nm1079062"
-  ],
-  "imdb_rating": 7.5,
-  "imdb_votes": 82444,
-  "final": 8.874847716386974,
-  "multi": 2
- },
- {
   "imdb": "tt0066921",
   "jw": "tm11500",
   "score": 6.0,
@@ -840,23 +818,44 @@
   "multi": 2
  },
  {
-  "imdb": "tt0310775",
-  "jw": "tm110716",
+  "imdb": "tt5776858",
+  "jw": "tm315174",
   "score": 6.0,
   "dir": [
-   "Bez wyjścia",
-   "Oldboy"
+   "Aż poleje się krew",
+   "Mistrz"
   ],
   "sim": [
-   "Oldboy",
-   "Zagadka Zbrodni"
+   "Aż poleje się krew",
+   "Mistrz"
   ],
   "dir_ids": [
-   "nm0661791"
+   "nm0000759"
+  ],
+  "imdb_rating": 7.4,
+  "imdb_votes": 166134,
+  "final": 7.886137556504809,
+  "multi": 2
+ },
+ {
+  "imdb": "tt1937149",
+  "jw": "tm66872",
+  "score": 6.0,
+  "dir": [
+   "Contratiempo. Niewidzialny gość"
+  ],
+  "sim": [
+   "Contratiempo. Niewidzialny gość",
+   "Lobster",
+   "Pogorzelisko",
+   "Zniknięcie"
+  ],
+  "dir_ids": [
+   "nm1079062"
   ],
   "imdb_rating": 7.5,
-  "imdb_votes": 83625,
-  "final": 7.876700839232765,
+  "imdb_votes": 82444,
+  "final": 7.874847716386975,
   "multi": 2
  },
  {
@@ -877,26 +876,6 @@
   "imdb_rating": 8.2,
   "imdb_votes": 1847930,
   "final": 7.840005654807187,
-  "multi": 2
- },
- {
-  "imdb": "tt0272338",
-  "jw": "tm112231",
-  "score": 6.0,
-  "dir": [
-   "Aż poleje się krew",
-   "Mistrz"
-  ],
-  "sim": [
-   "Aż poleje się krew",
-   "Mistrz"
-  ],
-  "dir_ids": [
-   "nm0000759"
-  ],
-  "imdb_rating": 7.3,
-  "imdb_votes": 201461,
-  "final": 7.8312572956035105,
   "multi": 2
  },
  {
@@ -977,6 +956,25 @@
   "imdb_votes": 641684,
   "final": 7.702196363167281,
   "multi": 1
+ },
+ {
+  "imdb": "tt0118715",
+  "jw": "tm60593",
+  "score": 5.0,
+  "dir": [
+   "Tajne przez poufne"
+  ],
+  "sim": [
+   "Tajne przez poufne"
+  ],
+  "dir_ids": [
+   "nm0001053",
+   "nm0001054"
+  ],
+  "imdb_rating": 8.1,
+  "imdb_votes": 930704,
+  "final": 7.670643474131157,
+  "multi": 2
  },
  {
   "imdb": "tt11138512",
@@ -1152,6 +1150,25 @@
   "multi": 2
  },
  {
+  "imdb": "tt1403865",
+  "jw": "tm90190",
+  "score": 5.0,
+  "dir": [
+   "Tajne przez poufne"
+  ],
+  "sim": [
+   "Tajne przez poufne"
+  ],
+  "dir_ids": [
+   "nm0001053",
+   "nm0001054"
+  ],
+  "imdb_rating": 7.6,
+  "imdb_votes": 381596,
+  "final": 7.1544811440965415,
+  "multi": 2
+ },
+ {
   "imdb": "tt1149362",
   "jw": "tm147643",
   "score": 5.0,
@@ -1191,6 +1208,25 @@
   "multi": 2
  },
  {
+  "imdb": "tt0260991",
+  "jw": "tm20886",
+  "score": 5.0,
+  "dir": [
+   "Bez wyjścia",
+   "Oldboy"
+  ],
+  "sim": [
+   "Oldboy"
+  ],
+  "dir_ids": [
+   "nm0661791"
+  ],
+  "imdb_rating": 7.7,
+  "imdb_votes": 40172,
+  "final": 6.941177036206146,
+  "multi": 2
+ },
+ {
   "imdb": "tt12300742",
   "jw": "tm1504418",
   "score": 5.0,
@@ -1208,44 +1244,6 @@
   "imdb_rating": 7.4,
   "imdb_votes": 240744,
   "final": 6.934466641636963,
-  "multi": 2
- },
- {
-  "imdb": "tt0243133",
-  "jw": "tm44065",
-  "score": 5.0,
-  "dir": [
-   "Tajne przez poufne"
-  ],
-  "sim": [
-   "Tajne przez poufne"
-  ],
-  "dir_ids": [
-   "nm0001053",
-   "nm0001054"
-  ],
-  "imdb_rating": 7.5,
-  "imdb_votes": 121932,
-  "final": 6.925835309223576,
-  "multi": 2
- },
- {
-  "imdb": "tt0086979",
-  "jw": "tm167341",
-  "score": 5.0,
-  "dir": [
-   "Tajne przez poufne"
-  ],
-  "sim": [
-   "Tajne przez poufne"
-  ],
-  "dir_ids": [
-   "nm0001053",
-   "nm0001054"
-  ],
-  "imdb_rating": 7.5,
-  "imdb_votes": 116265,
-  "final": 6.919634698783384,
   "multi": 2
  },
  {
@@ -1287,26 +1285,6 @@
   "multi": 2
  },
  {
-  "imdb": "tt11127680",
-  "jw": "tm869204",
-  "score": 5.0,
-  "dir": [],
-  "sim": [
-   "Blue Valentine",
-   "Magia uczuć",
-   "Mr. Nobody",
-   "Pogorzelisko",
-   "Przeznaczenie"
-  ],
-  "dir_ids": [
-   "nm0053028"
-  ],
-  "imdb_rating": 7.5,
-  "imdb_votes": 59684,
-  "final": 6.832757376509527,
-  "multi": 1
- },
- {
   "imdb": "tt2347569",
   "jw": "tm35535",
   "score": 5.0,
@@ -1326,24 +1304,22 @@
   "multi": 2
  },
  {
-  "imdb": "tt6908274",
-  "jw": "tm433381",
-  "score": 5.0,
-  "dir": [
-   "Contratiempo. Niewidzialny gość"
-  ],
+  "imdb": "tt0111161",
+  "jw": "tm119206",
+  "score": 3.0,
+  "dir": [],
   "sim": [
-   "Contratiempo. Niewidzialny gość",
-   "Pogorzelisko",
-   "Przeznaczenie"
+   "Mroczny Rycerz",
+   "Podejrzani",
+   "Whiplash"
   ],
   "dir_ids": [
-   "nm1079062"
+   "nm0001104"
   ],
-  "imdb_rating": 7.4,
-  "imdb_votes": 74578,
-  "final": 6.78178321973892,
-  "multi": 2
+  "imdb_rating": 9.3,
+  "imdb_votes": 3279842,
+  "final": 6.794755876877447,
+  "multi": 1
  },
  {
   "imdb": "tt0387898",
@@ -1363,25 +1339,6 @@
   "imdb_rating": 7.3,
   "imdb_votes": 91782,
   "final": 6.728827255121234,
-  "multi": 2
- },
- {
-  "imdb": "tt0112641",
-  "jw": "tm16195",
-  "score": 4.0,
-  "dir": [
-   "Wyspa tajemnic"
-  ],
-  "sim": [
-   "Aż poleje się krew",
-   "Wyspa tajemnic"
-  ],
-  "dir_ids": [
-   "nm0000217"
-  ],
-  "imdb_rating": 8.2,
-  "imdb_votes": 634576,
-  "final": 6.7007450928483845,
   "multi": 2
  },
  {
@@ -1516,44 +1473,6 @@
   "multi": 2
  },
  {
-  "imdb": "tt0443706",
-  "jw": "tm76351",
-  "score": 4.0,
-  "dir": [
-   "Podziemny krąg"
-  ],
-  "sim": [
-   "Labirynt",
-   "Podejrzani"
-  ],
-  "dir_ids": [
-   "nm0000399"
-  ],
-  "imdb_rating": 7.7,
-  "imdb_votes": 702840,
-  "final": 6.314056941022676,
-  "multi": 2
- },
- {
-  "imdb": "tt36943034",
-  "jw": "tm1663875",
-  "score": 4.0,
-  "dir": [],
-  "sim": [
-   "I Swear",
-   "Sirât",
-   "Tajny agent",
-   "Wartość sentymentalna"
-  ],
-  "dir_ids": [
-   "nm4141599"
-  ],
-  "imdb_rating": 8.2,
-  "imdb_votes": 23317,
-  "final": 6.2703018018116286,
-  "multi": 1
- },
- {
   "imdb": "tt15799564",
   "jw": "tm1961078",
   "score": 4.0,
@@ -1569,6 +1488,44 @@
   "imdb_votes": 39245,
   "final": 6.2581353000257955,
   "multi": 1
+ },
+ {
+  "imdb": "tt0756683",
+  "jw": "tm77512",
+  "score": 4.0,
+  "dir": [],
+  "sim": [
+   "Piąty wymiar",
+   "Przeznaczenie",
+   "Równoległa rzeczywistość",
+   "Zbrodnie Czasu"
+  ],
+  "dir_ids": [
+   "nm0770942"
+  ],
+  "imdb_rating": 7.8,
+  "imdb_votes": 224062,
+  "final": 6.245110462462968,
+  "multi": 1
+ },
+ {
+  "imdb": "tt0824747",
+  "jw": "tm62219",
+  "score": 4.0,
+  "dir": [
+   "Rzeka tajemnic"
+  ],
+  "sim": [
+   "Kształt wody",
+   "Rzeka tajemnic"
+  ],
+  "dir_ids": [
+   "nm0000142"
+  ],
+  "imdb_rating": 7.7,
+  "imdb_votes": 277997,
+  "final": 6.193212032778507,
+  "multi": 2
  },
  {
   "imdb": "tt14905854",
@@ -1664,25 +1621,6 @@
   "multi": 2
  },
  {
-  "imdb": "tt1542344",
-  "jw": "tm102558",
-  "score": 4.0,
-  "dir": [
-   "28 lat później"
-  ],
-  "sim": [
-   "Avatar. Wersja specjalna",
-   "Kształt wody"
-  ],
-  "dir_ids": [
-   "nm0000965"
-  ],
-  "imdb_rating": 7.5,
-  "imdb_votes": 430959,
-  "final": 6.090330786439819,
-  "multi": 2
- },
- {
   "imdb": "tt0125659",
   "jw": "tm192981",
   "score": 4.0,
@@ -1716,25 +1654,6 @@
   "imdb_rating": 8.9,
   "imdb_votes": 53818,
   "final": 5.939278266305339,
-  "multi": 1
- },
- {
-  "imdb": "tt29768334",
-  "jw": "tm1573558",
-  "score": 4.0,
-  "dir": [],
-  "sim": [
-   "Czy mnie słychać?",
-   "Fenicki układ",
-   "Historia małżeńska",
-   "Poprzednie życie"
-  ],
-  "dir_ids": [
-   "nm3286079"
-  ],
-  "imdb_rating": 7.5,
-  "imdb_votes": 121630,
-  "final": 5.925512212022658,
   "multi": 1
  },
  {
@@ -1793,22 +1712,23 @@
   "multi": 1
  },
  {
-  "imdb": "tt0180093",
-  "jw": "tm19246",
-  "score": 3.0,
-  "dir": [
-   "Złodziej z przypadku"
-  ],
+  "imdb": "tt11127680",
+  "jw": "tm869204",
+  "score": 4.0,
+  "dir": [],
   "sim": [
-   "Podejrzani"
+   "Blue Valentine",
+   "Magia uczuć",
+   "Mr. Nobody",
+   "Pogorzelisko"
   ],
   "dir_ids": [
-   "nm0004716"
+   "nm0053028"
   ],
-  "imdb_rating": 8.3,
-  "imdb_votes": 993465,
-  "final": 5.839145771426317,
-  "multi": 2
+  "imdb_rating": 7.5,
+  "imdb_votes": 59684,
+  "final": 5.832757376509527,
+  "multi": 1
  },
  {
   "imdb": "tt0074084",
@@ -1848,23 +1768,6 @@
   "multi": 1
  },
  {
-  "imdb": "tt0111161",
-  "jw": "tm119206",
-  "score": 2.0,
-  "dir": [],
-  "sim": [
-   "Mroczny Rycerz",
-   "Whiplash"
-  ],
-  "dir_ids": [
-   "nm0001104"
-  ],
-  "imdb_rating": 9.3,
-  "imdb_votes": 3279842,
-  "final": 5.794755876877447,
-  "multi": 1
- },
- {
   "imdb": "tt0167404",
   "jw": "tm55542",
   "score": 3.0,
@@ -1881,6 +1784,44 @@
   "imdb_votes": 1185363,
   "final": 5.782155410105263,
   "multi": 1
+ },
+ {
+  "imdb": "tt6908274",
+  "jw": "tm433381",
+  "score": 4.0,
+  "dir": [
+   "Contratiempo. Niewidzialny gość"
+  ],
+  "sim": [
+   "Contratiempo. Niewidzialny gość",
+   "Pogorzelisko"
+  ],
+  "dir_ids": [
+   "nm1079062"
+  ],
+  "imdb_rating": 7.4,
+  "imdb_votes": 74578,
+  "final": 5.78178321973892,
+  "multi": 2
+ },
+ {
+  "imdb": "tt11563598",
+  "jw": "tm1508945",
+  "score": 4.0,
+  "dir": [
+   "Tożsamość"
+  ],
+  "sim": [
+   "28 lat później",
+   "Testament Ann Lee"
+  ],
+  "dir_ids": [
+   "nm0003506"
+  ],
+  "imdb_rating": 7.3,
+  "imdb_votes": 125388,
+  "final": 5.769476792567657,
+  "multi": 2
  },
  {
   "imdb": "tt0105665",
@@ -1953,22 +1894,23 @@
   "multi": 2
  },
  {
-  "imdb": "tt0457430",
-  "jw": "tm30521",
-  "score": 3.0,
-  "dir": [
-   "Kształt wody"
-  ],
+  "imdb": "tt12908150",
+  "jw": "tm1501899",
+  "score": 4.0,
+  "dir": [],
   "sim": [
-   "Kształt wody"
+   "Bracia ze stali",
+   "I Swear",
+   "Przeznaczenie",
+   "Wielki Marty"
   ],
   "dir_ids": [
-   "nm0868219"
+   "nm1093039"
   ],
-  "imdb_rating": 8.2,
-  "imdb_votes": 759522,
-  "final": 5.72416210739258,
-  "multi": 2
+  "imdb_rating": 7.3,
+  "imdb_votes": 83419,
+  "final": 5.716379493807757,
+  "multi": 1
  },
  {
   "imdb": "tt36491653",
@@ -1990,25 +1932,6 @@
   "multi": 1
  },
  {
-  "imdb": "tt0414993",
-  "jw": "tm30245",
-  "score": 4.0,
-  "dir": [
-   "Złodziej z przypadku"
-  ],
-  "sim": [
-   "Przeznaczenie",
-   "Zostań"
-  ],
-  "dir_ids": [
-   "nm0004716"
-  ],
-  "imdb_rating": 7.1,
-  "imdb_votes": 260824,
-  "final": 5.704904265291285,
-  "multi": 2
- },
- {
   "imdb": "tt2267998",
   "jw": "tm157735",
   "score": 3.0,
@@ -2024,6 +1947,24 @@
   "imdb_rating": 8.1,
   "imdb_votes": 1201345,
   "final": 5.70390032355643,
+  "multi": 2
+ },
+ {
+  "imdb": "tt0112641",
+  "jw": "tm16195",
+  "score": 3.0,
+  "dir": [
+   "Wyspa tajemnic"
+  ],
+  "sim": [
+   "Wyspa tajemnic"
+  ],
+  "dir_ids": [
+   "nm0000217"
+  ],
+  "imdb_rating": 8.2,
+  "imdb_votes": 634576,
+  "final": 5.7007450928483845,
   "multi": 2
  },
  {
@@ -2045,8 +1986,8 @@
   "multi": 2
  },
  {
-  "imdb": "tt0405159",
-  "jw": "tm84441",
+  "imdb": "tt1205489",
+  "jw": "tm48591",
   "score": 3.0,
   "dir": [
    "Rzeka tajemnic"
@@ -2058,26 +1999,8 @@
    "nm0000142"
   ],
   "imdb_rating": 8.1,
-  "imdb_votes": 780655,
-  "final": 5.647737743697347,
-  "multi": 2
- },
- {
-  "imdb": "tt0117951",
-  "jw": "tm113248",
-  "score": 3.0,
-  "dir": [
-   "28 lat później"
-  ],
-  "sim": [
-   "Podejrzani"
-  ],
-  "dir_ids": [
-   "nm0000965"
-  ],
-  "imdb_rating": 8.1,
-  "imdb_votes": 780359,
-  "final": 5.647688333057269,
+  "imdb_votes": 877980,
+  "final": 5.663045386894188,
   "multi": 2
  },
  {
@@ -2224,25 +2147,6 @@
   "multi": 2
  },
  {
-  "imdb": "tt2798920",
-  "jw": "tm232800",
-  "score": 4.0,
-  "dir": [],
-  "sim": [
-   "Ex machina",
-   "Kształt wody",
-   "Piąty wymiar",
-   "Zostań"
-  ],
-  "dir_ids": [
-   "nm0307497"
-  ],
-  "imdb_rating": 6.8,
-  "imdb_votes": 402380,
-  "final": 5.521390915889587,
-  "multi": 1
- },
- {
   "imdb": "tt3011894",
   "jw": "tm146788",
   "score": 3.0,
@@ -2331,24 +2235,6 @@
   "imdb_votes": 945587,
   "final": 5.432710447859671,
   "multi": 2
- },
- {
-  "imdb": "tt0319061",
-  "jw": "tm139658",
-  "score": 3.0,
-  "dir": [],
-  "sim": [
-   "Amelia",
-   "Donnie Darko",
-   "Lady Bird"
-  ],
-  "dir_ids": [
-   "nm0000318"
-  ],
-  "imdb_rating": 7.9,
-  "imdb_votes": 482694,
-  "final": 5.4251015701408924,
-  "multi": 1
  },
  {
   "imdb": "tt0780504",
@@ -2440,6 +2326,24 @@
   "multi": 1
  },
  {
+  "imdb": "tt0443706",
+  "jw": "tm76351",
+  "score": 3.0,
+  "dir": [
+   "Podziemny krąg"
+  ],
+  "sim": [
+   "Labirynt"
+  ],
+  "dir_ids": [
+   "nm0000399"
+  ],
+  "imdb_rating": 7.7,
+  "imdb_votes": 702840,
+  "final": 5.314056941022676,
+  "multi": 2
+ },
+ {
   "imdb": "tt4034228",
   "jw": "tm233523",
   "score": 3.0,
@@ -2455,6 +2359,24 @@
   "imdb_rating": 7.8,
   "imdb_votes": 368396,
   "final": 5.3098944718097565,
+  "multi": 1
+ },
+ {
+  "imdb": "tt36943034",
+  "jw": "tm1663875",
+  "score": 3.0,
+  "dir": [],
+  "sim": [
+   "I Swear",
+   "Sirât",
+   "Wartość sentymentalna"
+  ],
+  "dir_ids": [
+   "nm4141599"
+  ],
+  "imdb_rating": 8.2,
+  "imdb_votes": 23317,
+  "final": 5.270301801811629,
   "multi": 1
  },
  {
@@ -2494,22 +2416,22 @@
   "multi": 2
  },
  {
-  "imdb": "tt0756683",
-  "jw": "tm77512",
+  "imdb": "tt5104604",
+  "jw": "tm244151",
   "score": 3.0,
-  "dir": [],
+  "dir": [
+   "Fenicki układ"
+  ],
   "sim": [
-   "Piąty wymiar",
-   "Równoległa rzeczywistość",
-   "Zbrodnie Czasu"
+   "Fenicki układ"
   ],
   "dir_ids": [
-   "nm0770942"
+   "nm0027572"
   ],
   "imdb_rating": 7.8,
-  "imdb_votes": 224062,
-  "final": 5.245110462462968,
-  "multi": 1
+  "imdb_votes": 217265,
+  "final": 5.241096930968679,
+  "multi": 2
  },
  {
   "imdb": "tt0119177",
@@ -2530,24 +2452,6 @@
   "multi": 1
  },
  {
-  "imdb": "tt0498380",
-  "jw": "tm23485",
-  "score": 3.0,
-  "dir": [
-   "Rzeka tajemnic"
-  ],
-  "sim": [
-   "Rzeka tajemnic"
-  ],
-  "dir_ids": [
-   "nm0000142"
-  ],
-  "imdb_rating": 7.8,
-  "imdb_votes": 179390,
-  "final": 5.216139468960474,
-  "multi": 2
- },
- {
   "imdb": "tt1588170",
   "jw": "tm104347",
   "score": 3.0,
@@ -2566,22 +2470,41 @@
   "multi": 1
  },
  {
-  "imdb": "tt0824747",
-  "jw": "tm62219",
+  "imdb": "tt0289879",
+  "jw": "tm85941",
   "score": 3.0,
-  "dir": [
-   "Rzeka tajemnic"
-  ],
+  "dir": [],
   "sim": [
-   "Rzeka tajemnic"
+   "Donnie Darko",
+   "Rzeka tajemnic",
+   "Tożsamość"
   ],
   "dir_ids": [
-   "nm0000142"
+   "nm0107774",
+   "nm0344259"
+  ],
+  "imdb_rating": 7.6,
+  "imdb_votes": 567325,
+  "final": 5.206149576541024,
+  "multi": 1
+ },
+ {
+  "imdb": "tt0117381",
+  "jw": "tm106239",
+  "score": 3.0,
+  "dir": [],
+  "sim": [
+   "Aż poleje się krew",
+   "Podejrzani",
+   "Rozgrywka"
+  ],
+  "dir_ids": [
+   "nm0387706"
   ],
   "imdb_rating": 7.7,
-  "imdb_votes": 277997,
-  "final": 5.193212032778507,
-  "multi": 2
+  "imdb_votes": 303824,
+  "final": 5.204786623144942,
+  "multi": 1
  },
  {
   "imdb": "tt0043338",
@@ -2671,6 +2594,41 @@
   "multi": 1
  },
  {
+  "imdb": "tt0073486",
+  "jw": "tm127410",
+  "score": 2.0,
+  "dir": [],
+  "sim": [
+   "Aż poleje się krew",
+   "Donnie Darko"
+  ],
+  "dir_ids": [
+   "nm0001232"
+  ],
+  "imdb_rating": 8.6,
+  "imdb_votes": 1177693,
+  "final": 5.101309628107549,
+  "multi": 1
+ },
+ {
+  "imdb": "tt1542344",
+  "jw": "tm102558",
+  "score": 3.0,
+  "dir": [
+   "28 lat później"
+  ],
+  "sim": [
+   "Avatar. Wersja specjalna"
+  ],
+  "dir_ids": [
+   "nm0000965"
+  ],
+  "imdb_rating": 7.5,
+  "imdb_votes": 430959,
+  "final": 5.090330786439818,
+  "multi": 2
+ },
+ {
   "imdb": "tt0093389",
   "jw": "tm21058",
   "score": 3.0,
@@ -2729,7 +2687,7 @@
   "dir": [],
   "sim": [
    "Aftersun",
-   "Projekt Floryda",
+   "Lady Bird",
    "Spring Breakers"
   ],
   "dir_ids": [
@@ -2829,6 +2787,24 @@
   "multi": 2
  },
  {
+  "imdb": "tt3263904",
+  "jw": "tm228812",
+  "score": 3.0,
+  "dir": [
+   "Rzeka tajemnic"
+  ],
+  "sim": [
+   "Rzeka tajemnic"
+  ],
+  "dir_ids": [
+   "nm0000142"
+  ],
+  "imdb_rating": 7.4,
+  "imdb_votes": 330138,
+  "final": 4.975608654791207,
+  "multi": 2
+ },
+ {
   "imdb": "tt4555426",
   "jw": "tm244220",
   "score": 3.0,
@@ -2845,6 +2821,24 @@
   "imdb_votes": 248035,
   "final": 4.938353890418468,
   "multi": 2
+ },
+ {
+  "imdb": "tt29768334",
+  "jw": "tm1573558",
+  "score": 3.0,
+  "dir": [],
+  "sim": [
+   "Czy mnie słychać?",
+   "Historia małżeńska",
+   "Poprzednie życie"
+  ],
+  "dir_ids": [
+   "nm3286079"
+  ],
+  "imdb_rating": 7.5,
+  "imdb_votes": 121630,
+  "final": 4.925512212022658,
+  "multi": 1
  },
  {
   "imdb": "tt35538033",
@@ -3021,6 +3015,22 @@
   "multi": 1
  },
  {
+  "imdb": "tt0180093",
+  "jw": "tm19246",
+  "score": 2.0,
+  "dir": [
+   "Złodziej z przypadku"
+  ],
+  "sim": [],
+  "dir_ids": [
+   "nm0004716"
+  ],
+  "imdb_rating": 8.3,
+  "imdb_votes": 993465,
+  "final": 4.839145771426317,
+  "multi": 1
+ },
+ {
   "imdb": "tt14260836",
   "jw": "tm1354880",
   "score": 3.0,
@@ -3057,6 +3067,24 @@
   "multi": 2
  },
  {
+  "imdb": "tt32565993",
+  "jw": "tm1610095",
+  "score": 3.0,
+  "dir": [],
+  "sim": [
+   "Drama",
+   "Obsesja",
+   "Zaproszenie"
+  ],
+  "dir_ids": [
+   "nm0049633"
+  ],
+  "imdb_rating": 7.3,
+  "imdb_votes": 135128,
+  "final": 4.779223604674495,
+  "multi": 1
+ },
+ {
   "imdb": "tt0056058",
   "jw": "tm10087",
   "score": 2.0,
@@ -3071,6 +3099,24 @@
   "imdb_rating": 8.6,
   "imdb_votes": 96591,
   "final": 4.775480998693504,
+  "multi": 1
+ },
+ {
+  "imdb": "tt0488120",
+  "jw": "tm76926",
+  "score": 3.0,
+  "dir": [],
+  "sim": [
+   "Podejrzani",
+   "Rozgrywka",
+   "Tożsamość"
+  ],
+  "dir_ids": [
+   "nm0387706"
+  ],
+  "imdb_rating": 7.2,
+  "imdb_votes": 240791,
+  "final": 4.774492075103748,
   "multi": 1
  },
  {
@@ -3092,24 +3138,6 @@
   "multi": 2
  },
  {
-  "imdb": "tt11563598",
-  "jw": "tm1508945",
-  "score": 3.0,
-  "dir": [
-   "Tożsamość"
-  ],
-  "sim": [
-   "28 lat później"
-  ],
-  "dir_ids": [
-   "nm0003506"
-  ],
-  "imdb_rating": 7.3,
-  "imdb_votes": 125388,
-  "final": 4.769476792567657,
-  "multi": 2
- },
- {
   "imdb": "tt0098327",
   "jw": "tm142427",
   "score": 3.0,
@@ -3125,6 +3153,24 @@
   "imdb_rating": 7.6,
   "imdb_votes": 19675,
   "final": 4.76817442230933,
+  "multi": 2
+ },
+ {
+  "imdb": "tt0362270",
+  "jw": "tm75924",
+  "score": 3.0,
+  "dir": [
+   "Fenicki układ"
+  ],
+  "sim": [
+   "Fenicki układ"
+  ],
+  "dir_ids": [
+   "nm0027572"
+  ],
+  "imdb_rating": 7.2,
+  "imdb_votes": 223398,
+  "final": 4.764723784215544,
   "multi": 2
  },
  {
@@ -3180,55 +3226,19 @@
   "multi": 2
  },
  {
-  "imdb": "tt0087843",
-  "jw": "tm180542",
+  "imdb": "tt0457430",
+  "jw": "tm30521",
   "score": 2.0,
-  "dir": [],
-  "sim": [
-   "Labirynt",
-   "Zagubiona autostrada"
+  "dir": [
+   "Kształt wody"
   ],
+  "sim": [],
   "dir_ids": [
-   "nm0001466"
-  ],
-  "imdb_rating": 8.3,
-  "imdb_votes": 415796,
-  "final": 4.725664092117479,
-  "multi": 1
- },
- {
-  "imdb": "tt6966692",
-  "jw": "tm404187",
-  "score": 2.0,
-  "dir": [],
-  "sim": [
-   "Aż poleje się krew",
-   "Parasite"
-  ],
-  "dir_ids": [
-   "nm0268380"
+   "nm0868219"
   ],
   "imdb_rating": 8.2,
-  "imdb_votes": 717424,
-  "final": 4.716732770313591,
-  "multi": 1
- },
- {
-  "imdb": "tt12908150",
-  "jw": "tm1501899",
-  "score": 3.0,
-  "dir": [],
-  "sim": [
-   "Bracia ze stali",
-   "I Swear",
-   "Wielki Marty"
-  ],
-  "dir_ids": [
-   "nm1093039"
-  ],
-  "imdb_rating": 7.3,
-  "imdb_votes": 83419,
-  "final": 4.716379493807756,
+  "imdb_votes": 759522,
+  "final": 4.72416210739258,
   "multi": 1
  },
  {
@@ -3316,22 +3326,20 @@
   "multi": 1
  },
  {
-  "imdb": "tt8847712",
-  "jw": "tm429301",
-  "score": 3.0,
+  "imdb": "tt0117951",
+  "jw": "tm113248",
+  "score": 2.0,
   "dir": [
-   "Fenicki układ"
+   "28 lat później"
   ],
-  "sim": [
-   "Fenicki układ"
-  ],
+  "sim": [],
   "dir_ids": [
-   "nm0027572"
+   "nm0000965"
   ],
-  "imdb_rating": 7.1,
-  "imdb_votes": 172092,
-  "final": 4.6507282045556595,
-  "multi": 2
+  "imdb_rating": 8.1,
+  "imdb_votes": 780359,
+  "final": 4.647688333057269,
+  "multi": 1
  },
  {
   "imdb": "tt0309987",
@@ -3453,6 +3461,24 @@
   "multi": 1
  },
  {
+  "imdb": "tt21823606",
+  "jw": "tm1419478",
+  "score": 3.0,
+  "dir": [],
+  "sim": [
+   "Fenicki układ",
+   "Poprzednie życie",
+   "Złodziej z przypadku"
+  ],
+  "dir_ids": [
+   "nm0251986"
+  ],
+  "imdb_rating": 7.0,
+  "imdb_votes": 169110,
+  "final": 4.5684507868619555,
+  "multi": 1
+ },
+ {
   "imdb": "tt2359024",
   "jw": "tm147069",
   "score": 3.0,
@@ -3469,24 +3495,6 @@
   "imdb_votes": 88823,
   "final": 4.564557631219107,
   "multi": 2
- },
- {
-  "imdb": "tt33296751",
-  "jw": "tm1663575",
-  "score": 3.0,
-  "dir": [],
-  "sim": [
-   "Drama",
-   "I Swear",
-   "Zaproszenie"
-  ],
-  "dir_ids": [
-   "nm4173215"
-  ],
-  "imdb_rating": 7.2,
-  "imdb_votes": 47633,
-  "final": 4.5633723804733135,
-  "multi": 1
  },
  {
   "imdb": "tt0758758",
@@ -3555,6 +3563,24 @@
   "imdb_votes": 18776,
   "final": 4.52208092297716,
   "multi": 2
+ },
+ {
+  "imdb": "tt2798920",
+  "jw": "tm232800",
+  "score": 3.0,
+  "dir": [],
+  "sim": [
+   "Ex machina",
+   "Piąty wymiar",
+   "Zostań"
+  ],
+  "dir_ids": [
+   "nm0307497"
+  ],
+  "imdb_rating": 6.8,
+  "imdb_votes": 402380,
+  "final": 4.521390915889587,
+  "multi": 1
  },
  {
   "imdb": "tt0080610",
@@ -3711,6 +3737,23 @@
   "multi": 2
  },
  {
+  "imdb": "tt0319061",
+  "jw": "tm139658",
+  "score": 2.0,
+  "dir": [],
+  "sim": [
+   "Amelia",
+   "Donnie Darko"
+  ],
+  "dir_ids": [
+   "nm0000318"
+  ],
+  "imdb_rating": 7.9,
+  "imdb_votes": 482694,
+  "final": 4.4251015701408924,
+  "multi": 1
+ },
+ {
   "imdb": "tt1285016",
   "jw": "tm86803",
   "score": 2.0,
@@ -3761,19 +3804,19 @@
   "multi": 1
  },
  {
-  "imdb": "tt0432283",
-  "jw": "tm151348",
+  "imdb": "tt1125849",
+  "jw": "tm34805",
   "score": 2.0,
   "dir": [
-   "Fenicki układ"
+   "Złodziej z przypadku"
   ],
   "sim": [],
   "dir_ids": [
-   "nm0027572"
+   "nm0004716"
   ],
   "imdb_rating": 7.9,
-  "imdb_votes": 315467,
-  "final": 4.369686180737304,
+  "imdb_votes": 334128,
+  "final": 4.377173861340912,
   "multi": 1
  },
  {
@@ -3842,6 +3885,41 @@
   "imdb_rating": 7.9,
   "imdb_votes": 253615,
   "final": 4.341252480864538,
+  "multi": 1
+ },
+ {
+  "imdb": "tt0179116",
+  "jw": "tm44919",
+  "score": 3.0,
+  "dir": [],
+  "sim": [
+   "Lady Bird",
+   "Spring Breakers",
+   "Ósma klasa"
+  ],
+  "dir_ids": [
+   "nm0044803"
+  ],
+  "imdb_rating": 6.9,
+  "imdb_votes": 54479,
+  "final": 4.340868738160032,
+  "multi": 1
+ },
+ {
+  "imdb": "tt0056801",
+  "jw": "tm660",
+  "score": 2.0,
+  "dir": [],
+  "sim": [
+   "400 batów",
+   "Konformista"
+  ],
+  "dir_ids": [
+   "nm0000019"
+  ],
+  "imdb_rating": 8.0,
+  "imdb_votes": 134706,
+  "final": 4.338816082077382,
   "multi": 1
  },
  {
@@ -3962,20 +4040,21 @@
   "multi": 1
  },
  {
-  "imdb": "tt2044056",
-  "jw": "ts46485",
-  "score": 2.0,
+  "imdb": "tt32321317",
+  "jw": "tm1591341",
+  "score": 3.0,
   "dir": [],
   "sim": [
-   "Fale",
-   "Zaproszenie"
+   "Czy mnie słychać?",
+   "Tajny agent",
+   "Testament Ann Lee"
   ],
   "dir_ids": [
-   "nm0184108"
+   "nm7502337"
   ],
-  "imdb_rating": 8.4,
-  "imdb_votes": 5242,
-  "final": 4.235849104983174,
+  "imdb_rating": 6.9,
+  "imdb_votes": 26998,
+  "final": 4.249399477901748,
   "multi": 1
  },
  {
@@ -4013,24 +4092,6 @@
   "multi": 2
  },
  {
-  "imdb": "tt0289879",
-  "jw": "tm85941",
-  "score": 2.0,
-  "dir": [],
-  "sim": [
-   "Donnie Darko",
-   "Tożsamość"
-  ],
-  "dir_ids": [
-   "nm0107774",
-   "nm0344259"
-  ],
-  "imdb_rating": 7.6,
-  "imdb_votes": 567325,
-  "final": 4.206149576541024,
-  "multi": 1
- },
- {
   "imdb": "tt0369702",
   "jw": "tm81826",
   "score": 2.0,
@@ -4063,6 +4124,24 @@
   "multi": 1
  },
  {
+  "imdb": "tt0078771",
+  "jw": "tm71240",
+  "score": 3.0,
+  "dir": [
+   "400 batów"
+  ],
+  "sim": [
+   "400 batów"
+  ],
+  "dir_ids": [
+   "nm0000076"
+  ],
+  "imdb_rating": 7.0,
+  "imdb_votes": 8413,
+  "final": 4.177485266674683,
+  "multi": 2
+ },
+ {
   "imdb": "tt0120815",
   "jw": "tm57554",
   "score": 1.0,
@@ -4076,6 +4155,23 @@
   "imdb_rating": 8.6,
   "imdb_votes": 1679538,
   "final": 4.14755695029557,
+  "multi": 1
+ },
+ {
+  "imdb": "tt0945513",
+  "jw": "tm170839",
+  "score": 2.0,
+  "dir": [],
+  "sim": [
+   "Przeznaczenie",
+   "Równoległa rzeczywistość"
+  ],
+  "dir_ids": [
+   "nm1512910"
+  ],
+  "imdb_rating": 7.5,
+  "imdb_votes": 592696,
+  "final": 4.131849598881783,
   "multi": 1
  },
  {
@@ -4129,22 +4225,6 @@
   "multi": 1
  },
  {
-  "imdb": "tt0073486",
-  "jw": "tm127410",
-  "score": 1.0,
-  "dir": [],
-  "sim": [
-   "Donnie Darko"
-  ],
-  "dir_ids": [
-   "nm0001232"
-  ],
-  "imdb_rating": 8.6,
-  "imdb_votes": 1177693,
-  "final": 4.101309628107549,
-  "multi": 1
- },
- {
   "imdb": "tt0117571",
   "jw": "tm105386",
   "score": 2.0,
@@ -4159,6 +4239,23 @@
   "imdb_rating": 7.5,
   "imdb_votes": 461817,
   "final": 4.099340974722226,
+  "multi": 1
+ },
+ {
+  "imdb": "tt0840361",
+  "jw": "tm101190",
+  "score": 2.0,
+  "dir": [],
+  "sim": [
+   "Podejrzani",
+   "Wyspa tajemnic"
+  ],
+  "dir_ids": [
+   "nm0000255"
+  ],
+  "imdb_rating": 7.5,
+  "imdb_votes": 460230,
+  "final": 4.0988924773961415,
   "multi": 1
  },
  {
@@ -4520,25 +4617,6 @@
   "multi": 1
  },
  {
-  "imdb": "tt1371111",
-  "jw": "tm63108",
-  "score": 2.0,
-  "dir": [],
-  "sim": [
-   "Ex machina",
-   "Przeznaczenie"
-  ],
-  "dir_ids": [
-   "nm0878756",
-   "nm0905154",
-   "nm0905152"
-  ],
-  "imdb_rating": 7.3,
-  "imdb_votes": 390110,
-  "final": 3.917356124921137,
-  "multi": 1
- },
- {
   "imdb": "tt8134186",
   "jw": "ts82907",
   "score": 2.0,
@@ -4555,6 +4633,23 @@
   "multi": 1
  },
  {
+  "imdb": "tt0146882",
+  "jw": "tm21226",
+  "score": 2.0,
+  "dir": [],
+  "sim": [
+   "Kształt wody",
+   "Rozgrywka"
+  ],
+  "dir_ids": [
+   "nm0001241"
+  ],
+  "imdb_rating": 7.4,
+  "imdb_votes": 202280,
+  "final": 3.911785883488152,
+  "multi": 1
+ },
+ {
   "imdb": "tt0050585",
   "jw": "tm124286",
   "score": 2.0,
@@ -4568,23 +4663,6 @@
   "imdb_rating": 7.9,
   "imdb_votes": 9162,
   "final": 3.9085970862320196,
-  "multi": 1
- },
- {
-  "imdb": "tt0437086",
-  "jw": "tm244154",
-  "score": 2.0,
-  "dir": [],
-  "sim": [
-   "Avatar. Wersja specjalna",
-   "Kształt wody"
-  ],
-  "dir_ids": [
-   "nm0001675"
-  ],
-  "imdb_rating": 7.3,
-  "imdb_votes": 330408,
-  "final": 3.8957151662377782,
   "multi": 1
  },
  {
@@ -4766,88 +4844,6 @@
   "imdb_rating": 7.7,
   "imdb_votes": 15496,
   "final": 3.817065882313316,
-  "multi": 1
- },
- {
-  "imdb": "tt0405094",
-  "jw": "tm34590",
-  "score": 1.0,
-  "dir": [],
-  "sim": [
-   "Nienawiść"
-  ],
-  "dir_ids": [
-   "nm0003697"
-  ],
-  "imdb_rating": 8.4,
-  "imdb_votes": 450403,
-  "final": 3.8160803823676672,
-  "multi": 1
- },
- {
-  "imdb": "tt0805564",
-  "jw": "tm74871",
-  "score": 2.0,
-  "dir": [],
-  "sim": [
-   "Blue Valentine",
-   "Moonlight"
-  ],
-  "dir_ids": [
-   "nm0318916"
-  ],
-  "imdb_rating": 7.3,
-  "imdb_votes": 173051,
-  "final": 3.811452233981087,
-  "multi": 1
- },
- {
-  "imdb": "tt0119643",
-  "jw": "tm49453",
-  "score": 2.0,
-  "dir": [],
-  "sim": [
-   "Kształt wody",
-   "La La Land"
-  ],
-  "dir_ids": [
-   "nm0000976"
-  ],
-  "imdb_rating": 7.2,
-  "imdb_votes": 307134,
-  "final": 3.806198368763969,
-  "multi": 1
- },
- {
-  "imdb": "tt0095031",
-  "jw": "tm49292",
-  "score": 2.0,
-  "dir": [
-   "Rozgrywka"
-  ],
-  "sim": [],
-  "dir_ids": [
-   "nm0000568"
-  ],
-  "imdb_rating": 7.4,
-  "imdb_votes": 89475,
-  "final": 3.805510512118613,
-  "multi": 1
- },
- {
-  "imdb": "tt5311514",
-  "jw": "tm233386",
-  "score": 1.0,
-  "dir": [],
-  "sim": [
-   "2001: Odyseja kosmiczna"
-  ],
-  "dir_ids": [
-   "nm1396121"
-  ],
-  "imdb_rating": 8.4,
-  "imdb_votes": 413879,
-  "final": 3.8050620173267324,
   "multi": 1
  }
 ]
