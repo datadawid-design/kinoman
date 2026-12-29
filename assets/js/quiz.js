@@ -253,6 +253,7 @@
     const got = $$("#qorder li").map((li) => li.dataset.id); const want = q.films.slice().sort((a, b) => a.y - b.y).map((f) => f.id);
     const ok = got.join() === want.join(); const pts = score(ok);
     $$("#qorder li").forEach((li) => { const pos = want.indexOf(li.dataset.id); li.style.background = got.indexOf(li.dataset.id) === pos ? "var(--green)" : "var(--red)"; li.style.color = "#121212"; li.querySelector(".mv").innerHTML = `<span class="tag k">${K.films[li.dataset.id].y}</span>`; });
+    const chk = $("[data-check]"); if (chk) chk.remove();
     explain(ok, pts, false, `Poprawna kolejność: ${want.map((id) => `${K.films[id].t} (${K.films[id].y})`).join(" → ")}`);
   }
   function explain(ok, pts, timeout, extra) {

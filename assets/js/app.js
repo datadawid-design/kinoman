@@ -154,9 +154,9 @@
       const parts = [];
       if (f.rec.dir && f.rec.dir.length) parts.push(`ten sam reżyser co: <b>${esc(f.rec.dir.slice(0, 2).join(", "))}</b>`);
       if (f.rec.sim && f.rec.sim.length) parts.push(`JustWatch uznaje za podobny do: <b>${esc(f.rec.sim.slice(0, 3).join(", "))}</b>`);
-      return `<span class="tag l">Dlaczego?</span> <span>${parts.join(" · ")}</span>`;
+      return `<span><span class="tag l">Dlaczego?</span> ${parts.join(" · ")}</span>`;
     }
-    if (f.src && f.src.from) return `<span class="tag y">Źródło</span> <span>zapisane z: ${esc(f.src.from)}</span>`;
+    if (f.src && f.src.from) return `<span><span class="tag y">Źródło</span> zapisane z: ${esc(f.src.from)}</span>`;
     return "";
   }
   function whereShort(f) {
@@ -268,8 +268,10 @@
       const chosen = K.state.confirm[u.title];
       return `<article class="card pad stack"><h3>${esc(u.title)} ${u.year ? `<span class="muted mono">${u.year}</span>` : ""}</h3>
         <p class="small muted">${esc(u.note || "")} ${u.instagram ? `<a href="${esc(u.instagram.split(";")[0])}" target="_blank" rel="noopener">post na Instagramie ↗</a>` : ""}</p>
-        <div class="row" style="gap:6px">${u.cands.filter((c) => c.year).map((c) => `<button class="chip" data-confirm="${esc(u.title + "|" + c.id)}" aria-pressed="${chosen === c.id}">${esc(c.title)} (${c.year}${c.original !== c.title ? ", " + esc(c.original) : ""}) ${c.type === "SHOW" ? "· serial" : ""}</button>`).join("")}
+        <div class="row" style="gap:6px">${u.cands.filter((c) => c.year).map((c) => `<button class="chip" data-confirm="${esc(u.title + "|" + c.id)}" aria-pressed="${chosen === c.id}">${c.weak ? "? " : ""}${esc(c.title)} (${c.year}${c.original !== c.title ? ", " + esc(c.original) : ""}) ${c.type === "SHOW" ? "· serial" : ""}</button>`).join("")}
         <button class="chip" data-confirm="${esc(u.title)}|none" aria-pressed="${chosen === "none"}">Żaden z tych</button></div>
+        ${u.cands.some((c) => c.weak) ? `<p class="xs muted" style="margin:0">„?” oznacza kandydata bez zgodności słów w tytule. Pokazuję go, bo JustWatch zwraca go dla tego wyszukiwania.</p>` : ""}
+        ${!u.cands.length ? `<p class="xs muted" style="margin:0">Brak wiarygodnych kandydatów w polskim katalogu JustWatch. Sprawdź tytuł na Filmwebie.</p>` : ""}
         <div class="links">${u.cands.slice(0, 3).map((c) => `<a class="tag" href="https://www.justwatch.com${esc(c.path)}" target="_blank" rel="noopener">${esc(c.title)} ${c.year} ↗</a>`).join("")}<a class="tag y" href="https://www.filmweb.pl/search#/?query=${encodeURIComponent(u.title)}" target="_blank" rel="noopener">Szukaj na Filmwebie ↗</a></div></article>`;
     }).join("")}</div>`;
   }
@@ -279,7 +281,7 @@
     const f = K.films[id]; if (!f) return;
     let dlg = $("#sheet");
     if (!dlg) { dlg = document.createElement("dialog"); dlg.id = "sheet"; dlg.className = "sheet"; document.body.appendChild(dlg); dlg.addEventListener("close", () => { if (location.hash.startsWith("#/film/")) history.back(); }); dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); }); }
-    dlg.innerHTML = filmHTML(f);
+    dlg.innerHTML = filmHTML(f); dlg.setAttribute("aria-label", f.t);
     if (!dlg.open) dlg.showModal();
     dlg.scrollTop = 0;
     bindFilm(dlg, f);

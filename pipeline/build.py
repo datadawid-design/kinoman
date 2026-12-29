@@ -48,6 +48,31 @@ def compact_offers(offers):
     return sorted(out, key=lambda o: (order.get(o["k"], 9), o["p"]))
 
 
+STOP = {"the", "a", "an", "of", "to", "be", "and", "in", "on", "i", "w", "z", "na", "do"}
+
+
+def plausible(seed, c):
+    import unicodedata
+    def words(t):
+        t = unicodedata.normalize("NFKD", (t or "").lower())
+        t = "".join(ch for ch in t if not unicodedata.combining(ch))
+        return {w for w in re.findall(r"[a-z0-9]+", t) if len(w) > 2 and w not in STOP}
+    sw = words(seed["title"]) | words(seed.get("title_pl"))
+    cw = words(c.get("title")) | words(c.get("original"))
+    if seed.get("year") and c.get("year") and abs(int(seed["year"]) - int(c["year"])) > 2:
+        return False
+    return bool(sw & cw)
+
+
+def rank_cands(seed, cands):
+    keep = ("id", "title", "original", "year", "type", "path")
+    good = [dict({k: c[k] for k in keep}, weak=False) for c in cands if plausible(seed, c)]
+    if not good:
+        return []
+    rest = [dict({k: c[k] for k in keep}, weak=True) for c in cands if not plausible(seed, c) and c["type"] == "MOVIE" and c.get("year")]
+    return (good + rest)[:6]
+
+
 def film_record(n, wd, pal):
     c = n["content"]
     imdb = c["externalIds"].get("imdbId")
@@ -139,7 +164,7 @@ def main():
         if not r["id"] or r["id"] not in nodes:
             unresolved.append({"title": s["title"], "title_pl": s["title_pl"], "year": s["year"], "how": r["how"],
                                "instagram": s.get("instagram"), "note": s.get("note"),
-                               "cands": [{k: c[k] for k in ("id", "title", "original", "year", "type", "path")} for c in r.get("candidates", [])[:5]]})
+                               "cands": rank_cands(s, r.get("candidates", []))})
             continue
         f = films.setdefault(r["id"], film_record(nodes[r["id"]], wd, pals.get(r["id"])))
         f.setdefault("lists", []).append("watchlist")
