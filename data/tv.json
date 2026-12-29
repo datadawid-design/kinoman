@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-29T20:12:31.791549+00:00",
+ "generated": "2026-12-29T21:22:06.902303+00:00",
  "channels": 70,
- "broadcasts_scanned": 22284,
+ "broadcasts_scanned": 22141,
  "window_to": "2027-01-13",
  "airings": [
   {
    "date": "2026-12-29",
-   "time": "21:30",
+   "time": "00:10",
    "channel": "HBO",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2026-12-29#prog28980910",
-   "title": "Diuna: Część druga",
-   "genre": "film SF, Kanada/Włochy/USA/Węgry/Nowa Zelandia/Jordania/Zjednoczone Emiraty Arabskie 2023",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2026-12-29#prog28980911",
+   "title": "I Swear",
+   "genre": "dramat biograficzny, Irlandia/Wielka Brytania 2025",
    "cat": "fil",
-   "id": "tm1133934"
+   "id": "tm1659759"
   },
   {
    "date": "2026-12-29",
-   "time": "21:35",
-   "channel": "CANAL+ Premium",
-   "url": "https://www.teleman.pl/program-tv/stacje/CanalPlus?date=2026-12-29#prog28979633",
-   "title": "Wielki Marty",
-   "genre": "komediodramat, Finlandia/USA 2025",
+   "time": "02:10",
+   "channel": "HBO",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2026-12-29#prog28980912",
+   "title": "28 lat później",
+   "genre": "horror, Wielka Brytania/USA 2025",
    "cat": "fil",
-   "id": "tm1576989"
+   "id": "tm1444647"
   },
   {
    "date": "2026-12-29",
@@ -56,16 +56,6 @@
   },
   {
    "date": "2026-12-30",
-   "time": "00:10",
-   "channel": "HBO",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2026-12-29#prog28980911",
-   "title": "I Swear",
-   "genre": "dramat biograficzny, Irlandia/Wielka Brytania 2025",
-   "cat": "fil",
-   "id": "tm1659759"
-  },
-  {
-   "date": "2026-12-30",
    "time": "01:00",
    "channel": "Paramount Network",
    "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2026-12-29#prog28981530",
@@ -73,16 +63,6 @@
    "genre": "dramat sensacyjny, USA 1972",
    "cat": "fil",
    "id": "tm155580"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "02:10",
-   "channel": "HBO",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2026-12-29#prog28980912",
-   "title": "28 lat później",
-   "genre": "horror, Wielka Brytania/USA 2025",
-   "cat": "fil",
-   "id": "tm1444647"
   },
   {
    "date": "2026-12-30",
@@ -163,6 +143,16 @@
    "genre": "komediodramat, Wielka Brytania/USA/Chiny 2019",
    "cat": "fil",
    "id": "tm327097"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "06:00",
+   "channel": "HBO 3",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO3?date=2026-12-31#prog28990693",
+   "title": "Bohemian Rhapsody",
+   "genre": "dramat biograficzny, Wielka Brytania/USA 2018",
+   "cat": "fil",
+   "id": "tm318913"
   },
   {
    "date": "2026-12-31",
@@ -263,6 +253,16 @@
    "genre": "horror, Francja/Wielka Brytania/USA 2024",
    "cat": "fil",
    "id": "tm1484207"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "14:25",
+   "channel": "Cinemax",
+   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-01#prog28994315",
+   "title": "Slumdog. Milioner z ulicy",
+   "genre": "komediodramat, Francja/Wielka Brytania/USA 2008",
+   "cat": "fil",
+   "id": "tm54060"
   },
   {
    "date": "2027-01-01",
@@ -456,6 +456,16 @@
   },
   {
    "date": "2027-01-02",
+   "time": "06:00",
+   "channel": "HBO",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2027-01-02#prog28999112",
+   "title": "The Social Network",
+   "genre": "dramat biograficzny, USA 2010",
+   "cat": "fil",
+   "id": "tm86803"
+  },
+  {
+   "date": "2027-01-02",
    "time": "07:40",
    "channel": "HBO 2",
    "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-02#prog28999127",
@@ -503,6 +513,16 @@
    "genre": "dramat biograficzny, Irlandia/USA 2025",
    "cat": "fil",
    "id": "tm1587335"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "20:00",
+   "channel": "Paramount Network",
+   "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2027-01-02#prog28999660",
+   "title": "Top Gun: Maverick",
+   "genre": "film sensacyjny, USA 2022",
+   "cat": "fil",
+   "id": "tm316242"
   },
   {
    "date": "2027-01-02",
@@ -586,6 +606,16 @@
   },
   {
    "date": "2027-01-03",
+   "time": "17:20",
+   "channel": "Paramount Network",
+   "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2027-01-03#prog29003791",
+   "title": "Top Gun: Maverick",
+   "genre": "film sensacyjny, USA 2022",
+   "cat": "fil",
+   "id": "tm316242"
+  },
+  {
+   "date": "2027-01-03",
    "time": "17:35",
    "channel": "Cinemax",
    "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-03#prog29002419",
@@ -613,6 +643,16 @@
    "genre": "film SF, USA 2016",
    "cat": "fil",
    "id": "tm205861"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "20:00",
+   "channel": "TVN Fabuła",
+   "url": "https://www.teleman.pl/program-tv/stacje/TVN-Fabula?date=2027-01-03#prog29004892",
+   "title": "Top Gun: Maverick",
+   "genre": "film sensacyjny, USA 2022",
+   "cat": "fil",
+   "id": "tm316242"
   },
   {
    "date": "2027-01-03",
@@ -746,6 +786,16 @@
   },
   {
    "date": "2027-01-04",
+   "time": "17:20",
+   "channel": "HBO 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-04#prog29007839",
+   "title": "Bohemian Rhapsody",
+   "genre": "dramat biograficzny, Wielka Brytania/USA 2018",
+   "cat": "fil",
+   "id": "tm318913"
+  },
+  {
+   "date": "2027-01-04",
    "time": "21:05",
    "channel": "HBO 2",
    "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-04#prog29007841",
@@ -783,6 +833,16 @@
    "genre": "komedia, USA 1988",
    "cat": "fil",
    "id": "tm49292"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "07:30",
+   "channel": "HBO 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-05#prog29012645",
+   "title": "Bohemian Rhapsody",
+   "genre": "dramat biograficzny, Wielka Brytania/USA 2018",
+   "cat": "fil",
+   "id": "tm318913"
   },
   {
    "date": "2027-01-05",
@@ -853,6 +913,16 @@
    "genre": "dramat psychologiczny, Kanada/USA 2006",
    "cat": "fil",
    "id": "tm30245"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "17:20",
+   "channel": "TVN Fabuła",
+   "url": "https://www.teleman.pl/program-tv/stacje/TVN-Fabula?date=2027-01-06#prog29019774",
+   "title": "Top Gun: Maverick",
+   "genre": "film sensacyjny, USA 2022",
+   "cat": "fil",
+   "id": "tm316242"
   },
   {
    "date": "2027-01-06",
@@ -1036,6 +1106,16 @@
   },
   {
    "date": "2027-01-09",
+   "time": "17:20",
+   "channel": "Paramount Network",
+   "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2027-01-09#prog29031398",
+   "title": "Top Gun: Maverick",
+   "genre": "film sensacyjny, USA 2022",
+   "cat": "fil",
+   "id": "tm316242"
+  },
+  {
+   "date": "2027-01-09",
    "time": "17:55",
    "channel": "Cinemax",
    "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-09#prog29030068",
@@ -1126,6 +1206,16 @@
   },
   {
    "date": "2027-01-10",
+   "time": "17:20",
+   "channel": "TVN Fabuła",
+   "url": "https://www.teleman.pl/program-tv/stacje/TVN-Fabula?date=2027-01-10#prog29036668",
+   "title": "Top Gun: Maverick",
+   "genre": "film sensacyjny, USA 2022",
+   "cat": "fil",
+   "id": "tm316242"
+  },
+  {
+   "date": "2027-01-10",
    "time": "17:31",
    "channel": "FX Comedy",
    "url": "https://www.teleman.pl/program-tv/stacje/FOX-Comedy?date=2027-01-10#prog29034979",
@@ -1153,6 +1243,16 @@
    "genre": "dramat biograficzny, Irlandia/USA 2025",
    "cat": "fil",
    "id": "tm1587335"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "19:55",
+   "channel": "Polsat",
+   "url": "https://www.teleman.pl/program-tv/stacje/Polsat?date=2027-01-10#prog29035624",
+   "title": "Le Mans '66",
+   "genre": "dramat biograficzny, Francja/USA 2019",
+   "cat": "fil",
+   "id": "tm420873"
   },
   {
    "date": "2027-01-10",
@@ -1256,6 +1356,16 @@
   },
   {
    "date": "2027-01-12",
+   "time": "00:10",
+   "channel": "HBO",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2027-01-12#prog28980911",
+   "title": "I Swear",
+   "genre": "dramat biograficzny, Irlandia/Wielka Brytania 2025",
+   "cat": "fil",
+   "id": "tm1659759"
+  },
+  {
+   "date": "2027-01-12",
    "time": "01:10",
    "channel": "HBO 2",
    "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-11#prog29039605",
@@ -1266,23 +1376,13 @@
   },
   {
    "date": "2027-01-12",
-   "time": "21:30",
+   "time": "02:10",
    "channel": "HBO",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2027-01-12#prog28980910",
-   "title": "Diuna: Część druga",
-   "genre": "film SF, Kanada/Włochy/USA/Węgry/Nowa Zelandia/Jordania/Zjednoczone Emiraty Arabskie 2023",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2027-01-12#prog28980912",
+   "title": "28 lat później",
+   "genre": "horror, Wielka Brytania/USA 2025",
    "cat": "fil",
-   "id": "tm1133934"
-  },
-  {
-   "date": "2027-01-12",
-   "time": "21:35",
-   "channel": "CANAL+ Premium",
-   "url": "https://www.teleman.pl/program-tv/stacje/CanalPlus?date=2027-01-12#prog28979633",
-   "title": "Wielki Marty",
-   "genre": "komediodramat, Finlandia/USA 2025",
-   "cat": "fil",
-   "id": "tm1576989"
+   "id": "tm1444647"
   },
   {
    "date": "2027-01-12",
@@ -1316,16 +1416,6 @@
   },
   {
    "date": "2027-01-13",
-   "time": "00:10",
-   "channel": "HBO",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2027-01-12#prog28980911",
-   "title": "I Swear",
-   "genre": "dramat biograficzny, Irlandia/Wielka Brytania 2025",
-   "cat": "fil",
-   "id": "tm1659759"
-  },
-  {
-   "date": "2027-01-13",
    "time": "01:00",
    "channel": "Paramount Network",
    "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2027-01-12#prog28981530",
@@ -1333,16 +1423,6 @@
    "genre": "dramat sensacyjny, USA 1972",
    "cat": "fil",
    "id": "tm155580"
-  },
-  {
-   "date": "2027-01-13",
-   "time": "02:10",
-   "channel": "HBO",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2027-01-12#prog28980912",
-   "title": "28 lat później",
-   "genre": "horror, Wielka Brytania/USA 2025",
-   "cat": "fil",
-   "id": "tm1444647"
   }
  ]
 }
