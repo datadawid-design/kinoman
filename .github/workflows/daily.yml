@@ -55,4 +55,4 @@ jobs:
           git add data cache/nodes.json cache/wikidata.json cache/people.json seed
           if git diff --cached --quiet; then echo "Bez zmian"; exit 0; fi
           git commit -m "Dane: aktualizacja $(date -u +%Y-%m-%d)" -m "Co-authored-by: Perplexity <noreply@perplexity.ai>"
-          git push
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
