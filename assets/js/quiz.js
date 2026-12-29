@@ -218,6 +218,7 @@
       ${q.type === "order" ? orderHTML(q) : `<div class="qopts" style="${q.options.length === 2 ? "grid-template-columns:1fr 1fr" : ""}">${q.options.map((o, i) => `<button class="qopt" data-opt="${i}">${o.img ? `<img src="${o.img}" alt="" style="width:46px;height:69px;object-fit:cover;border:2px solid var(--ink)">` : `<b>${L4[i]}</b>`}<span>${o.html || esc(o.label)}</span></button>`).join("")}</div>`}
       <div id="qexp"></div></div></section></div>`;
     if (q.mount) q.mount(r.root);
+    const stage = $(".qstage", r.root); if (stage) window.scrollTo({ top: Math.max(0, stage.getBoundingClientRect().top + window.scrollY - 90), behavior: "instant" });
     const lr = $("#lvlrun"); lr && (lr.oninput = (e) => { r.level = +e.target.value; $("#lvlrunv").textContent = r.level; cfg.level = r.level; persist(); });
     r.root.onclick = (e) => {
       const t = e.target.closest("button"); if (!t) return;
