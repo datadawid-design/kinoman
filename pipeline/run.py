@@ -32,17 +32,28 @@ def apply_user_state():
     res = json.load(open(os.path.join(ROOT, "data", "resolved.json"), encoding="utf-8"))
     nodes = json.load(open(os.path.join(ROOT, "cache", "nodes.json"), encoding="utf-8"))
     rows = []
+    # schema v2 stores ratings 1-100; v1 stored 1-10
+    scale = 1 if int(st.get("v") or 1) >= 2 else 10
+
+    def r100(x):
+        try:
+            return max(1, min(100, round(float(x) * scale))) if x not in (None, "") else 0
+        except (TypeError, ValueError):
+            return 0
+
+    def liked_of(u_liked, r):
+        return "1" if (u_liked == 1 or r >= 70) else ("-1" if u_liked == -1 or (r and r <= 40) else "")
     for fid, u in (st.get("films") or {}).items():
         if u.get("status") != "watched" or fid not in nodes:
             continue
         c = nodes[fid]["content"]
-        liked = "1" if (u.get("liked") == 1 or (u.get("rating") or 0) >= 7) else ("-1" if u.get("liked") == -1 or (u.get("rating") or 10) <= 4 else "")
+        r = r100(u.get("rating"))
         rows.append({"title": c.get("originalTitle") or c["title"], "year": c.get("originalReleaseYear") or "", "kind": nodes[fid]["objectType"],
-                     "liked": liked, "rating": u.get("rating") or "", "note": "z portalu (user/state.json)", "source": "portal", "jw_id": fid})
+                     "liked": liked_of(u.get("liked"), r), "rating": r or "", "note": "z portalu (user/state.json)", "source": "portal", "jw_id": fid})
     for a in st.get("additions") or []:
-        r = a.get("rating") or 0
+        r = r100(a.get("rating"))
         rows.append({"title": a["title"], "year": a.get("year") or "", "kind": "MOVIE",
-                     "liked": "1" if r >= 7 else ("-1" if r and r <= 4 else ""), "rating": r or "",
+                     "liked": liked_of(None, r), "rating": r or "",
                      "note": f"import: {a.get('source', 'portal')}", "source": a.get("source", "portal"), "jw_id": ""})
     if rows:
         path = os.path.join(ROOT, "seed", "watched_portal.csv")
