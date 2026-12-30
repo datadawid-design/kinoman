@@ -63,6 +63,7 @@
           <div class="kpis" role="list">
             <div class="kpi" role="listitem"><b>${want}</b><span>do obejrzenia</span></div>
             <div class="kpi" role="listitem"><b>${watched.length}</b><span>obejrzane</span></div>
+            <a class="kpi kpi-link ${K.R.toRate().length ? "hot" : ""}" role="listitem" href="#/oceny?tryb=${K.R.toRate().length ? "ocen" : "widzialem"}" title="${K.R.toRate().length ? "Oceń obejrzane filmy po kolei" : "Wszystkie obejrzane mają ocenę — sprawdź, co jeszcze widziałeś"}"><b>${K.R.toRate().length}</b><span>do oceny →</span></a>
             <div class="kpi" role="listitem"><b>${K.R.num(K.ratingStats(watched.map(K.rating)).mean)}</b><span>średnia ocena</span></div>
             <div class="kpi" role="listitem"><b>${hours}</b><span>godzin kina</span></div>
             <div class="kpi" role="listitem"><b>${rec}</b><span>polecane</span></div>
