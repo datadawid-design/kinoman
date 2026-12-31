@@ -1,99 +1,9 @@
 {
- "generated": "2026-12-30T05:17:41.070614+00:00",
+ "generated": "2026-12-31T05:21:22.860319+00:00",
  "channels": 70,
- "broadcasts_scanned": 21129,
- "window_to": "2027-01-12",
+ "broadcasts_scanned": 21160,
+ "window_to": "2027-01-13",
  "airings": [
-  {
-   "date": "2026-12-30",
-   "time": "10:30",
-   "channel": "CANAL+ Premium",
-   "url": "https://www.teleman.pl/program-tv/stacje/CanalPlus?date=2026-12-30#prog28984546",
-   "title": "Nowa fala",
-   "genre": "dramat biograficzny, Francja/USA 2025",
-   "cat": "fil",
-   "id": "tm1617587"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "11:30",
-   "channel": "CANAL+ 1",
-   "url": "https://www.teleman.pl/program-tv/stacje/CanalPlus-1?date=2026-12-30#prog28984325",
-   "title": "Nowa fala",
-   "genre": "dramat biograficzny, Francja/USA 2025",
-   "cat": "fil",
-   "id": "tm1617587"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "11:40",
-   "channel": "HBO",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2026-12-30#prog28985813",
-   "title": "Bez wyjścia",
-   "genre": "komediodramat, Korea Południowa 2025",
-   "cat": "fil",
-   "id": "tm1656509"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "22:05",
-   "channel": "HBO",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2026-12-30#prog28985819",
-   "title": "Anora",
-   "genre": "komediodramat, USA 2024",
-   "cat": "fil",
-   "id": "tm1471345"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "22:30",
-   "channel": "Cinemax",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2026-12-30#prog28984943",
-   "title": "Incepcja",
-   "genre": "thriller SF, Wielka Brytania/USA 2010",
-   "cat": "fil",
-   "id": "tm92641"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "00:10",
-   "channel": "Cinemax 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2026-12-30#prog28984958",
-   "title": "Ósma klasa",
-   "genre": "komediodramat, USA 2018",
-   "cat": "fil",
-   "id": "tm361039"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "00:20",
-   "channel": "Warner TV",
-   "url": "https://www.teleman.pl/program-tv/stacje/Warner-TV?date=2026-12-30#prog28988513",
-   "title": "Skazani na Shawshank",
-   "genre": "dramat sensacyjny, USA 1994",
-   "cat": "fil",
-   "id": "tm119206"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "00:55",
-   "channel": "Cinemax",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2026-12-30#prog28984944",
-   "title": "Pewnego razu... w Hollywood",
-   "genre": "komediodramat, Wielka Brytania/USA/Chiny 2019",
-   "cat": "fil",
-   "id": "tm327097"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "06:00",
-   "channel": "HBO 3",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO3?date=2026-12-31#prog28990693",
-   "title": "Bohemian Rhapsody",
-   "genre": "dramat biograficzny, Wielka Brytania/USA 2018",
-   "cat": "fil",
-   "id": "tm318913"
-  },
   {
    "date": "2026-12-31",
    "time": "13:40",
@@ -1243,6 +1153,156 @@
    "genre": "komediodramat, USA 2021",
    "cat": "fil",
    "id": "tm1048000"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "13:25",
+   "channel": "Polsat Film 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/Polsat-Film-2?date=2027-01-12#prog29045255",
+   "title": "Małe kobietki",
+   "genre": "melodramat, USA 2019",
+   "cat": "fil",
+   "id": "tm424851"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "19:30",
+   "channel": "HBO 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-12#prog29044440",
+   "title": "Batman",
+   "genre": "film sensacyjny, USA 2022",
+   "cat": "fil",
+   "id": "tm244142"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "19:30",
+   "channel": "HBO 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-12#prog29044440",
+   "title": "Batman",
+   "genre": "film sensacyjny, USA 2022",
+   "cat": "fil",
+   "id": "tm244142"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "20:00",
+   "channel": "Paramount Network",
+   "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2027-01-12#prog29044968",
+   "title": "Szeregowiec Ryan",
+   "genre": "dramat wojenny, USA 1998",
+   "cat": "fil",
+   "id": "tm57554"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "21:45",
+   "channel": "HBO",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2027-01-12#prog29044424",
+   "title": "Zaginiona dziewczyna",
+   "genre": "thriller, USA 2014",
+   "cat": "fil",
+   "id": "tm157735"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "22:10",
+   "channel": "TVN 7",
+   "url": "https://www.teleman.pl/program-tv/stacje/TVN-Siedem?date=2027-01-12#prog29046456",
+   "title": "Mroczny rycerz",
+   "genre": "film sensacyjny, Wielka Brytania/USA 2008",
+   "cat": "fil",
+   "id": "tm56184"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "22:20",
+   "channel": "HBO 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-12#prog29044441",
+   "title": "Złodziej z przypadku",
+   "genre": "thriller, USA 2025",
+   "cat": "fil",
+   "id": "tm1591246"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "23:05",
+   "channel": "Polsat",
+   "url": "https://www.teleman.pl/program-tv/stacje/Polsat?date=2027-01-12#prog29045093",
+   "title": "Pewnego razu... w Hollywood",
+   "genre": "komediodramat, Wielka Brytania/USA/Chiny 2019",
+   "cat": "fil",
+   "id": "tm327097"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "23:30",
+   "channel": "Paramount Network",
+   "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2027-01-12#prog29044969",
+   "title": "Oczy szeroko zamknięte",
+   "genre": "thriller erotyczny, Wielka Brytania/USA 1999",
+   "cat": "fil",
+   "id": "tm62326"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "23:55",
+   "channel": "Cinemax 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2027-01-12#prog29043598",
+   "title": "Wpatrując się w słońce",
+   "genre": "dramat psychologiczny, Niemcy 2025",
+   "cat": "fil",
+   "id": "tm1613945"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "01:05",
+   "channel": "HBO 3",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO3?date=2027-01-12#prog29044460",
+   "title": "28 lat później",
+   "genre": "horror, Wielka Brytania/USA 2025",
+   "cat": "fil",
+   "id": "tm1444647"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "01:20",
+   "channel": "TVN Fabuła",
+   "url": "https://www.teleman.pl/program-tv/stacje/TVN-Fabula?date=2027-01-12#prog29046482",
+   "title": "Miasto złodziei",
+   "genre": "dramat kryminalny, USA 2010",
+   "cat": "fil",
+   "id": "tm101190"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "02:55",
+   "channel": "Paramount Network",
+   "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2027-01-12#prog29044970",
+   "title": "Drugie oblicze",
+   "genre": "dramat kryminalny, USA 2012",
+   "cat": "fil",
+   "id": "tm62008"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "04:55",
+   "channel": "CANAL+ Premium",
+   "url": "https://www.teleman.pl/program-tv/stacje/CanalPlus?date=2027-01-12#prog29043202",
+   "title": "Bałtyk",
+   "genre": "film dokumentalny, Polska 2025",
+   "cat": "dok",
+   "id": "tm1612703"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "05:55",
+   "channel": "CANAL+ 1",
+   "url": "https://www.teleman.pl/program-tv/stacje/CanalPlus-1?date=2027-01-12#prog29042961",
+   "title": "Bałtyk",
+   "genre": "film dokumentalny, Polska 2025",
+   "cat": "dok",
+   "id": "tm1612703"
   }
  ]
 }
