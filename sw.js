@@ -1,6 +1,7 @@
 /* Kinoman service worker: app shell + data offline, posters cached on the fly */
-const V = "kinoman-v3";
+const V = "kinoman-v4";
 const SHELL = ["./", "index.html", "assets/css/app.css", "assets/fonts/fonts.css", "assets/js/core.js", "assets/js/ratings.js", "assets/js/quiz.js", "assets/js/app.js", "data/kinoman.js", "manifest.webmanifest", "assets/icon.svg"];
+SHELL.push("assets/js/store.js", "data/monthly.js", "assets/js/monthly.js");
 self.addEventListener("install", (e) => e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V && k !== "kinoman-img").map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", (e) => {

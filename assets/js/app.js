@@ -41,6 +41,21 @@
 
   K.card = card;
   /* ---------- START ---------- */
+  function monthlySection() {
+    if (!K.monthly?.picks.length) return "";
+    const { month, picks } = K.monthly;
+    const label = K.plDate(month + "-01", { month: "long", year: "numeric" });
+    return `<section id="monthly" aria-labelledby="monthly-title">
+      <div class="sec-head">
+        <div class="row"><h2 id="monthly-title">Twoja dziesiątka</h2><span class="tag y">${esc(label)}</span></div>
+        <div class="row"><button class="btn sm" data-slide="-1" aria-label="Poprzednie filmy" aria-controls="monthly-films">←</button>
+        <button class="btn sm" data-slide="1" aria-label="Następne filmy" aria-controls="monthly-films">→</button></div>
+      </div>
+      <div class="rail" id="monthly-films" tabindex="0" aria-label="Filmy miesiąca">${picks.map(({ f, why, news, vod }) =>
+        `<article><div class="mono xs">${vod ? "W VOD" : "Premiera"} · ${esc(K.plDate(news, { day: "numeric", month: "short", year: "numeric" }))}</div>
+        ${card(f)}<p class="small">${esc(why)}</p></article>`).join("")}</div>
+    </section>`;
+  }
   function viewStart() {
     const d = K.daily();
     const all = K.list;
@@ -82,6 +97,7 @@
           </div></article>` : ""}
       </div>
 
+      ${monthlySection()}
       <section>
         <div class="sec-head"><h2>Co dziś obejrzeć?</h2><p class="small muted">Wybierz, ile masz czasu i jak chcesz oglądać. Kolejność uwzględnia Twoje oceny i rankingi twórców.</p></div>
         <div class="card pad" style="background:var(--lilac);color:#121212">
@@ -158,6 +174,7 @@
       <div class="row between">${f ? `<button class="btn sm" data-film="${f.id}">${esc(f.t)} →</button>` : "<span></span>"}${t.src ? `<a class="src" href="${esc(t.src)}" target="_blank" rel="noopener">źródło ↗</a>` : `<span class="src mono">pomiar Kinoman</span>`}</div></article>`;
   }
   function whyLine(f) {
+    if (f.rec?.monthly) return `<span><span class="tag y">Twoja dziesiątka</span> ${esc(f.rec.monthly)}</span>`;
     if (f.rec) {
       const parts = [];
       if (f.rec.dir && f.rec.dir.length) parts.push(`ten sam reżyser co: <b>${esc(f.rec.dir.slice(0, 2).join(", "))}</b>`);
@@ -366,6 +383,7 @@
       </div>
       <aside class="stack">
         <h3>Gdzie obejrzeć w Polsce</h3>
+        ${f.snapshot ? `<p class="xs mono">Oferty JustWatch PL z ${esc(f.snapshot)}</p>` : ""}
         ${groups.length ? groups.map(([k, a]) => `<div class="offer-g"><h4 style="background:${{ free: "var(--green)", sub: "var(--cyan)", rent: "var(--orange)", buy: "var(--lilac)", cinema: "var(--pink)" }[k]};color:#121212">${K.OFFER_LABEL[k]}</h4>${a.map((o) => `<a class="offer" href="${esc(o.u || "#")}" target="_blank" rel="noopener"><img src="${K.icon(o)}" alt=""><span><b>${esc(o.p)}</b>${o.q ? ` <span class="xs mono">${esc(o.q)}</span>` : ""}${o.to ? `<br><span class="xs">dostępny do ${esc(o.to)}</span>` : ""}</span><span class="pr">${esc(o.pr || "")} ↗</span></a>`).join("")}</div>`).join("") : `<div class="empty small">JustWatch nie wykazuje oferty w Polsce na dzień ${esc((D.generated || "").slice(0, 10))}.</div>`}
         <p class="xs muted mono" style="margin-top:-4px">Źródło ofert: <a href="https://www.justwatch.com${esc(f.jw || "/pl")}" target="_blank" rel="noopener">JustWatch PL</a>, aktualizacja ${esc((D.generated || "").slice(0, 10))}</p>
         <h3>W telewizji</h3>
@@ -560,7 +578,7 @@
         K.download(`kinoman-letterboxd-${K.todayISO()}.csv`, "Title,Year,imdbID,Rating10,WatchedDate,Review\n" + rows.join("\n"), "text/csv");
       }
       if (t.hasAttribute("data-exp")) K.download(`kinoman-${K.todayISO()}.json`, JSON.stringify(K.state, null, 1));
-      if (t.hasAttribute("data-reset") && confirmInline(t, "Na pewno? Kliknij ponownie")) { KStore.del("kinoman.v1"); location.reload(); }
+      if (t.hasAttribute("data-reset") && confirmInline(t, "Na pewno? Kliknij ponownie")) { KStore.del("kinoman.v1"); KStore.del("kinoman.monthly.v1"); location.reload(); }
       if (t.dataset.theme) { K.state.prefs.theme = t.dataset.theme; K.save(); applyTheme(); viewData(); }
       if (t.hasAttribute("data-ghsave")) { K.sync.setCfg({ repo: $("#ghrepo").value.trim(), token: $("#ghtok").value.trim(), auto: $("#ghauto").checked }); K.toast("Zapisano konfigurację"); }
       if (t.hasAttribute("data-ghpush")) { try { await K.sync.push(); K.toast("Wysłano do GitHuba"); } catch (err) { K.toast("Błąd: " + err.message); } }
@@ -609,6 +627,12 @@
   K.rerender = () => { const l = lastRoute; lastRoute = null; const h = location.hash.replace(/^#\/?/, "").split("?"); if (!h[0].startsWith("film/")) render(h[0], new URLSearchParams(h[1] || "")); else lastRoute = l; };
 
   document.addEventListener("click", (e) => {
+    const slide = e.target.closest("#monthly [data-slide]");
+    if (slide) {
+      const rail = $("#monthly-films");
+      rail.scrollBy({ left: Number(slide.dataset.slide) * rail.clientWidth * 0.9, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+      return;
+    }
     const nav = e.target.closest("nav.tabs a, a.logo");
     if (nav && nav.getAttribute("href") === (location.hash || "#/")) { e.preventDefault(); K.rerender(); return; }
     const q = e.target.closest("[data-qw]");

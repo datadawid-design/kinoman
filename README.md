@@ -24,6 +24,17 @@ python3 -m http.server 8000   # http://localhost:8000
 
 ## Aktualizacja danych (bez AI)
 
+Sekcja „Twoja dziesiątka” na ekranie Start korzysta z polskich zestawień JustWatch.
+Pierwsze uruchomienie `pipeline/run.py` w miesiącu (Europe/Warsaw) pobiera filmy
+z ostatnich 365 dni z ofertą w Polsce. Kolejne uruchomienia pomijają gotową edycję.
+Przy błędzie pozostaje poprzednia pula, a kolejna aktualizacja ponawia próbę.
+Przy pierwszym otwarciu nowej edycji przeglądarka wybiera 10 tytułów na podstawie
+polubień, ocen od 70/100, tematów, twórców, gatunków, świeżości premier i ofert.
+Wyklucza m.in. bieżący katalog i poprzednie dziesiątki w tej przeglądarce.
+Dobór, historia i skrócone dane starszych filmów pozostają w `kinoman.monthly.v1`
+lokalnie, poza synchronizacją. Wyczyszczenie danych usuwa też historię propozycji.
+Oferty z miesięcznej puli są datowane na dzień pobrania. Test: `node tests/monthly.test.js`.
+
 ```bash
 pip install -r pipeline/requirements.txt
 python pipeline/run.py          # dziennie: oferty VOD + program TV

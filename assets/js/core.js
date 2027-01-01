@@ -138,6 +138,9 @@
   K.myPlat = () => new Set(K.state.platforms);
   K.availableTo = (f, kinds = ["sub", "free"]) => (f.of || []).filter((o) => kinds.includes(o.k));
   K.onMyPlatforms = (f) => { const m = K.myPlat(); return (f.of || []).some((o) => (o.k === "sub" || o.k === "free") && m.has(o.t)); };
+  if (window.initMonthly && window.KINOMAN_MONTHLY) {
+    K.monthly = window.initMonthly(K, window.KINOMAN_MONTHLY, KStore);
+  }
   K.platforms = (() => {
     const map = {};
     K.list.forEach((f) => (f.of || []).forEach((o) => { const p = (map[o.t] ||= { t: o.t, p: o.p, i: o.i, n: { sub: 0, free: 0, rent: 0, buy: 0, cinema: 0 }, ids: new Set() }); p.n[o.k] = (p.n[o.k] || 0) + 1; p.ids.add(f.id); }));

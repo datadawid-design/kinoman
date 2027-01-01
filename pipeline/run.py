@@ -68,6 +68,8 @@ def apply_user_state():
 
 
 if __name__ == "__main__":
+    if not stage("monthly.py"):
+        print("::warning::Nie udało się pobrać nowości. Ponowienie podczas następnej aktualizacji.")
     if FULL:
         apply_user_state()
         stage("resolve.py")

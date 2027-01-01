@@ -311,6 +311,10 @@ footer.foot { border-top: var(--bw) solid var(--ink); padding: 28px 0 50px; marg
 .scroll-x { overflow-x: auto; }
 .rail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(160px, 190px); gap: var(--gap); overflow-x: auto; padding: 4px 10px 16px 4px; scroll-snap-type: x mandatory; }
 .rail > * { scroll-snap-align: start; }
+#monthly-films { grid-auto-columns: clamp(178px, 18vw, 224px); }
+#monthly-films article { display: grid; grid-template-rows: auto 1fr auto; gap: 10px; min-width: 0; }
+#monthly-films p { margin: 2px 0 0; min-height: 4.2em; overflow-wrap: anywhere; line-height: 1.4; }
+#monthly-films .pc-t { overflow-wrap: anywhere; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 @media print { header.top, .ticker, footer.foot { display: none; } }
 
