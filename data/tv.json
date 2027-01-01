@@ -1,109 +1,9 @@
 {
- "generated": "2026-12-31T05:21:22.860319+00:00",
+ "generated": "2027-01-01T05:25:00.424148+00:00",
  "channels": 70,
- "broadcasts_scanned": 21160,
- "window_to": "2027-01-13",
+ "broadcasts_scanned": 21246,
+ "window_to": "2027-01-14",
  "airings": [
-  {
-   "date": "2026-12-31",
-   "time": "13:40",
-   "channel": "CANAL+ Film",
-   "url": "https://www.teleman.pl/program-tv/stacje/CanalPlus-Film?date=2026-12-31#prog28989367",
-   "title": "Nowa fala",
-   "genre": "dramat biograficzny, Francja/USA 2025",
-   "cat": "fil",
-   "id": "tm1617587"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:00",
-   "channel": "FILMBOX+ Action",
-   "url": "https://www.teleman.pl/program-tv/stacje/Filmbox-Action?date=2026-12-31#prog28990436",
-   "title": "Snowpiercer: Arka przyszłości",
-   "genre": "thriller SF, Korea Południowa/Francja/USA/Czechy 2013",
-   "cat": "fil",
-   "id": "tm166118"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:15",
-   "channel": "ZOOM",
-   "url": "https://www.teleman.pl/program-tv/stacje/Zoom-TV?date=2026-12-31#prog28993244",
-   "title": "Terminator 2: Dzień sądu",
-   "genre": "film SF, Francja/USA 1991",
-   "cat": "fil",
-   "id": "tm8613"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:30",
-   "channel": "Cinemax 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2026-12-31#prog28989815",
-   "title": "Oczy szeroko zamknięte",
-   "genre": "thriller erotyczny, Wielka Brytania/USA 1999",
-   "cat": "fil",
-   "id": "tm62326"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "22:50",
-   "channel": "HBO 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2026-12-31#prog28990689",
-   "title": "I Swear",
-   "genre": "dramat biograficzny, Irlandia/Wielka Brytania 2025",
-   "cat": "fil",
-   "id": "tm1659759"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "23:05",
-   "channel": "Cinemax 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2026-12-31#prog28989816",
-   "title": "Lśnienie",
-   "genre": "horror, Wielka Brytania/USA 1980",
-   "cat": "fil",
-   "id": "tm97341"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "01:25",
-   "channel": "Cinemax 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2026-12-31#prog28989817",
-   "title": "Mechaniczna pomarańcza",
-   "genre": "dramat SF, Wielka Brytania 1971",
-   "cat": "fil",
-   "id": "tm11500"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "02:55",
-   "channel": "Paramount Network",
-   "url": "https://www.teleman.pl/program-tv/stacje/Paramount-Network?date=2026-12-31#prog28991312",
-   "title": "Labirynt",
-   "genre": "thriller, USA 2013",
-   "cat": "fil",
-   "id": "tm166586"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "03:00",
-   "channel": "FILMBOX+ Hits",
-   "url": "https://www.teleman.pl/program-tv/stacje/Filmbox-Premium?date=2026-12-31#prog28990511",
-   "title": "Substancja",
-   "genre": "horror, Francja/Wielka Brytania/USA 2024",
-   "cat": "fil",
-   "id": "tm1484207"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "03:55",
-   "channel": "HBO 3",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO3?date=2026-12-31#prog28990720",
-   "title": "Miasto złodziei",
-   "genre": "dramat kryminalny, USA 2010",
-   "cat": "fil",
-   "id": "tm101190"
-  },
   {
    "date": "2027-01-01",
    "time": "14:25",
@@ -1303,6 +1203,126 @@
    "genre": "film dokumentalny, Polska 2025",
    "cat": "dok",
    "id": "tm1612703"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "07:55",
+   "channel": "HBO 3",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO3?date=2027-01-13#prog29049402",
+   "title": "Wartość sentymentalna",
+   "genre": "dramat psychologiczny, Francja/Dania/Norwegia/Niemcy/Turcja/Wielka Brytania/Szwecja 2025",
+   "cat": "fil",
+   "id": "tm1586260"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "09:15",
+   "channel": "HBO 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-13#prog29049386",
+   "title": "Batman",
+   "genre": "film sensacyjny, USA 2022",
+   "cat": "fil",
+   "id": "tm244142"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "09:15",
+   "channel": "HBO 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-13#prog29049386",
+   "title": "Batman",
+   "genre": "film sensacyjny, USA 2022",
+   "cat": "fil",
+   "id": "tm244142"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "10:50",
+   "channel": "HBO 3",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO3?date=2027-01-13#prog29049405",
+   "title": "Harry Potter i kamień filozoficzny",
+   "genre": "film przygodowy, Wielka Brytania/USA 2001",
+   "cat": "fil",
+   "id": "tm50154"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "17:35",
+   "channel": "HBO 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-13#prog29049393",
+   "title": "Materialiści",
+   "genre": "komedia romantyczna, Finlandia/USA 2025",
+   "cat": "fil",
+   "id": "tm1589939"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "17:45",
+   "channel": "Cinemax 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2027-01-13#prog29048560",
+   "title": "Interstellar",
+   "genre": "film SF, Kanada/Wielka Brytania/USA 2014",
+   "cat": "fil",
+   "id": "tm157099"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "22:00",
+   "channel": "FX Comedy",
+   "url": "https://www.teleman.pl/program-tv/stacje/FOX-Comedy?date=2027-01-13#prog29049357",
+   "title": "Truman Show",
+   "genre": "komediodramat, USA 1998",
+   "cat": "fil",
+   "id": "tm68909"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "22:00",
+   "channel": "FX Comedy",
+   "url": "https://www.teleman.pl/program-tv/stacje/FOX-Comedy?date=2027-01-13#prog29049357",
+   "title": "Truman Show",
+   "genre": "komediodramat, USA 1998",
+   "cat": "fil",
+   "id": "tm68909"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "22:05",
+   "channel": "Cinemax 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2027-01-13#prog29048562",
+   "title": "Milczenie owiec",
+   "genre": "thriller, USA 1991",
+   "cat": "fil",
+   "id": "tm8843"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "00:10",
+   "channel": "Warner TV",
+   "url": "https://www.teleman.pl/program-tv/stacje/Warner-TV?date=2027-01-13#prog29051884",
+   "title": "Chłopcy z ferajny",
+   "genre": "dramat gangsterski, USA 1990",
+   "cat": "fil",
+   "id": "tm155787"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "00:35",
+   "channel": "Stopklatka",
+   "url": "https://www.teleman.pl/program-tv/stacje/Stopklatka-TV?date=2027-01-13#prog29050721",
+   "title": "Buntownik z wyboru",
+   "genre": "dramat psychologiczny, USA 1997",
+   "cat": "fil",
+   "id": "tm191716"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "03:35",
+   "channel": "FILMBOX+ Action",
+   "url": "https://www.teleman.pl/program-tv/stacje/Filmbox-Action?date=2027-01-13#prog29049140",
+   "title": "Zapaśnik",
+   "genre": "dramat obyczajowy, Francja/USA 2008",
+   "cat": "fil",
+   "id": "tm34805"
   }
  ]
 }
