@@ -1,179 +1,9 @@
 {
- "generated": "2027-01-01T05:25:00.424148+00:00",
+ "generated": "2027-01-02T05:10:09.243008+00:00",
  "channels": 70,
- "broadcasts_scanned": 21246,
- "window_to": "2027-01-14",
+ "broadcasts_scanned": 21470,
+ "window_to": "2027-01-15",
  "airings": [
-  {
-   "date": "2027-01-01",
-   "time": "14:25",
-   "channel": "Cinemax",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-01#prog28994315",
-   "title": "Slumdog. Milioner z ulicy",
-   "genre": "komediodramat, Francja/Wielka Brytania/USA 2008",
-   "cat": "fil",
-   "id": "tm54060"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "18:15",
-   "channel": "Cinemax",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-01#prog28994317",
-   "title": "Whiplash",
-   "genre": "dramat obyczajowy, USA 2014",
-   "cat": "fil",
-   "id": "tm158646"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "19:30",
-   "channel": "HBO 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-01#prog28995123",
-   "title": "Materialiści",
-   "genre": "komedia romantyczna, Finlandia/USA 2025",
-   "cat": "fil",
-   "id": "tm1589939"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "20:00",
-   "channel": "Cinemax",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-01#prog28994318",
-   "title": "Pulp Fiction",
-   "genre": "dramat sensacyjny, USA 1994",
-   "cat": "fil",
-   "id": "tm112130"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "21:00",
-   "channel": "SciFi",
-   "url": "https://www.teleman.pl/program-tv/stacje/SCI-FI?date=2027-01-01#prog28996306",
-   "title": "Truman Show",
-   "genre": "komediodramat, USA 1998",
-   "cat": "fil",
-   "id": "tm68909"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "21:00",
-   "channel": "SciFi",
-   "url": "https://www.teleman.pl/program-tv/stacje/SCI-FI?date=2027-01-01#prog28996306",
-   "title": "Truman Show",
-   "genre": "komediodramat, USA 1998",
-   "cat": "fil",
-   "id": "tm68909"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "22:05",
-   "channel": "TVP Kultura",
-   "url": "https://www.teleman.pl/program-tv/stacje/TVP-Kultura?date=2027-01-01#prog28997141",
-   "title": "Cały ten zgiełk",
-   "genre": "musical, USA 1979",
-   "cat": "fil",
-   "id": "tm69429"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "22:05",
-   "channel": "TVP Kultura 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/tvp-kultura-2?date=2027-01-01#prog28997161",
-   "title": "Cały ten zgiełk",
-   "genre": "musical, USA 1979",
-   "cat": "fil",
-   "id": "tm69429"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "22:30",
-   "channel": "Cinemax 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2027-01-01#prog28994332",
-   "title": "Interstellar",
-   "genre": "film SF, Kanada/Wielka Brytania/USA 2014",
-   "cat": "fil",
-   "id": "tm157099"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "22:45",
-   "channel": "FILMBOX+ Emotion",
-   "url": "https://www.teleman.pl/program-tv/stacje/Filmbox-Extra-HD?date=2027-01-01#prog28994927",
-   "title": "Substancja",
-   "genre": "horror, Francja/Wielka Brytania/USA 2024",
-   "cat": "fil",
-   "id": "tm1484207"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "23:45",
-   "channel": "Stopklatka",
-   "url": "https://www.teleman.pl/program-tv/stacje/Stopklatka-TV?date=2027-01-01#prog28996360",
-   "title": "Pulp Fiction",
-   "genre": "dramat sensacyjny, USA 1994",
-   "cat": "fil",
-   "id": "tm112130"
-  },
-  {
-   "date": "2027-01-02",
-   "time": "00:25",
-   "channel": "Cinemax",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-01#prog28994320",
-   "title": "Siedem",
-   "genre": "thriller, USA 1995",
-   "cat": "fil",
-   "id": "tm15897"
-  },
-  {
-   "date": "2027-01-02",
-   "time": "01:15",
-   "channel": "Cinemax 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2027-01-01#prog28994333",
-   "title": "Ex Machina",
-   "genre": "dramat SF, Wielka Brytania 2014",
-   "cat": "fil",
-   "id": "tm139224"
-  },
-  {
-   "date": "2027-01-02",
-   "time": "01:15",
-   "channel": "Cinemax 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2027-01-01#prog28994333",
-   "title": "Ex Machina",
-   "genre": "dramat SF, Wielka Brytania 2014",
-   "cat": "fil",
-   "id": "tm139224"
-  },
-  {
-   "date": "2027-01-02",
-   "time": "02:20",
-   "channel": "HBO 2",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-01#prog28995127",
-   "title": "Bez wyjścia",
-   "genre": "komediodramat, Korea Południowa 2025",
-   "cat": "fil",
-   "id": "tm1656509"
-  },
-  {
-   "date": "2027-01-02",
-   "time": "02:40",
-   "channel": "Stopklatka",
-   "url": "https://www.teleman.pl/program-tv/stacje/Stopklatka-TV?date=2027-01-01#prog28996361",
-   "title": "Tożsamość",
-   "genre": "thriller, USA 2003",
-   "cat": "fil",
-   "id": "tm136808"
-  },
-  {
-   "date": "2027-01-02",
-   "time": "06:00",
-   "channel": "HBO",
-   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2027-01-02#prog28999112",
-   "title": "The Social Network",
-   "genre": "dramat biograficzny, USA 2010",
-   "cat": "fil",
-   "id": "tm86803"
-  },
   {
    "date": "2027-01-02",
    "time": "07:40",
@@ -1323,6 +1153,116 @@
    "genre": "dramat obyczajowy, Francja/USA 2008",
    "cat": "fil",
    "id": "tm34805"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "07:35",
+   "channel": "HBO 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-14#prog29053746",
+   "title": "Materialiści",
+   "genre": "komedia romantyczna, Finlandia/USA 2025",
+   "cat": "fil",
+   "id": "tm1589939"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "10:15",
+   "channel": "Cinemax 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2027-01-14#prog29052911",
+   "title": "Interstellar",
+   "genre": "film SF, Kanada/Wielka Brytania/USA 2014",
+   "cat": "fil",
+   "id": "tm157099"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "10:55",
+   "channel": "HBO",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2027-01-14#prog29053734",
+   "title": "The Social Network",
+   "genre": "dramat biograficzny, USA 2010",
+   "cat": "fil",
+   "id": "tm86803"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "11:30",
+   "channel": "Cinemax",
+   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax?date=2027-01-14#prog29052896",
+   "title": "Whiplash",
+   "genre": "dramat obyczajowy, USA 2014",
+   "cat": "fil",
+   "id": "tm158646"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "15:10",
+   "channel": "CANAL+ Film",
+   "url": "https://www.teleman.pl/program-tv/stacje/CanalPlus-Film?date=2027-01-14#prog29052457",
+   "title": "Nowa fala",
+   "genre": "dramat biograficzny, Francja/USA 2025",
+   "cat": "fil",
+   "id": "tm1617587"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "17:20",
+   "channel": "HBO 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-14#prog29053754",
+   "title": "Małe kobietki",
+   "genre": "melodramat, USA 2019",
+   "cat": "fil",
+   "id": "tm424851"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "21:20",
+   "channel": "HBO 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO2?date=2027-01-14#prog29053756",
+   "title": "Anora",
+   "genre": "komediodramat, USA 2024",
+   "cat": "fil",
+   "id": "tm1471345"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "22:20",
+   "channel": "Cinemax 2",
+   "url": "https://www.teleman.pl/program-tv/stacje/Cinemax2?date=2027-01-14#prog29052917",
+   "title": "Mechaniczna pomarańcza",
+   "genre": "dramat SF, Wielka Brytania 1971",
+   "cat": "fil",
+   "id": "tm11500"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "22:20",
+   "channel": "TVP HD",
+   "url": "https://www.teleman.pl/program-tv/stacje/TVP-HD?date=2027-01-14#prog29055782",
+   "title": "Prestiż",
+   "genre": "dramat kostiumowy, Wielka Brytania/USA 2006",
+   "cat": "fil",
+   "id": "tm22747"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "22:35",
+   "channel": "Stopklatka",
+   "url": "https://www.teleman.pl/program-tv/stacje/Stopklatka-TV?date=2027-01-14#prog29055081",
+   "title": "Zaginiona dziewczyna",
+   "genre": "thriller, USA 2014",
+   "cat": "fil",
+   "id": "tm157735"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "02:10",
+   "channel": "HBO",
+   "url": "https://www.teleman.pl/program-tv/stacje/HBO?date=2027-01-14#prog29053743",
+   "title": "Wiking",
+   "genre": "film fantasy, Chiny/USA/Wielka Brytania 2022",
+   "cat": "fil",
+   "id": "tm1042649"
   }
  ]
 }
